@@ -1,103 +1,219 @@
-# DailyFeed — 2026-12-06 (KST)
+# DailyFeed — 2026-12-07 (KST)
 
 <!-- dailyfeed-digest held= -->
 
-- 수집일: 2026-12-06
-- 통합 생성: 2026-12-06 12:01 KST
+- 수집일: 2026-12-07
+- 통합 생성: 2026-12-07 12:02 KST
 - 구분: 수집일(실행일) 기준. 기사 게시일과 다를 수 있음
-- 실행 로그: [log/2026-12-06.md](/log/2026-12-06.md)
+- 실행 로그: [log/2026-12-07.md](/log/2026-12-07.md)
 
 ## 빠른 이동
 
-- [GeekNews](#geeknews) — 34건
-- [Tech Feeds](#tech-feeds) — 2건
-- [YouTube Tech](#youtube-tech) — 2건
+- [GeekNews](#geeknews) — 56건
+- [Tech Feeds](#tech-feeds) — 1건
+- [YouTube Tech](#youtube-tech) — 3건
+- [GitHub Trending Weekly](#github-trending-weekly) — 10건
 
 ## GeekNews
 
-[채널별 원본](/geeknews/2026%EB%85%8412%EC%9B%94/2026-12-06_%EB%82%B4-OpenAI-Dot%EC%9D%B4-%EC%9A%94%EC%B2%AD%ED%95%98%EC%A7%80%EB%8F%84.md)
+[채널별 원본](/geeknews/2026%EB%85%8412%EC%9B%94/2026-12-07_Show-GN-%EB%A7%88%EC%9D%8C%EC%9D%98%ED%92%88-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%97%86%EC%9D%B4.md)
 
-- [내 OpenAI Dot이 요청하지도 않은 발견을 했다](https://news.hada.io/topic?id=38401)
-- [GitHub SSH에서 양자내성 키 교환을 확인하는 법](https://news.hada.io/topic?id=38402)
-- [Show GN: ByteUnpack - macOS용 오프라인 JSON 포맷·텍스트 비교 도구](https://news.hada.io/topic?id=38403)
-- [Show GN: ChatGPT·Claude·Cursor·Claude Code 간 내 작업 기준 291개를 뇌 그래프로 동기화하는 MCP 메모리 WikiD...](https://news.hada.io/topic?id=38407)
-- [Plain Text Accounting - 일반 텍스트 파일과 명령줄 도구로 하는 회계](https://news.hada.io/topic?id=38408)
-- [Show GN: awesome-pickle — 비서 AI(피클) 실전 레시피를 함께 모으는 오픈소스 저장소](https://news.hada.io/topic?id=38409)
-- [코딩과 바이브 코딩 사이의 스펙트럼](https://news.hada.io/topic?id=38410)
-- [Nvidia, 내부통제의 중대한 취약점으로 분기 보고서 제출 지연](https://news.hada.io/topic?id=38411)
-- [Show GN: EyeChase - Mac과 Windows에서 쓸 수 있는 눈 운동 앱](https://news.hada.io/topic?id=38412)
-- [OpenAI: 매끄러운 4차원 푸앵카레 추측의 반증 [pdf]](https://news.hada.io/topic?id=38413)
-- [Show GN: 로컬 Qwen4 한국어 답의 한자 섞임, logit_bias 로 60건 중 0건까지 줄인 측정](https://news.hada.io/topic?id=38415)
-- [OpenAI 행렬 곱셈 논문에 컴퓨터 과학의 또 다른 난제 해법이 숨어 있었다](https://news.hada.io/topic?id=38416)
-- [캘리포니아, 기업의 고객 대상 상담원 지원 의무화 예정](https://news.hada.io/topic?id=38417)
-- [Deno의 몰락](https://news.hada.io/topic?id=38418)
-- [AI 제품이 X에서 입소문을 타는 데 드는 비용, 10만 달러](https://news.hada.io/topic?id=38419)
-- [Icewind Dale - 전술 전투와 던전 탐험에 집중한 Infinity Engine CRPG](https://news.hada.io/topic?id=38421&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: Astra 6.2와 함께 하루 동안 《진격의 거인》 웹 게임을 만들어봤습니다](https://news.hada.io/topic?id=38422&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Make Me a Million-Bench: AI가 현실에서 회사를 만드는 벤치마크](https://news.hada.io/topic?id=38423&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: Map5ide - 유튜브 재생 시각과 지도 위 장소를 연결하는 크롬 확장](https://news.hada.io/topic?id=38424&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스](https://news.hada.io/topic?id=38425&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [BetterSPICE, 무료 오픈소스 SPICE 회로 시뮬레이터](https://news.hada.io/topic?id=38427&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: thrift-mode – Claude Code 서브에이전트 잔일을 Haiku·Sonnet에 자동으로 넘기는 플러그인](https://news.hada.io/topic?id=38428&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Git과 SSH에 양자내성암호(PQC)를 활성화했을 때 발생한 문제들](https://news.hada.io/topic?id=38429&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명](https://news.hada.io/topic?id=38430&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [중고로 산 5G 라우터에 내 이름을 딴 Tailscale 백도어가 들어 있었음](https://news.hada.io/topic?id=38431&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트](https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [애니메이션 고양이가 비밀번호를 생성해 주는 웹사이트](https://news.hada.io/topic?id=38434&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [ESLint를 Rust로 다시 작성하지 않는 이유는?](https://news.hada.io/topic?id=38435&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Anthropic은 자신의 이상에 부응하지 못하고 있다](https://news.hada.io/topic?id=38436&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [1timeio - 비밀번호와 파일을 일회용 링크로 공유하는 오픈소스 도구](https://news.hada.io/topic?id=38437&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [RSS는 여전히 잘 작동한다](https://news.hada.io/topic?id=38438&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [왜 모든 것이 Rust로 옮겨가고 있을까?](https://news.hada.io/topic?id=38440&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [기업을 위한 코딩 에이전트 보안 가이드](https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [P-256은 아마도 안전하지 않을 것이다](https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: 마음의품 - 로그인 없이 1분이면 끝나는 자기이해 테스트 5종](https://news.hada.io/topic?id=38445)
+- [Show GN: 오키토키 - 먼저 말 걸어 주는 AI 친구 메신저 앱](https://news.hada.io/topic?id=38446)
+- [미 의회, 다음 주 국방 법안 표결로 암호화 메시징을 위험에 빠뜨릴 수 있음](https://news.hada.io/topic?id=38447)
+- [에이전트 메모리의 쓰라린 교훈](https://news.hada.io/topic?id=38448)
+- [Show GN: ClangNotch – 맥북 노치에서 에이전트 상태 보고, 아이폰으로 알림 받는 앱 (v2.0.1)](https://news.hada.io/topic?id=38449)
+- [Show GN: SWC anyformat - Rust로 만든 Node.js/Python용 웹 파일 포맷 처리 라이브러리](https://news.hada.io/topic?id=38451)
+- [DKIM은 운 나쁜 시기에 도입됐다, 또는 CVE-2008-0166 20주년을 축하하며](https://news.hada.io/topic?id=38452)
+- [NSA, NIST, 그리고 양자내성암호(2022)](https://news.hada.io/topic?id=38453)
+- [암호학 관련 소문이 더 구체화되고 있음](https://news.hada.io/topic?id=38454)
+- [MAI Transcribe 2.5 - 1시간 분량의 음성을 6초 미만에 받아쓰는 모델](https://news.hada.io/topic?id=38455)
+- [Show GN: Git Graph Plus - VS Code 안에서 쓰는 Git GUI](https://news.hada.io/topic?id=38456)
+- [Show GN: foldmux - 접으면 pane 하나, 펼치면 tmux 분할 그대로 보이는 폴더블용 tmux 클라이언트](https://news.hada.io/topic?id=38457)
+- [Claude에게 100달러짜리 드론과 몇 가지 지시를 줘봤다](https://news.hada.io/topic?id=38458)
+- [Show GN: HTML Review Bridge – AI 코딩 에이전트에게 브라우저 화면 피드백을 바로 넘기는 로컬 메뉴바 앱](https://news.hada.io/topic?id=38459)
+- [LLM이 제안한 노트 병합을 버그로 보고 프롬프트를 세 번 고쳤는데, 맞는 제안이었다](https://news.hada.io/topic?id=38461)
+- [Show GN: mac-ops - 지운 걸 72시간 안에 되돌릴 수 있는 Mac 자동 정리 CLI](https://news.hada.io/topic?id=38462)
+- [Show GN: Spark - RX 9070 XT용 로컬 LLM 추론 엔진](https://news.hada.io/topic?id=38465)
+- [Gaia, 우리 은하와 그 너머의 별 20억 개를 담은 지도 공개](https://news.hada.io/topic?id=38466)
+- [CDN 로그에서 다운로드와 앱 실행을 어떻게 구분할까](https://news.hada.io/topic?id=38468)
+- [Intel, 여러 CPU의 Hyper-Threading 결함 확인](https://news.hada.io/topic?id=38469)
+- [브라질, YouTube의 가짜 AI 의사에 Google 배상 책임 물어](https://news.hada.io/topic?id=38470)
+- [Show GN: Claude Code·Cursor 토큰 소모를 줄이는 100% 로컬 MCP 서버 CDX Code Booster (MIT 오픈코어)](https://news.hada.io/topic?id=38471)
+- [로컬 모델은 이제 충분히 쓸 만함](https://news.hada.io/topic?id=38472)
+- [LLM UI의 문제 징후와 피하는 방법](https://news.hada.io/topic?id=38473)
+- [최첨단 AI 개발 속도를 조절하기 위한 모델 역량 측정](https://news.hada.io/topic?id=38474)
+- [Tencent, 오픈 웨이트 모델과 추론 기록으로 미해결 수학 문제 65개 해결](https://news.hada.io/topic?id=38475)
+- [Tinybrowser: 브라우저 안에서 직접 실행되는 브라우저](https://news.hada.io/topic?id=38476)
+- [기본 하드웨어의 4MB Macintosh Plus에서 실행하는 Linux 7.3](https://news.hada.io/topic?id=38477)
+- [OpenAI CFO, “광고 매출 연환산 30억 달러”는 단 하루 실적을 연간으로 환산한 수치라고 밝혀](https://news.hada.io/topic?id=38480)
+- [오픈소스 볼류메트릭 캡처 시스템](https://news.hada.io/topic?id=38482)
+- [Show GN: Idiolect – 쓸수록 내 말귀를 알아듣는 1인용 로컬 macOS 음성 입력기 (Swift 6 + Rust + MLX)](https://news.hada.io/topic?id=38483)
+- [Dario Amodei의 아내에 관한 정보 공유를 거부한 Claude](https://news.hada.io/topic?id=38484)
+- [AI 주도 사기 경제: 설득 지식, 소비자 취약성과 역량 강화](https://news.hada.io/topic?id=38486)
+- [Rust(게임), C#으로 재작성 중](https://news.hada.io/topic?id=38487)
+- [집중 공격받는 전자건강기록 플랫폼 OpenEMR](https://news.hada.io/topic?id=38489&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [타원곡선을 얼마나 빨리 깰 수 있을까?](https://news.hada.io/topic?id=38490&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Lutnick의 Nvidia 조사 개입에 부하 직원들이 FBI까지 찾아감](https://news.hada.io/topic?id=38492&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: 난 수묵화(묵란도)를 그리는 프로그램을 만들었습니다](https://news.hada.io/topic?id=38493&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [OpenAI mcpfs: MCP 파일시스템 도구](https://news.hada.io/topic?id=38495&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: Askew – 브라우저 터널링 없이 맥·잠긴 아이폰을 에이전트에 붙이는 단축어 MCP](https://news.hada.io/topic?id=38496)
+- [Claude, Apple Watch에서 이용 가능](https://news.hada.io/topic?id=38497&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [[AI 코딩] 안티그래비티 오류 7가지, 로그인 안됨과 권한 거부 해결](https://news.hada.io/topic?id=38498&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Peat - Kubernetes에서 직접 운영하는 서버리스 Postgres, Neon 포크](https://news.hada.io/topic?id=38499&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: 바이브패치(VibePatch) - 웹서비스 공개 노출면 1차 진단 및 보안 패치 도구](https://news.hada.io/topic?id=38500)
+- [B2A 경제에 오신 것을 환영합니다: 에이전트는 어떻게 구매하는가](https://news.hada.io/topic?id=38501&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [AWS, AI 에이전트를 위한 로컬 자격 증명 데몬 공개](https://news.hada.io/topic?id=38502&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [늘 일에서 벗어나지 못하는 삶: AI 시대에 20대 창업자로 산다는 것](https://news.hada.io/topic?id=38503&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: On 문서 — 한글(HWP·HWPX) 문서를 읽고·만들고·결재 전 점검하는 웹 편집기와 MCP 서버](https://news.hada.io/topic?id=38504)
+- [Show GN: Hue – 지난번 얘기를 기억하고 먼저 안부를 묻는 AI 친구 (iOS)](https://news.hada.io/topic?id=38505&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [AI에 전력투구하는 기업들은 어떻게 일하는가](https://news.hada.io/topic?id=38506&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [회사의 모든 구성원이 코드를 배포할 수 있게 되면 무슨 일이 일어날까?](https://news.hada.io/topic?id=38507&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: 웹사이트 보안 점검 - HTTPS, 보안 헤더, SPF/DMARC를 한 페이지에서 확인](https://news.hada.io/topic?id=38508&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: AI 코딩 CLI 슬래시 명령어와 인기 Skill·Plugin 모음](https://news.hada.io/topic?id=38509)
+- [Claude가 이제 Anthropic에 보낼 버그 보고서를 준비하는 데 사용자 토큰을 소모함](https://news.hada.io/topic?id=38510&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [NSA, AI 기반 암호학 연구 제한 검토](https://news.hada.io/topic?id=38511&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Project Gutenberg, 도서 페이지가 링크 팜으로 변조된 뒤 서비스 중단 지속](https://news.hada.io/topic?id=38512&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
 
 ## Tech Feeds
 
-[채널별 원본](/tech/2026%EB%85%8412%EC%9B%94/2026-12-06_SRE-%ED%8C%80%EC%97%90-%EC%83%88-%EB%A9%A4%EB%B2%84-kanisan.md)
+[채널별 원본](/tech/2026%EB%85%8412%EC%9B%94/2026-12-07_%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%ED%8C%A9%ED%86%A0%EB%A6%AC%EC%97%90%EC%84%9C-AI%EA%B0%80-%EB%AC%B8%EC%A0%9C%EC%97%86%EC%9D%8C.md)
 
 ### Tabelog Tech Blog
 
-#### SRE 팀에 새 멤버 'kanisan'이 들어왔다 — 스스로를 돌아보고 성장하는 봇
-원문: https://tech-blog.tabelog.com/entry/sre-team-member-bot-kanisan-self-improvement
+#### 소프트웨어 팩토리에서 AI가 '문제없음'으로 보고한 동작 확인을 어디까지 신뢰할 수 있을까
+원문: https://tech-blog.tabelog.com/entry/advent-calendar-20261207
 
-- 타베로그 SRE 팀은 GitHub 지식 베이스를 활용해 팀원 질문에 답하기 위해 Claude로 동작하는 슬랙 봇 kanisan을 2026년 4월경부터 운영하고 있다.
-- 사람이 직접 요청해야만 지식을 추가하던 7~9월에는 월 약 2건에 머물렀으나, 2026년 10월 kanisan이 매주 채널 대화를 읽고 후보와 사유를 제안하도록 바꾼 뒤 월 약 7건으로 3배 이상 늘었다.
-- 팀원이 제안 목록에서 번호를 지정해 답장하면 kanisan이 지식 추가 PR을 생성하며, 축적된 지식은 MySQL 8.4 관련 모호한 질문에도 약 5초 만에 관련 지식과 이슈를 찾아 답하는 데 활용된다.
-- kanisan은 매일 업무를 돌아보는 일보 스킬과 자신의 코드를 직접 수정해 병합된 변경 사항을 반영해 재기동하는 자기 개수 환경을 통해 사람의 지시 없이도 개선을 반복한다.
-- 일보에서는 당일 대화 수, p50·p90 응답 시간, 비용, 입력 토큰 수, 오류 수, PR 성패를 최근 7영업일 평균과 비교해 계측하고 PR마다 가설과 기대 수치를 선언한 뒤 정량적으로 검증한다.
-
-### OpenAI
-
-#### 최근 암호학 발전에 관한 OpenAI와 Anthropic의 공동 성명
-원문: https://openai.com/index/joint-statement-recent-advances-cryptography
-
-- OpenAI와 Anthropic 연구진은 최근 몇 달간 미공개 모델을 테스트하던 중 인터넷을 보호하는 일부 암호 기술의 기저 수학에서 기존부터 존재했던 취약점을 각각 발견했다.
-- 두 회사는 이번 발견이 NIST의 양자내성암호 표준에는 영향을 미치지 않으며 대중에게 즉각적인 위협이 되지 않는다고 밝혔다.
-- 양사는 해당 취약점을 미국 정부에 신속히 보고한 뒤 공개 내용과 시점에 대해 긴밀히 협의해 왔으며, 미국 정부는 12월 2일 발표에서 이 발견을 언급했다.
-- 양사는 서로 다른 수학 원리를 사용해 동일한 취약점을 공유하지 않는 양자내성암호로의 전환 가속화를 지지하며, 자체 시스템 전환 일정을 수년 뒤에서 2027년 상반기로 앞당기고 핵심 시스템은 더 일찍 마칠 계획이다.
-- 두 회사는 방어자 대응 시간 확보를 위해 출시 전 모델의 암호 역량을 검증하는 한편, 발견 내용 접근을 제한하고 최상위 모델 보안과 상용·내부 모델의 악용 방지 안전장치를 강화하며 방법론과 정확한 발견 시점은 공개하지 않기로 했다.
+- 타베로그 프론트엔드 기반 팀은 jQuery·Backbone.js를 React로 전환하는 과정에서 Claude Code를 활용해 구현부터 브라우저 E2E 동작 확인까지 자동으로 수행하는 '소프트웨어 팩토리' 체계를 운영하고 있다.
+- 담당자가 요구사항 전달과 설계 승인만 마치면 AI가 구현과 자체 코드 리뷰, draft PR 생성에 이어 PR 본문의 매뉴얼 테스트 항목을 Playwright E2E 테스트로 실행하고 결과를 코멘트한다.
+- 방일 외국인용 매장 목록·랭킹의 2주 캘린더와 예약 모달을 React로 전환한 95개 파일 규모의 PR에서 AI는 19건의 확인 항목을 실행한 뒤 '문제없음'으로 보고했다.
+- 하지만 전환 전후 화면 비교에서 2종류의 차이가 나타났고 이에 대한 AI의 설명은 모두 틀렸으며, 전환 전 코드의 동작 54개를 AI에게 나열하게 해 대조하자 사용자에게 드러나는 버그가 될 누락 3건이 추가로 발견되었다.
+- 저자는 AI의 '문제없음' 보고가 테스트한 범위 내에서는 남긴 기록으로 검증한 뒤 신뢰할 수 있었으나, 범위 밖의 누락은 별도의 리뷰로 찾아내야 했다고 결론지었다.
 
 ## YouTube Tech
 
-[채널별 원본](/youtube/2026%EB%85%8412%EC%9B%94/2026-12-06_%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8-%ED%95%9C-%EC%A4%84-%EA%B3%A0%EC%B9%98%EB%A9%B4-%EB%8B%A4%EB%A5%B8-%EA%B3%B3%EC%9D%B4-%EC%A1%B0.md)
+[채널별 원본](/youtube/2026%EB%85%8412%EC%9B%94/2026-12-07_%EC%B9%B4%EC%B9%B4%EC%98%A4-%EC%BB%A4%EB%A8%B8%EC%8A%A4%EC%9D%98-%EC%B7%A8%EC%86%8C%2C-%EA%B5%90%ED%99%98%2C-%EB%B0%98%ED%92%88.md)
 
 ### kakao tech
 
-#### 프롬프트 한 줄 고치면 다른 곳이 조용히 나빠진다 | 잔소리(jansori): 사람이 하면 서운한 말, AI가 하면 꿀팁이 되는 감정 제로 팀 거버넌스 이야기 | 거버넌스
-https://www.youtube.com/watch?v=kGZ7qpro1BU
+#### 카카오 커머스의 취소, 교환, 반품 검색 시스템 개선 사례 | 옮기는 것보다 증명이 어렵다: 클레임 검색 색인을 CDC 로 바꾸고 검증한 기록 | AI-DLC
+https://www.youtube.com/watch?v=Sl8SaYTzGFs
 
-- 카카오 선물하기 서비스 서버 개발을 이끄는 마태일이 이프카카오26에서 발표한 세션입니다.
-- 발표자는 대규모 MSA 환경에 에이전틱(Agentic) 개발 방법론과 AI 네이티브 전환을 적용해 생산성과 품질을 높이는 데 집중하고 있습니다.
-- 이 발표에서는 코드 리뷰에서 반복되는 지적과 감정 노동을 줄이기 위해 팀의 약속을 대신 알려주는 AI 리뷰 도구 '잔소리(jansori)'를 소개합니다.
-- 잔소리는 단순한 강제 차단이 아니라 대화를 유도하는 유연한 거버넌스를 지향합니다.
-- 여러 AI가 규칙을 검증하고 논쟁하며 업데이트하는 구조와 카카오의 코드 리뷰 문화 적용 경험 및 실무 노하우를 공유합니다.
+- 카카오 커머스의 취소·반품·교환 데이터 검색 색인을 데이터베이스 변경 로그(CDC) 기반으로 전환하며 진행한 검증 기록을 소개한다.
+- 기존 색인과 신규 색인을 나란히 운영하며 7일간 전수 대조해 색인 지연을 18배 줄인 과정을 다룬다.
+- 오류 0건의 결함률을 증명하기 위해 적용한 검증 설계 방식을 설명한다.
+- 색인 전환 이후 발생한 데이터베이스 부하를 통제하는 운영 방법을 공유한다.
+- 카카오 커머스 배송/클레임팀에서 클레임 도메인을 담당하는 10년 차 신호석 엔지니어의 ifkakao26 발표 세션이다.
 
-#### AI 도입 과정에서의 조직 병목 해결 | 우리는 왜 엔지니어를 현장으로 보냈나: 카카오 FDE 조직 이야기 | AI-DLC
-https://www.youtube.com/watch?v=k-_AG_60B_g
+#### AI가 테스트를 해피 케이스만 만든 이유 | AI 산출물을 믿어도 되게 만드는 법: QA가 담금질한 하네스와 품질 게이트 | AI-DLC
+https://www.youtube.com/watch?v=uaNY2Ltkyog
 
-- 카카오 FDE(Forward Deployed Engineer) 조직을 이끄는 김종한이 이프카카오26에서 발표한 세션입니다.
-- 발표자는 현장의 문제를 기술로 해결하고 일하는 방식을 혁신해 최신 기술을 실제 비즈니스 성과로 연결하는 데 집중하고 있습니다.
-- FDE는 현장 조직의 업무와 데이터를 직접 파악해 작은 자동화부터 전체 협업 방식까지 실질적인 변화를 만들어냅니다.
-- 이 발표에서는 AI 도입 과정에서의 조직 병목 해결과 단순한 데모로 끝나지 않고 실제 조직에 안착한 AX(AI 전환)의 차이를 다룹니다.
-- 카카오 FDE 조직이 현장에서 부딪히며 얻은 유즈케이스와 시행착오를 공유합니다.
+- AI로 작성한 코드와 테스트의 결함 검출을 검증하기 위해 AI 산출물이 지나는 길목에 구축한 품질 게이트를 소개한다.
+- 품질 검증을 위해 적용한 적대적 검토, 격리, 다양성 부여 등 3가지 방법론을 다룬다.
+- 구축한 검증 장치를 통해 결함 검출률을 끌어올린 실측 결과를 공유한다.
+- AI 시대에 무엇을 믿고 무엇을 의심할 것인가에 대한 QA의 시선이 어떻게 검증 장치로 구현되는지 설명한다.
+- 품질 검증 장치를 직접 설계하고 운영하는 카카오페이 권성진 QA 엔지니어의 ifkakao26 발표 세션이다.
+
+### NVIDIA Developer
+
+#### NeurIPS 현장 라이브: Nemotron Labs 연구진과의 만남
+https://www.youtube.com/watch?v=PjmrQ4hxhug
+
+- 시드니에서 열린 NeurIPS 현장에서 Nemotron Labs가 진행한 라이브 방송으로, NVIDIA 연구진이 직접 참여해 연구를 소개한다.
+- 오픈 웨이트, 학습 데이터, 레시피를 제공하는 오픈 모델 패밀리인 Nemotron 연구가 논문에서 공개 웨이트와 레시피로 이어지는 과정을 다룬다.
+- 각 연구진이 NeurIPS 연구를 소개하고 그 배경이 된 동기와 핵심 과제 해결 접근법을 설명한다.
+- 연구 결과를 에이전트 및 모델 구축 프로젝트에 적용·재현·확장하는 방법과 오픈소스 Nemotron 생태계에 기여하는 방법을 안내한다.
+- 학습 레시피, 효율성, 에이전트 성능에 대해 채팅으로 받은 질문에 연구진이 실시간으로 답변한다.
+
+## GitHub Trending Weekly
+
+[채널별 원본](/github/2026%EB%85%8412%EC%9B%94/2026-12-07_Anthropic%EC%9D%98-Lean-4-%EC%88%98%ED%95%99.md)
+
+### 1. anthropics/formal-math
+
+https://github.com/anthropics/formal-math
+
+- 언어: Lean
+- 이번 주 증가: 949 stars this week
+- Anthropic이 공개한 기계 검증 기반 Lean 4 수학 형식화 프로젝트들을 모아 둔 저장소다.
+- 각 하위 디렉터리는 자체 툴체인 버전과 빌드 안내를 갖춘 독립 Lake 프로젝트이며 Palomar 제출 템플릿 구조를 따른다.
+
+### 2. VoltAgent/awesome-design-md
+
+https://github.com/VoltAgent/awesome-design-md
+
+- 이번 주 증가: 5,939 stars this week
+- 실제 웹사이트와 브랜드의 디자인 시스템을 분석해 정리한 DESIGN.md 마크다운 파일 모음이다.
+- Figma 내보내기나 JSON 스키마 없이 프로젝트 루트에 문서를 추가해 AI 코딩 에이전트나 Google Stitch가 일관된 UI를 생성하도록 돕는다.
+
+### 3. p-e-w/heretic
+
+https://github.com/p-e-w/heretic
+
+- 언어: Python
+- 이번 주 증가: 2,057 stars this week
+- 대조 예시 프롬프트와 스코어러를 활용한 수학적 기법으로 추가 학습 없이 언어 모델의 거부 반응 억제, 슬롭·아첨 감소, 응답 길이 단축 등을 수행하는 Python 도구다.
+- bitsandbytes 기반 4비트 양자화 옵션으로 VRAM 요구량을 줄일 수 있으며, 현재 해당 저장소는 보관(Archived) 처리되어 있다.
+
+### 4. mvanhorn/last30days-skill
+
+https://github.com/mvanhorn/last30days-skill
+
+- 언어: Python
+- 이번 주 증가: 4,233 stars this week
+- Reddit, X, YouTube, TikTok, HN, Polymarket 등 15개 이상의 출처를 병렬 검색하고 추천·조회수·참여 지표로 점수를 매겨 주제를 조사하는 AI 에이전트 스킬이다.
+- Claude Code 마켓플레이스나 npx skills add 명령으로 여러 에이전트 호스트에 설치할 수 있으며, 별도 설정 없이도 Reddit·HN·Polymarket·GitHub 검색을 바로 수행한다.
+
+### 5. zhouxiaoka/autoclip
+
+https://github.com/zhouxiaoka/autoclip
+
+- 언어: Python
+- 이번 주 증가: 4,162 stars this week
+- 영상 링크나 로컬 파일, 라이브 스트림 다시보기에서 핵심 구간 추출, 화자 추적 리프레이밍, 자막 삽입, 커버 및 게시용 문구 생성을 수행하는 MIT 라이선스 데스크톱 도구다.
+- 모든 컷 편집과 렌더링이 사용자 기기에서 로컬로 실행되며 AI 에이전트 연동을 위한 내장 MCP 서버를 포함한다.
+
+### 6. stablyai/orca
+
+https://github.com/stablyai/orca
+
+- 언어: TypeScript
+- 이번 주 증가: 15,240 stars this week
+- Claude Code, Codex 등 개인이 보유한 구독과 도구를 연동해 데스크톱, 모바일 앱, SSH 및 클라우드 VM 같은 원격 환경에서 여러 에이전트 봇을 실행하고 관리합니다.
+- Slack, Linear, GitHub에서 작업을 요청하거나 채팅 UI와 CLI 간 문맥을 유지하며 전환할 수 있고, 큰 작업을 분할해 하위 워커 에이전트에게 위임하는 오케스트레이션 기능을 제공합니다.
+
+### 7. thesysdev/openui
+
+https://github.com/thesysdev/openui
+
+- 언어: TypeScript
+- 이번 주 증가: 3,232 stars this week
+- JSON 대비 토큰 사용량을 최대 67% 줄인 스트리밍 우선 언어 OpenUI Lang을 사용해 AI 모델의 출력을 실시간으로 구조화된 UI 컴포넌트로 렌더링합니다.
+- 프레임워크에 독립적인 코어를 기반으로 React, Vue, Svelte, Angular 공식 런타임을 제공하며, React용 내장 컴포넌트 라이브러리와 채팅 인터페이스 및 프롬프트 생성 기능을 포함합니다.
+
+### 8. elementalsouls/Claude-BugHunter
+
+https://github.com/elementalsouls/Claude-BugHunter
+
+- 언어: Python
+- 이번 주 증가: 7,983 stars this week
+- Claude Code 스킬 시스템에 추가해 사용하는 보안 점검 번들로, 24개 취약점 유형에 걸쳐 공개 보고서에서 선별한 681개 패턴과 85개 스킬, 16개 슬래시 명령어를 제공합니다.
+- 웹 애플리케이션 취약점 탐색뿐만 아니라 M365, Okta, 클라우드 IAM 등 엔터프라이즈 인프라 공격 매트릭스와 Burp MCP 연동, 트리아지 검증 및 보고서 작성 절차를 포함합니다.
+
+### 9. kunkundi/crossdesk
+
+https://github.com/kunkundi/crossdesk
+
+- 언어: C++
+- 이번 주 증가: 2,822 stars this week
+- MiniRTC 기반으로 구축된 C++ 경량 원격 데스크톱 소프트웨어로, 데스크톱·웹 브라우저·모바일·터미널 클라이언트를 통한 원격 접속과 자체 호스팅을 지원합니다.
+- DeskHub 기능을 통해 여러 대의 데스크톱 화면을 한곳에서 동시에 보고 제어할 수 있습니다.
+
+### 10. cathrynlavery/diagram-design
+
+https://github.com/cathrynlavery/diagram-design
+
+- 언어: HTML
+- 이번 주 증가: 4,658 stars this week
+- Claude Code, Cursor, Codex, GitHub Copilot 등 Agent Skills를 지원하는 에이전트 환경에서 자연어 요청으로 54가지 유형의 다이어그램을 단일 HTML 및 SVG 파일로 생성합니다.
+- 지정한 웹사이트 URL에서 색상 팔레트와 글꼴을 추출해 브랜드 스타일에 맞춰 다이어그램을 제작할 수 있으며, 더블클릭으로 바로 열 수 있는 단독 .html 파일로 출력합니다.
