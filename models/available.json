@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T12:00:24+09:00",
+  "checked_at": "2026-12-09T12:00:28+09:00",
   "backend": "agy",
   "list_error": null,
   "opencode_free": [],
@@ -9,14 +9,14 @@
       "model": "agy/gemini-4-hydrogen-high",
       "ok": true,
       "score": 95,
-      "seconds": 19.4,
+      "seconds": 23.6,
       "error": null
     }
   ],
   "order": [
     "agy/gemini-4-hydrogen-high"
   ],
-  "seconds": 19.5,
+  "seconds": 23.6,
   "appeared": [],
   "disappeared": []
 }
