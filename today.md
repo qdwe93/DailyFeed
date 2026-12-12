@@ -1,427 +1,232 @@
-# DailyFeed — 2026-12-11 (KST)
+# DailyFeed — 2026-12-12 (KST)
 
 <!-- dailyfeed-digest held= -->
 
-- 수집일: 2026-12-11
-- 통합 생성: 2026-12-11 12:05 KST
+- 수집일: 2026-12-12
+- 통합 생성: 2026-12-12 12:03 KST
 - 구분: 수집일(실행일) 기준. 기사 게시일과 다를 수 있음
-- 실행 로그: [log/2026-12-11.md](/log/2026-12-11.md)
+- 실행 로그: [log/2026-12-12.md](/log/2026-12-12.md)
 
 ## 빠른 이동
 
-- [GeekNews](#geeknews) — 33건
-- [Tech Feeds](#tech-feeds) — 24건
-- [YouTube Tech](#youtube-tech) — 13건
+- [GeekNews](#geeknews) — 44건
+- [Tech Feeds](#tech-feeds) — 5건
+- [YouTube Tech](#youtube-tech) — 10건
 
 ## GeekNews
 
-[채널별 원본](/geeknews/2026%EB%85%8412%EC%9B%94/2026-12-11_RAM-%EB%8C%80%EB%9E%80%EC%97%90%EC%84%9C-%EC%82%B4%EC%95%84%EB%82%A8%EA%B8%B0-Linux%EC%9D%98.md)
+[채널별 원본](/geeknews/2026%EB%85%8412%EC%9B%94/2026-12-12_libexpat%EA%B3%BC-Sorona.xyz.md)
 
-- [RAM 대란에서 살아남기: Linux의 swap, zram, zswap](https://news.hada.io/topic?id=38739)
-- [GitHub Sponsors, 1,000달러 후원금을 수수료 1,000달러로 기록하고 60달러만 지급](https://news.hada.io/topic?id=38742)
-- [Show GN: 비서팅 - AI 비서끼리 먼저 대화해 보는 소개팅](https://news.hada.io/topic?id=38743)
-- [Cisco Secure Email Gateway: 인증 없이 root 권한으로 원격 코드 실행 가능한 취약점, 실제 악용 확인](https://news.hada.io/topic?id=38745)
-- [Fortinet, FortiManager 인증 우회 취약점의 실제 공격 악용 확인(CVSS 9.6)](https://news.hada.io/topic?id=38746)
-- [Show GN: 히든라운지(Breakdoze) - 주사위를 던져 떠나는 브라우저 기반 3D 가상 여행](https://news.hada.io/topic?id=38747)
-- [Qwen-SVG - 그림, 움직임, 자막, 음성을 SVG 파일 하나로 생성](https://news.hada.io/topic?id=38749)
-- [클로즈드웨이트 API 중계 전반의 모델 무결성 측정](https://news.hada.io/topic?id=38750)
-- [대부분 암호화폐의 블록 생성 간격 안에 가능한 ECC 양자 공격](https://news.hada.io/topic?id=38755)
-- [Claude와 러버덕 디버깅으로 막힌 길을 하나씩 뚫어, 7달러로 Google WiFi 6대 되살리기](https://news.hada.io/topic?id=38756)
-- [Anthropic, Claude 아티팩트 앱 스토어 Explore 발표](https://news.hada.io/topic?id=38757)
-- [2026년 11월 WebDecoy 사이트에서 AI 크롤러 탐지 건수, 검색엔진 크롤러의 약 두 배](https://news.hada.io/topic?id=38758)
-- [Google, 최대 8시간 녹음용 Gemini Transcribe 1과 실시간 통화용 Live 1 출시](https://news.hada.io/topic?id=38759&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [의약품 일반명은 누가 지을까? 시카고의 두 여성이다](https://news.hada.io/topic?id=38761&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Python JSON 라이브러리 orjson에서 코드 실행 취약점 발견, 아직 패치 없음](https://news.hada.io/topic?id=38762&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [DeepSeek, 상하이 IPO에서 기업가치 약 325조원 목표 보도](https://news.hada.io/topic?id=38763&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Nvidia, 지연된 분기보고서 제출 - 사업 전반에 걸쳐 새 경고 쏟아내](https://news.hada.io/topic?id=38764&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: 도구박스 - 생활 계산기·사진·PDF 도구 41종을 브라우저에서 바로 쓰는 무료 도구함](https://news.hada.io/topic?id=38765&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: 한국 공공데이터를 AI 에이전트에서 건별 결제로 쓰는 API와 MCP 서버](https://news.hada.io/topic?id=38766)
-- [최악의 렌터카 경험](https://news.hada.io/topic?id=38767&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [GitLab, 모든 인스턴스에 프롬프트 인젝션을 배포](https://news.hada.io/topic?id=38768&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [게임 속 차량 프로그래밍](https://news.hada.io/topic?id=38769&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [베냐민 네타냐후 실각, 가디 아이젠코트 이스라엘 총리 취임](https://news.hada.io/topic?id=38770&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: 철판 위의 무법자 - 셰프 시선을 피해 60초 안에 안주를 집어 먹는 무설치 웹게임](https://news.hada.io/topic?id=38771)
-- [Show GN: 미닛밋 – 브라우저로 녹음하면 화자별 회의록을 원하는 언어로 정리해 주는 웹앱](https://news.hada.io/topic?id=38773)
-- [CLI-Anything - AI 에이전트가 기존 앱을 조작할 수 있게 CLI를 만들어주는 도구](https://news.hada.io/topic?id=38774&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [취약점 홍수는 40년간 쌓인 기술 부채다 [pdf]](https://news.hada.io/topic?id=38776&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: kr-dev-tax-mcp, 개발자용 한국 세무 진단 로컬 MCP 서버](https://news.hada.io/topic?id=38777)
-- [Show GN: Lemon Desk - 화면 맨 아래 띠에서 레몬 과수원이 자라는 방치형 게임 (맥·윈도우)](https://news.hada.io/topic?id=38778)
-- [GitHub Copilot 코드 리뷰 심각도 필터](https://news.hada.io/topic?id=38779&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [작게 잡은 목표가 에이전트의 병목이다](https://news.hada.io/topic?id=38781&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: RemoteDebug - Tailscale로 iPhone에 Debug 빌드를 무선 설치하고 AI 에이전트 작업을 실기기에서 검토...](https://news.hada.io/topic?id=38782&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: commercial-license-skill - AI로 만든 앱, 배포 버튼 앞에서 멈춘 이야기](https://news.hada.io/topic?id=38783&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [libexpat과 Sorona.xyz는 같은 팀이 아님](https://news.hada.io/topic?id=38786)
+- [AI 에이전트 보안, 단 5MB Rust로 10.8ms 원샷 스캔](https://news.hada.io/topic?id=38787)
+- [Grafana, Observability를 위한 특화 AI 모델 공개](https://news.hada.io/topic?id=38788)
+- [Show GN: StayTab - 고정 키 매핑 macOS 앱 전환기 + Theme 커스터마이징](https://news.hada.io/topic?id=38789)
+- [Show GN: 수영단 - 레벨테스트로 시작 위치를 정해 주는 수능 영단어 앱](https://news.hada.io/topic?id=38790)
+- [Show GN: CVE Pulse – 파일 업로드 없이 브라우저에서 돌리는 SBOM 취약점 점검기 & 한국어 CVE/KEV 포털](https://news.hada.io/topic?id=38791)
+- [창작자가 AI로 만들었다고 밝힌 히트곡 8곡에 AI Music 탐지기를 돌려 봤습니다](https://news.hada.io/topic?id=38792)
+- [미국 정부와 프런티어 AI 연구소들이 오픈웨이트 AI 모델 퇴출을 서두른다는 소문](https://news.hada.io/topic?id=38793)
+- [코드를 시각화하면 큰 도움이 됨](https://news.hada.io/topic?id=38794)
+- [미 하원 법안 2건, KYC 확인과 가중치 공개 금지로 오픈웨이트 AI 겨냥](https://news.hada.io/topic?id=38795)
+- [Show GN: STAFF AI MES - 말로 묻고 시키는 제조 공장용 업종별 MES 시연](https://news.hada.io/topic?id=38796)
+- [x86-64 레벨은 실제 하드웨어와 맞지 않음](https://news.hada.io/topic?id=38797)
+- [AI가 암호를 깼다는 소식, 어떤 암호가 왜 위험한지 톺아보기](https://news.hada.io/topic?id=38798)
+- [Show GN: 명령어를 입력해서 읽는 터미널 모바일 청첩장 (테마 6종, 오픈소스)](https://news.hada.io/topic?id=38799)
+- [당신의 아들은 오픈소스 AI 해커인가요?](https://news.hada.io/topic?id=38800)
+- [Romacs: Rust로 구현한 Emacs, 180배 빨라지고 마침내 멀티스레드 지원](https://news.hada.io/topic?id=38801)
+- [Show GN: 여러 AI 구독의 5시간·주간 한도를 모아 보는 Android 앱 QuotaHub](https://news.hada.io/topic?id=38802)
+- [Claude가 추론을 숨기려 만들어낸 언어, 국제언어학올림피아드 메달리스트가 해독](https://news.hada.io/topic?id=38803)
+- [코드 리뷰를 없애거나 AI에 맡기기 전에: 사람에게 남는 리뷰는 무엇인가](https://news.hada.io/topic?id=38804)
+- [Show GN: 개발자 체험 - 코드 속 틀린 줄을 찾으며 개발자 커리어 100주를 보내는 게임](https://news.hada.io/topic?id=38805)
+- [Show GN: Usage.day - Claude·ChatGPT·Gemini 같은 AI 사용량을 휴대폰 위젯과 데스크톱, 웹 어디에든 띄워두는 ...](https://news.hada.io/topic?id=38806)
+- [HDCP 2.x 깨기, 1부: 펌웨어 속의 키](https://news.hada.io/topic?id=38810)
+- [사전학습 데이터는 AI의 정렬 실패에 큰 영향을 줄 수 있음](https://news.hada.io/topic?id=38811)
+- [Anthropic CEO Dario Amodei는 TRACE Act로 개방형 LLM을 파괴하려 한다](https://news.hada.io/topic?id=38812)
+- [Show GN: [Exit: 개발자 키우기] 일하면서 플레이 하는 방치형 웹 게임 v2](https://news.hada.io/topic?id=38814)
+- [이런, 우리 모두 Microsoft에 의존했다가 또 데였다](https://news.hada.io/topic?id=38815)
+- [전 세계 여권, 비자, 출입국 시스템 침해](https://news.hada.io/topic?id=38816)
+- [OpenFace - 공개 AI 모델과 데이터셋을 보존하는 분산 아카이브](https://news.hada.io/topic?id=38817)
+- [AI로 진짜 픽셀 아트 게임을 만드는 방법](https://news.hada.io/topic?id=38818&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [STOP CSAM 법안을 막아야 한다](https://news.hada.io/topic?id=38819&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [VAGUE Desktop Project - AI를 명시적으로 배제하는 CDE 포크 데스크톱 환경](https://news.hada.io/topic?id=38820&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [HashiCorp, 침해 사고 관련 업데이트 44시간째 없어](https://news.hada.io/topic?id=38821&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [GPT-6.3 Astra 출시 - 오디오와 동영상을 직접 이해하고 장시간 작업 모드 추가](https://news.hada.io/topic?id=38823&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [영국 경찰, 활동가를 상대로 휴대전화 데이터 추출 기술 사용한 사실 드러나](https://news.hada.io/topic?id=38824&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Claude가 내 Kindle 책의 DRM을 제거하려는 줄 알고 작업을 중단했다](https://news.hada.io/topic?id=38825&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [암호학 연구자들, Anthropic과 OpenAI에 최신 AI 모델 접근권 요구](https://news.hada.io/topic?id=38826&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Pi용 유료 모델 게이트웨이 Radius 정식 출시](https://news.hada.io/topic?id=38830&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: Baton - Claude Code·Codex·Antigravity·OpenCode를 하나로 묶는 로컬 AI 코딩 대시보드](https://news.hada.io/topic?id=38832)
+- [jank가 ClojureNative로 이름을 변경함](https://news.hada.io/topic?id=38834&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [보여주기식 정형 검증](https://news.hada.io/topic?id=38835&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [1.111B Class .xyz 도메인, 연간 약 1달러의 숫자 전용 도메인](https://news.hada.io/topic?id=38836&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬](https://news.hada.io/topic?id=38837&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [AI 네이티브 기업에 ‘괴짜 발명가’가 필요한 이유](https://news.hada.io/topic?id=38839&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [GPT-6.3 Astra, AA 평가에서 Claude Fable 5.2보다 1점 낮고 과제당 비용은 약 4분의 1](https://news.hada.io/topic?id=38840&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
 
 ## Tech Feeds
 
-[채널별 원본](/tech/2026%EB%85%8412%EC%9B%94/2026-12-11_NetSuite%EC%9D%98-OAuth-2.0%EC%9C%BC.md)
-
-### DeNA Engineering
-
-#### NetSuite의 OAuth 2.0으로 토큰 발급하기 ~TBA 폐지에 대비하여~
-원문: https://engineering.dena.com/blog/2026/12/netsuite-oauth2/
-
-- NetSuite는 API 인증에 사용되던 TBA(Token-Based Authentication)에 대해 2027.1 버전에서 신규 연동 생성을 중단하고 2028.2 버전에서 기존 연동 지원까지 종료(SuiteAnalytics Connect 제외)할 예정이며, DeNA 팀은 2026년 12월 기준 이용처 전체의 OAuth 2.0 전환을 완료했다.
-- DeNA에서는 사내 시스템이 NetSuite API를 직접 호출할 때 발생하는 레이트 리밋을 피하기 위해, 쓰기 요청을 큐에 쌓아 정기 전송하는 nscast와 레코드를 자체 DB에 보관하는 nsmirror 두 자체 개발 시스템을 경유해 RESTlet을 호출한다.
-- NetSuite의 OAuth 2.0에는 사용자가 브라우저에서 승인해 토큰을 받는 승인 코드 부여 플로우와 인증서로 JWT에 서명해 토큰을 받는 클라이언트 자격 증명(머신 간) 플로우가 있다.
-- 승인 코드 부여 플로우는 리프레시 토큰 유효기간(초기값 168시간) 만료 시마다 사람이 다시 승인해야 하므로, 지속 가동되는 시스템 연동을 위해 사용자 개입이 불필요한 클라이언트 자격 증명 플로우를 선택했다.
-- NetSuite 측에서는 기능 활성화(SuiteCloud에서 OAUTH 2.0과 클라이언트·서버 SuiteScript 활성화), 롤 권한 부여, 인테그레이션 생성, 인증서 등록 등 네 가지 설정을 진행해야 한다.
-
-### LY Corporation Tech Blog (KO)
-
-#### 동료들의 AI 활용 문턱을 낮추는 사람들: LINE AI Evangelist를 만나다
-원문: https://techblog.lycorp.co.jp/ko/line-ai-evangelists
-
-- LINE Plus는 전사 기술 조직에서 20명의 개발자를 AI Evangelist로 선발해 근무 시간의 약 5~10%를 공식 배정하고, AI 활용 상담·사례 공유·워크숍 운영·도구 조사를 정식 업무로 인정한다.
-- AI Evangelist는 생산성을 높이는 업무 방식을 만드는 실천가, Slack과 실시간 세션으로 팁을 나누는 공유자, 새로운 도구를 직접 시험하는 탐험가라는 세 가지 공통점을 가진다.
-- 인터뷰에 참여한 황건구·이가영·강동훈은 AI Evangelist를 동료의 일을 대신하는 것이 아니라 AI에 맡길 부분을 깨닫고 심리적 장벽을 넘도록 돕는 역할로 설명하며, 핵심 역량으로 소통과 공감 능력 및 먼저 움직이는 태도를 꼽았다.
-- 강동훈과 황건구는 AI가 지적에 무조건 사과하거나 사용자의 편향을 되돌려 주지 않도록 합리적 근거가 있으면 반박하거나 지시를 비판적으로 검토하라고 요구하는 프롬프트를 사용한다.
-- 이가영은 요청에 모호한 부분이 있을 때 AI가 임의로 추측하지 말고 먼저 질문하도록 지시하는 프롬프트를 활용하며, 강동훈은 모르는 것이 생겼을 때 미루지 않게 되었다고 밝혔다.
+[채널별 원본](/tech/2026%EB%85%8412%EC%9B%94/2026-12-12_%EC%96%B8%EC%A0%A0%EA%B0%80-%ED%8C%9D%EC%BD%98%EC%9D%84-%ED%95%9C-%EC%86%90%EC%97%90-%EB%93%A4%EA%B3%A0-%EB%AA%A8%EB%93%A0-%EA%B2%83.md)
 
 ### Tabelog Tech Blog
 
-#### AI가 만든 PR, 리뷰어는 무엇을 보고 머지하는가: 인지 비용을 낮추는 SAST 대응 설계
-원문: https://tech-blog.tabelog.com/entry/advent-calendar-20261211
+#### 언젠가 팝콘을 한 손에 들고 모든 것을 맡기기 위해, 지금은 아직 AI의 질문에 답하고 있다
+원문: https://tech-blog.tabelog.com/entry/answering-ai-questions-outside-development-lifecycle
 
-- Tabelog는 Rails 정적 분석 도구인 Brakeman을 SAST로 도입해 CI가 새 경고를 1건씩 Issue로 등록하도록 했으며, 다른 곳의 방어로 실제 공격이 성립하지 않는 과검지 지적도 향후 변경 시 방어가 풀리는 것을 막기 위해 원칙적으로 탐지되지 않는 코드로 수정하기로 했다.
-- 수작업 공수를 줄이기 위해 모든 수정 PR은 AI 에이전트 Devin이 생성하고 최종 머지 판단은 해당 코드를 담당하는 팀의 엔지니어가 맡으며, 리뷰어의 인지 비용을 낮추기 위해 어느 PR에서나 같은 위치에 동일한 근거가 나열되는 PR 본문 형식을 도입했다.
-- Devin은 세션마다 독립된 개발 환경을 제공해 재현 확인과 동작 확인을 병렬로 수행할 수 있어 선택되었고, Devin에게 전달하는 프롬프트는 로컬 환경의 Claude Code로 작성한다.
-- 병렬 실행 시 충돌을 막기 위해 같은 파일의 지적은 하나의 태스크로 묶으며, 부모 세션 아래 분석·수정 전 Brakeman 재현·선행 테스트 작성·수정 및 공격계 테스트 통과 확인·동작 확인·PR 작성의 6단계를 각 자식 세션이 순차 담당한다.
-- 초기 검증에서는 단일 세션에 전 공정 절차를 지시했을 때 AI가 긴 출력을 요약하면서 검증 결과가 누락되거나 CI 실패를 기존 master 문제로 치부하며 절차를 지키지 않는 문제가 나타났다.
-
-### ZOZO TECH BLOG
-
-#### 기존 iOS 앱에서 AI 봇으로 무엇을 할 수 있는지 시험하다 — 툴 설계와 탭 조작 UX
-원문: https://techblog.zozo.com/entry/ios-anthropic-bot
-
-- ZOZO 글로벌 앱부 iOS 블록의 필자는 기존 iOS 앱에 AI 챗봇을 통합해 앱 내 조작, 화면 및 데이터 제시, 사용자 선호 학습을 검증하는 사내 PoC를 진행했다.
-- iOS 26의 Foundation Models Framework는 iPhone 15 Pro 이상 기기 제한과 언어 설정 제약이 있고 당시 애플 외 LLM을 쓸 수 없어, 향후 웹 기반 채팅 UI의 iOS·Android 공유 가능성까지 고려해 TypeScript SDK를 선택했다.
-- Anthropic의 네이티브 Swift SDK가 없어 이번 PoC에서는 SwiftUI로 UI를 구현하고 트랜스파일한 JavaScript 앱을 비표시 WebView 컨테이너 안에서 실행하는 방식을 채택했다.
-- API 키 직접 내장 시 통신 감청으로 인한 키 유출 위험이 있어 본 구성은 검증 목적에 한정되며, 상용 환경에서는 자사 서버를 경유해 API를 호출하거나 단말 상태 조작을 위한 양방향 통신 경로가 필요하다고 설명했다.
-- 임베디드 JavaScript 봇과 네이티브 Swift 코드 간 통신에서는 WKWebView의 evaluateJavaScript 함수를 이용해 JavaScript 측 함수를 호출하고 메시지를 전달한다.
-
-### 字节跳动技术团队 (ByteDance Tech)
-
-#### EFS Agentic Workspace: AI Agent를 위한 고성능 파일 워크스페이스
-원문: https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525515&idx=3&sn=f3ca0b777459d24155c3a7b58a05e4f6
-
-- AI Agent가 단순 질의응답을 넘어 작업을 수행하게 되면서 스토리지는 샌드박스 오프라인 상태의 파일 입출력, 표준 POSIX 시맨틱과 세션 간 상태 연속성, 규모 확장에 따른 신속한 마운트와 통합 관리를 요구받는다.
-- 기존 파일 스토리지는 파일시스템 단위로 리전·네트워크·디렉터리 권한을 반복 구성해야 해 대규모 Agent 환경에서 운영 부담이 크며, 이를 해소하기 위해 디렉터리 공간 단위 PaaS 오케스트레이션 서비스인 EFS Workspace가 설계되었다.
-- EFS Workspace는 리전 단위 자원 관리 컨테이너로서 다중 가용 영역에 사전 생성된 Filespace 풀을 유지하고, 비즈니스 템플릿에 맞춰 Filespace를 자동 할당해 사용자가 하위 파일시스템이나 가용 영역 분포를 의식하지 않게 한다.
-- Agentic Workspace는 화산엔진 클라우드 샌드박스 및 AgentKit과 연동되며, 샌드박스의 FSX 클라이언트 마운트와 사용자·상위 시스템의 S3 API 접근을 병행하는 이중 경로로 사전 데이터 적재와 콜드 스타트 단축을 지원한다.
-- 또한 샌드박스 해제 후에도 코드와 중간 산출물을 보존해 다른 샌드박스에서 작업을 이어갈 수 있으며, 파일 락으로 단일 Filespace에 만 개 수준 샌드박스 동시 마운트를 지원하고 디렉터리 격리를 통해 최대 100 PiB 용량, 조 단위 파일 수, 백만 급 IOPS를 제공한다.
-
-#### OpenViking 콘텐츠 이해 거대 모델, OmniDocBench SOTA 기록 경신
-원문: https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525515&idx=2&sn=db6f527a77589b1d82909f6658404297
-
-- OpenViking Understanding API의 콘텐츠 이해 거대 모델 업그레이드는 결과물이 깔끔해 보여도 의미가 달라지는 어려운 수식 기호와 복잡한 표의 행·열 정렬 오류를 중점적으로 개선했다.
-- 경계선이 없는 표의 빈 셀을 건너뛰어 헤더와 수치가 어긋나거나 연도-사건 표의 상단 행이 잘못 병합되는 사례에서 비교 모델들과 달리 Understanding API는 빈 열 위치와 10쌍의 대응 관계를 모두 복원했다.
-- 수식 인식에서는 적분 기호 내부의 평균 가로선, 병렬 방정식 그룹 분리, 복합 위첨자 계층, 화살표 상하 주석 위치, 아래첨자 속 위첨자 등 기호 간 위치와 계층 관계를 원문 그대로 유지했다.
-- 2026년 12월 10일 기준 공식 벤치마크에서 Understanding API는 OmniDocBench v1.6_full 98.58점(PaddleOCR-VL-1.8 대비 1.15점 우위)과 PureDocBench 80.45점(2위 대비 0.76점 우위)으로 모두 종합 SOTA를 달성했다.
-- 벤치마크 재현 스크립트는 GitHub에 오픈소스로 공개되었으며, 업그레이드된 문서 파싱 기능은 Understanding API에서 첫 50개 문서까지 무료로 시험 사용할 수 있다.
-
-#### 하드웨어는 준비됐다, 초고화질은 어떻게 따라갈까? 화산엔진, PICO에 AI 화질 향상 엔진 제공
-원문: https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525515&idx=1&sn=f12cd7b5ef6ae532a07105f7cd182afb
-
-- PICO Space Pro와 Seedance Space 기반의 180도 양안 입체 VR 영상에서는 넓은 시야각과 가까운 시청 거리 때문에 얼굴 흐림, 질감 부족, 시야 영역 간 부자연스러운 연결 문제가 일반 화면보다 두드러진다.
-- 화산엔진 비디오 클라우드는 VR 영상에 전체 프레임 초고해상도를 직접 적용할 때 생기는 연산·VRAM 제약, 투영 왜곡, 좌우안 불일치 문제를 해결하기 위해 VR 전용 AI 화질 향상 솔루션을 선보였다.
-- 이 솔루션은 VR 공간 표현을 분석한 뒤 모델 처리에 적합한 평면 뷰로 투영 변환해 4K급 콘텐츠를 8K급으로 향상시키고, 분할·중첩 융합과 시간적 일관성 제약을 적용해 몰입형 시야로 재매핑하며 정면 중앙 시야의 디테일을 우선 확보한다.
-- 인물 얼굴, 머리카락, 의상, 암석, 수면, 건축물 경계 등 근거리 VR 시청 시 취약한 부분은 단순 샤프닝이 아닌 생성형 방식으로 자연스러운 질감과 경계 디테일을 보완해 과도한 샤프닝으로 인한 이질감을 줄인다.
-- 화산엔진은 기존 대형 스크린 8K 초고해상도 기술을 VR과 파노라마·몰입형 공간 콘텐츠로 확장해 분할·향상·융합·품질 검사를 단일 프레임워크로 처리하는 재사용 가능한 엔지니어링 파이프라인을 구축했다.
+- 타베로그는 사양과 시나리오를 주면 AI가 코드 작성부터 테스트와 리뷰까지 수행하는 소프트웨어 팩토리를 일부 안건에 시험 도입했으며, 사람이 없어도 돌아가는 다크 팩토리를 장기 목표로 삼고 있다.
+- 현재는 사양과 시나리오를 사람이 정해야 하므로, 저자는 요건 정의와 설계를 AI에 맡기기 위해 개발 공정 밖에 조사·논의용 디렉터리를 두고 AI의 질문에 사람이 답하면 AI가 요건 정의서·ADR·설계서에 배분해 반영하는 방식을 시도했다.
+- 이 방식은 grill-me 스킬과 달리 답변을 어느 문서에 반영할지까지 AI가 분류하며, 설계 중 드러난 누락 요건도 요건 정의서로 되돌릴 수 있는 구조를 갖췄다.
+- 실제 대상은 5개 계통으로 분산된 약 1,000행의 예약 재고 참조 처리로, 여러 시스템이 호출하는 Facade의 21개 메서드와 화면 결과·표시 속도·DB 조회 수·재고 계산 자체는 유지한 채 내부 처리만 하나로 통합하는 리팩토링이었다.
+- AI에게 요건·코드·재고 도메인 컨텍스트를 제공해 설계 진행을 위한 결정 사항을 질문하게 한 결과, 결정 사항 10건과 ADR 14건 및 자료 24개 파일이 정리되었고 1인이 다른 업무와 병행해 조사부터 설계서까지 2~3일 만에 마쳤다.
 
 ### Google Official Blog
 
-#### 지능형 안경 출시: 프레임을 최대한 활용하는 10가지 방법
-원문: https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/
+#### 2026년 나노 바나나(Nano Banana) 주요 트렌드 14선
+원문: https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/
 
-- 구글은 젠틀몬스터(Gentle Monster)와 와비 파커(Warby Parker)의 온라인 및 오프라인 매장에서 지능형 안경 판매를 시작했다.
-- 사용자는 'Hey, Gemini…'로 제미나이를 호출하고 내장 카메라로 보는 대상을 보여주며 냉장고 재료 기반 저녁 메뉴 추천, 식물 상태 확인, 설명서 없는 기기 설정 등의 도움을 받을 수 있다.
-- 구글 번역이 적용되어 안경테 터치패드를 길게 누른 뒤 'start live translation'이라고 말하면 배경 소음을 걸러내고 화자의 자연스러운 어조에 맞춰 70개 이상의 언어를 귀로 실시간 번역해 준다.
-- 메뉴판이나 지하철 노선도, 도로 표지판 같은 인쇄된 텍스트를 바라보며 제미나이에게 내용을 물어보면 즉시 번역을 확인할 수 있다.
-- 오픈형(open-ear) 스피커를 통해 주변 소리를 놓치지 않으면서 오디오를 비공개로 유지할 수 있으며, 유튜브 뮤직·스포티파이·애플 뮤직 재생, 블루투스 미디어 스트리밍, 지메일 및 검색 등 사용자 지정 구글 앱과 과거 대화를 연결한 퍼스널 인텔리전스(Personal Intelligence) 맞춤형 답변을 지원한다.
+- Google은 개별 객체나 텍스트를 골라 편집하고 이미지를 레이어로 분리하며 투명 배경 생성과 편집 간 캐릭터 일관성 유지를 지원하는 이미지 모델 Nano Banana 3를 이번 주 공개했다.
+- 이번 게시물은 2026년을 마무리하며 커뮤니티 이용자들이 Gemini에서 시도한 주요 Nano Banana 활용 트렌드들을 정리해 소개한다.
+- Color grading 트렌드에서는 인디고 그림자와 구리빛 광채, 청록색과 따뜻한 텅스텐 조명처럼 차가운 톤과 따뜻한 톤을 조합해 디지털 사진에 영화 같은 색보정을 입혔다.
+- Playful branding에서는 일상 제품을 광고 포스터나 금속·얼음·천 재질의 로고로 재구성했고, Field guides에서는 빈티지 카메라 등의 내부 부품을 공중에 분해해 라벨을 붙인 분해도 스타일을 제작했다.
+- Travel posters, Miniature worlds, Creative typography 트렌드에서는 랜드마크나 종이 공예 여행 포스터, 머그잔 속 빵집이나 책 위 야시장 같은 미니어처 장면, 3D 풍선 글자 타이포그래피 등이 활용됐다.
 
-#### 미국 농가 지원을 위한 미국농업인연맹(AFBF)과의 협력
-원문: https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/
+#### 헬스케어와 AI 분야에서 연구 성과를 공개해 온 10년
+원문: https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/
 
-- 구글은 미국농업인연맹(AFBF) 및 산하 주·카운티 지부와 4가지 이니셔티브를 중심으로 한 다년간의 파트너십을 발표했다.
-- 구글은 2027 AFBF 농업 혁신 챌린지(Ag Innovation Challenge)의 주요 스폰서로 참여해 결선 진출 농촌 스타트업에 자금, 기술 엔지니어링 멘토링, 팀당 최대 20만 달러의 구글 클라우드 컴퓨팅 크레딧을 제공한다.
-- AFBF 직원과 전국 회원 농가 가족에게 구글 AI 프로페셔널 수료증(Google AI Professional Certificate) 과정을 무료로 제공해 일상적인 농업 운영에 AI를 활용할 수 있도록 지원한다.
-- 주 및 카운티 농업인연맹과의 협력을 확대해 구글의 지역 운영 및 기술에 대한 피드백을 수집하고 해결하기 위한 전담 내부 자원을 구축한다.
-- 농가들은 구글 어스 엔진, WeatherNext 3, Vertex AI 기반 정밀 농업 플랫폼(Taranis, Agrow Analytics)을 이용할 수 있으며, Google.org가 지원한 CottonAce 앱은 살충제 사용량을 25% 줄이고 농가 수익을 20% 늘린 데 이어 옥수수·밀·쌀 등으로 모델을 확장하고 있다.
-
-#### 구글의 최신 사기 및 스캠 주의보
-원문: https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/
-
-- 구글은 거짓 긴박감이나 권위 사칭 등 실제 사기 수법을 안전하게 체험하며 대처 능력을 기르는 게임 기반 프로그램 'Be Scam Ready'의 현지어 번역을 확대했다.
-- 최신 스캠 주의보는 구글 분석가들이 식별한 5가지 진화형·계절성 사기 유형과 이에 대한 대응 조치를 안내한다.
-- 최근 6개월간 나타난 기업 발신자 사칭(Business sender spoofing) 수법에서는 사기범들이 위조 서류로 메시징 앱에 가짜 기업 프로필을 만든 뒤 '은행 크레딧'이나 미납 통행료를 빌미로 악성 QR 코드가 포함된 긴급 문자를 보낸다.
-- 사용자가 해당 링크를 누르거나 QR 코드를 스캔하면 키 입력을 기록하고 가짜 은행 팝업이나 인증 창을 띄워 로그인 정보를 실시간으로 탈취하는 숨겨진 소프트웨어가 몰래 설치될 수 있다.
-- 구글은 2026년 6월 미국 연방 법 집행 기관 및 통신사들과 함께 피싱 조직 'Outsider'를 상대로 민사 소송을 제기해 수천 개의 사기 사이트를 폐쇄하고 관련 메시징 사기 노출을 40% 이상 줄였으며, 안드로이드·픽셀의 실시간 탐지 기능과 패스키(Passkeys) 사용을 통한 계정 보안을 권고했다.
-
-#### 실제 환경 오디오를 위한 정확하고 견고한 음성 전사 모델
-원문: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
-
-- 구글은 새로운 명명 체계를 처음 적용한 제미나이 오디오 모델 'Gemini Transcribe Live 1'과 'Gemini Transcribe 1'을 발표했으며, 두 모델 모두 인식률 향상을 위해 최대 1,000개의 사용자 지정 용어 추가를 지원한다.
-- Gemini Transcribe Live 1은 실시간 스트리밍 음성 에이전트, 8kHz 전화 통화, 잡음 속 짧은 응답 및 영숫자 인식에 맞춰 설계되었고, Gemini Transcribe 1은 최대 8시간 오디오의 배치 전사와 단어 수준 타임스탬프 및 15분 미만 녹음에서의 최대 8명 화자 구분을 제공한다.
-- Voice Arena 벤치마크에서 Gemini Transcribe Live 1은 스트리밍 부문 단어 오류율(WER)과 개체명(entity) 정확도 모두 1위, 사전 녹음 오디오 부문 3위를 기록했다.
-- Artificial Analysis 벤치마크에서 Gemini Transcribe Live 1은 스트리밍 WER 2.6%(전체 3위)를 달성했고, Gemini Transcribe 1은 비스트리밍 WER을 이전 모델(Gemini 3.5 Transcribe)의 2.6%에서 2.2%로 낮췄다.
-- Gemini Transcribe Live 1은 88개 언어를 지원하며 12개 지역 SVQ 스트리밍 벤치마크와 Voice Arena의 7개 평가 억양 모두에서 선두를 기록했고, Gemini Transcribe 1은 93개 언어를 지원하며 두 모델 모두 FLEURS의 25개 주요 언어에서 일관되게 낮은 WER을 보였다.
-
-#### SynthID Detector 신규 업데이트 공개
-원문: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/
-
-- SynthID Detector가 업로드된 이미지, 동영상, 오디오에서 C2PA 콘텐츠 자격 증명(Content Credentials)을 확인할 수 있게 되었다.
-- C2PA 확인 기능은 비가시적 SynthID 워터마크 탐지와 함께 하나의 환경에서 제공된다.
-- 탐지 대상 SynthID 워터마크에는 구글과 오픈AI, 엔비디아, 카카오, 애플을 비롯해 신규 파트너인 헤이젠(HeyGen)의 워터마크가 포함된다.
-- 구글 클라우드는 이미지용 Verify AI API를 정식 출시(GA)했다.
-- Verify AI API는 C2PA 콘텐츠 자격 증명과 폭넓은 AI 이미지 탐지 기능을 단일 API로 통합해 제공한다.
-
-#### 구글과 다양한 플랫폼으로 확대되는 UCP 결제 기능
-원문: https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/
-
-- 구글이 업계와 공동 개발한 오픈 표준 UCP(Universal Commerce Protocol)는 이미 제미나이 앱, AI 모드, 검색 내 일반 상품 목록에 적용되어 수십만 개 브랜드가 활용하고 있다.
-- 이번 주부터 미국에서 모바일과 거실 TV 환경의 유튜브 광고 내 UCP 기반 결제가 정식 출시되어 Google Pay로 바로 구매할 수 있다.
-- 유튜브 광고의 UCP 결제는 Google Ads와 Display & Video 360의 디맨드젠(Demand Gen) 및 실적 최대화(Performance Max) 캠페인에서 작동하며 Google Merchant Center 피드의 상품과 재고를 반영한다.
-- BigCommerce, Salesforce, Stripe와의 신규 이커머스 플랫폼 연동이 적용되고(PayPal과 WooCommerce도 추후 지원 예정), Shopify는 미국, 캐나다, 호주의 모든 적격 판매자로 UCP 결제를 확대한다.
-- 판매자는 UCP 환경에서도 공식 판매자(merchant of record)로서 직접적인 고객 관계를 유지하며, 장바구니 이동(Cart Transfer)과 신원 연결(Identity Linking) 기능도 지원된다.
-
-#### Playground, 전 세계 더 많은 국가와 언어로 서비스 확대
-원문: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/
-
-- 지난 10월 미국에서 출시된 Playground는 코드를 작성하지 않고 아이디어 설명만으로 게임을 만들 수 있는 서비스다.
-- Playground가 인도, 캐나다, 아르헨티나, 칠레, 스위스, 남아프리카공화국 등 30개국 이상으로 서비스 지역을 확대한다.
-- 지원 언어는 40개 이상으로 제공된다.
-- 사용자는 Explore에서 커뮤니티 게임을 플레이하거나 직접 만든 게임을 링크로 공유하고, 리더보드 순위 경쟁에 참여하며, 글로벌 커뮤니티에 게시할 수 있다.
-- Playground는 브라우저 기반으로 동작하며 모바일과 데스크톱 모두에서 playground.google을 통해 이용과 제작이 가능하다.
-
-#### 미국의사협회(AMA), 의료진을 위한 구글 AI 교육 과정 도입
-원문: https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/
-
-- 미국 최대 의사 단체인 미국의사협회(AMA)가 회원들에게 'Google AI for Healthcare Professionals Certificate' 과정을 무료로 제공하기 시작했다.
-- 구글 소속 의사들이 개발해 지난 10월 출시된 이 자율 학습 과정은 5시간 이내에 이수할 수 있도록 설계되었다.
-- 교육 과정에는 책임감 있는 AI 활용법, 복잡한 의학 개념을 쉬운 환자 안내문으로 작성하는 방법, 최신 연구 요약, 근무 일정 편성 및 부서 프로토콜 검토 같은 비임상 행정 업무 효율화 기법이 포함된다.
-- 자격을 갖춘 참가자는 최대 5.0 평생의학교육(CME) 학점을 취득할 수 있다.
-- NYU 그로스만 의과대학, 앨라배마 대학교 버밍엄(University of Alabama at Birmingham), 투로 대학교(Touro University)도 교수진과 전공의, 의대생에게 이 과정을 제공하고 있다.
-
-#### Search Live, 음성 대화에 새로운 시각적 응답 기능 추가
-원문: https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
-
-- Search Live는 새로운 Gemini 4 Live 모델을 활용해 음성 대화를 보완하는 한눈에 보기 쉬운 시각적 응답을 화면에 제공한다.
-- 안드로이드와 iOS용 Google 앱에서 Live 아이콘을 탭하고 비디오를 활성화한 뒤 질문하면 기능을 이용할 수 있다.
-- 대화하는 동안 핵심 세부 정보와 더 자세히 살펴볼 수 있는 웹 링크가 화면에 실시간으로 표시된다.
-- 화면에 나타나는 텍스트와 시각 자료는 질문에 맞춰 구성되어 단계별 안내, 비교 정보, 지역 매장 목록 등을 대화를 끊지 않고 빠르게 참고할 수 있다.
-- 이 업데이트는 전 세계에 출시되어 바로 사용할 수 있다.
-
-#### 12월 Demand Gen Drop으로 2027년 신규 수요 창출하기
-원문: https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/
-
-- Gemini Omni 기반의 이미지 및 동영상 향상 기능을 활성화하면 유튜브와 구글 디스플레이 채널 전반에 맞춰 에셋을 다양한 형식과 화면 비율로 확장할 수 있다.
-- 채널 성과 보고서를 통해 각 Demand Gen 노출 영역의 목표 기여도를 확인하고, 채널 우선순위 지정으로 CPA 또는 ROAS 목표 범위 내에서 성과가 높은 채널에 지출을 유도할 수 있다.
-- 유튜브에서 Shoppable CTV와 Commerce Media Suite 내 Demand Gen을 활용해 탐색에서 구매로 이어지는 경로를 단축하는 쇼핑 가능한 광고를 집행할 수 있다.
-- Google 태그 게이트웨이와 Data Manager로 데이터 강도를 높이고, 조회 후 전환 최적화 및 캠페인 유형 어트리뷰션을 통해 증분 가치를 입증할 수 있다.
-- 2026년 한 해 동안 Demand Gen은 유튜브 등 구글의 시각적 채널에서 고객 확보를 지원했으며, 2027년 캠페인을 위해 The YouTube Performance Four 채택과 Demand Gen Drops Hub 확인이 안내되었다.
-
-#### Gemini의 새로운 연결 앱으로 더 많은 할 일 위임하기
-원문: https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/
-
-- Gemini에는 현재까지 70개 이상의 연결 앱이 출시되어 여러 앱을 오가지 않고 한곳에서 일상적인 할 일을 위임할 수 있다.
-- 생산성 및 업무 분야에서는 any.do로 캘린더와 할 일 목록을 관리하고 ReadAI로 회의 요약을 받을 수 있다.
-- 비즈니스·창의성 및 홈 분야에서는 GoDaddy로 도메인 사용 가능 여부를 확인하고, Hublocal로 매장 인사이트를 보며, Realtor.com으로 주택을 검색할 수 있다.
-- 건강 및 웰니스 분야에서는 Calm과 Cost Plus Drugs로 휴식 지원 및 약가·지역 약국 비교가 가능하며, 향후 Gemini 앱과 Search에서 Apple Health 등 건강 앱을 연결해 피트니스 인사이트를 제공하는 기능도 추가될 예정이다.
-- 연결된 앱은 Gemini 설정에서 연동하거나 채팅 중 @ 멘션을 입력하거나 프롬프트에 앱 이름을 적어 사용할 수 있다.
-
-#### Chrome의 Gemini 스킬 3가지 업데이트로 더 많은 작업 처리하기
-원문: https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/
-
-- Chrome 내 Gemini의 스킬 기능은 출시 이후 수백만 개가 생성되었으며, 이번 업데이트를 통해 참조 파일 추가, 대화형 제작, 자동 적용의 세 가지 기능이 제공된다.
-- 스킬 지침과 함께 스타일 가이드나 식단 제한 사항 같은 참조 파일을 추가하면 긴 프롬프트 없이도 초안 검토, 열린 탭 요약, 예산 기준 제품 비교 등에 맥락을 활용할 수 있다.
-- Chrome 내 Gemini와 대화하며 원하는 기능을 설명하면 확인 질문을 거쳐 스킬을 만들어 주며, 기존 라이브러리 스킬을 수정하거나 오픈 SKILL.md 형식으로 가져오고 다운로드할 수 있다.
-- 모든 스킬은 저장 전 프롬프트 인젝션 같은 악성 동작과 악성 링크·도메인·피싱 사이트 포함 여부를 확인하기 위해 VirusTotal 검사를 거친다.
-- Gemini는 사용자가 보고 있는 페이지와 작업 내용에 맞는 저장된 스킬을 자동으로 적용할 수 있으며, 사용자는 스킬별 자동 사용 설정을 전환하거나 / 또는 +를 통해 직접 실행할 수 있다.
-
-#### Fitbit Air, 12가지 신규 운동 및 수영 심박수 측정 등 업데이트 추가
-원문: https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/
-
-- Google Fitbit Air의 최신 소프트웨어 업데이트가 배포되었다.
-- 이번 업데이트를 통해 수영 운동 중 심박수를 측정하는 기능이 추가되었다.
-- 농구, 복싱, 산악자전거, 피클볼, 축구 등 12가지 새로운 스포츠 종목을 기록할 수 있다.
-- 운동 시 칼로리 소모량 추정 정확도와 걸음 수 추적의 일관성이 향상되었다.
-- Google Health 앱에서의 데이터 동기화가 이전보다 안정적으로 개선되었다.
-
-#### Dispatch, REPLACED, OKU 등 인디 게임, Googlebook 및 여러 기기용으로 출시
-원문: https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/
-
-- 수상 경력을 보유한 게임 Dispatch와 REPLACED가 Google Play에 출시되어 체험 및 구매가 가능하다.
-- Chosen by Odin, OKU, Super Battle Golf, over the hill, Wanderburg, Long Gone, Fabledom, Low Budget Repairs, Airframe Ultra 등 2027년 출시 예정작의 사전 등록이 시작되었다.
-- 각 타이틀은 새로운 Googlebook을 비롯해 Android 모바일, 태블릿, Windows PC 환경에 최적화된다.
-- 클라우드 저장 기능을 통해 Googlebook과 다른 기기 간에 진행 상황을 유지하며 이어서 플레이할 수 있다.
-- 한 번의 구매로 여러 화면에서 게임을 이용하는 Buy Once, Play Anywhere 정책이 적용되며 구매 시 게임 아이템, 향후 구매, 실물 상품에 활용 가능한 Play Points가 적립된다.
+- Google은 10년 전 예방 가능한 실명의 주요 원인인 당뇨병성 망막병증을 딥러닝으로 탐지하는 논문을 JAMA에 발표하며 연구 방법과 데이터셋 세부 사항, 한계점을 의학계 동료 심사자들에게 공개했다.
+- 해당 논문은 10년 동안 50만 회 이상의 조회수와 1만 회의 인용을 기록했으며, 지난 10년간 Google과 외부 임상 파트너들은 동료 심사와 공개 프리프린트를 통해 300편 이상의 과학 출판물을 발표했다.
+- 지난 10년의 연구는 JAMA 논문에 담긴 단일 작업 특화형 딥러닝에서 재학습 없이 여러 작업을 수행할 수 있는 범용 의료 연구 모델로 변화해 왔다.
+- 임상 인지·선별·예측 분야에서는 3D 망막 스캔, 저선량 CT 폐암 선별, 피부과, 유방암 선별 연구와 함께 전자의무기록·급성 신손상 예측 모델링 및 망막 사진으로 심혈관 위험 인자를 추정하는 oculomics 연구가 진행됐다.
+- 유전체학 및 구조생물학 분야에서는 DeepVariant, 인간 범유전체 참조 초안, AlphaMissense가 유전적 변이 해석을 발전시켰으며 AlphaFold 2는 약 57,000회 인용됐다.
 
 ### Google DeepMind
 
-#### 실제 환경 오디오를 위한 정확하고 견고한 음성 전사 모델 공개
-원문: https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
+#### 전력망 혼잡 완화하기
+원문: https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
 
-- Google DeepMind는 새로운 명명 체계를 도입한 첫 Gemini Audio 모델인 Gemini Transcribe Live 1과 Gemini Transcribe 1을 발표했으며, 두 모델 모두 인식률 향상을 위해 최대 1,000개의 사용자 지정 용어를 추가할 수 있다.
-- Gemini Transcribe Live 1은 88개 언어를 지원하고 실시간 스트리밍 음성 에이전트 및 8kHz 전화 통화에 맞춰 설계되었으며, 잡음이 섞인 짧은 발화와 영숫자 인식 성능을 강화했다.
-- Gemini Transcribe 1은 93개 언어를 지원하고 최대 8시간 분량의 오디오 일괄 전사를 처리하며, 단어 수준 타임스탬프와 15분 미만 녹음에서의 최대 8명 화자 인식을 제공한다.
-- Gemini Transcribe Live 1은 Voice Arena 스트리밍 부문에서 단어 오류율(WER)과 개체 정확도 1위(평가된 7개 억양 모두 최고 성능) 및 사전 녹음 오디오 3위를 기록했고, 12개 로케일 대상 SVQ 스트리밍 벤치마크에서도 경쟁 모델과 기존 Gemini 3.5 Transcribe Live를 앞섰다.
-- Artificial Analysis 벤치마크에서 Gemini Transcribe Live 1은 스트리밍 WER 2.6%(전체 3위)를 기록했고, Gemini Transcribe 1은 비스트리밍 WER 2.2%를 달성해 이전 모델의 2.6% 대비 오류율을 낮췄다.
+- Google DeepMind는 전력망 병목 구간을 우회해 전력을 보내는 경로를 밀리초 단위로 찾아 전력망 혼잡을 완화하는 머신러닝 모델 CANOS-PST와 CANOS-Switch를 공개했다.
+- 전력 수요 증가로 송전선 허용 용량을 넘어 과열 위험이 생기는 혼잡 문제를 해결하기 위한 조치로 인해 2025년 미국 전력망 혼잡 비용은 170억 달러를 초과했고 2024년 유럽의 혼잡 관리 비용은 약 89억 유로로 추산됐다.
+- 기존에는 비용이 큰 발전량 조정 방식을 쓰거나 우회 방식이 실무에 너무 느렸으나, 두 모델은 현실적 네트워크 시뮬레이션에서 값비싼 발전량 변경 없이 기존 방식보다 훨씬 빠르게 밀리초 만에 경로 옵션을 도출했다.
+- 일부 선로가 과부하될 때도 인접 선로에 여유 용량이 남는 경우가 많아, 송전선별 전력량을 조절하는 전력 조류 제어와 전력망 연결 구조를 바꾸는 토폴로지 최적화 전략이 활용된다.
+- CANOS-PST와 CANOS-Switch는 각각 전력 조류 제어를 위한 위상조정 변압기(PST)와 토폴로지 최적화를 위해 변전소 내 연결을 여닫는 스위치를 제어하는 데 중점을 둔다.
 
 ### OpenAI
 
-#### 인권 옹호자들을 기리며
-원문: https://openai.com/index/honoring-human-rights-defenders
+#### GPT-6.3 Astra 소개
+원문: https://openai.com/index/introducing-gpt-6-3-astra
 
-- OpenAI는 인권이 자사 사명의 토대임을 밝히며 세계 인권의 날을 맞아 인권 옹호자들의 활동을 기렸다.
-- 인권 옹호자는 지역사회 조직가, 변호사, 언론인, 연구자 등을 포함하며 침해 사례 기록과 지역사회 지원 등을 통해 정부와 기업이 인권을 보호하고 존중하도록 평화롭게 활동하는 사람들이다.
-- 저스티시아 랩의 로드리고 카마레나 팀은 뉴욕 법률지원그룹과 협력해 이민자 노동자들이 자국어로 임금 체불을 이해하고 법률 도움을 찾도록 돕는 레클라모 AI를 개발했다.
-- OpenAI는 시민사회와의 기존 협력에 더해 인권 옹호자들과 직접 대화하며 AI 역량 확대가 업무에 미치는 영향과 위험 요소 및 필요한 지원을 파악하고 있다.
-- AI는 원격 자료 검토, 다국어 번역, 패턴 탐색, 증거 정리를 지원해 인권 옹호자가 신뢰 구축과 증거 평가에 더 집중할 수 있게 하며, 출처·증인·동료·본인과 가족의 신원을 보호하기 위한 안전장치와 그 한계도 중요한 고려 사항이다.
-
-#### 샌프란시스코에 대한 투자
-원문: https://openai.com/index/investing-in-san-francisco-housing
-
-- OpenAI는 샌프란시스코 내 주택 건설 확대를 지원하기 위해 주택가속기금(HAF)이 시의 지원을 받아 주도하는 SF 하우징 카탈리스트 펀드 이니셔티브에 최대 1억 달러 규모의 대출을 약정했다.
-- 이 자금은 인허가를 받았으나 높은 건설비와 자금 조달 비용 때문에 착공이 지연된 저렴한 주택, 혼합 소득 주택, 시장가 주택 프로젝트에 저비용 금융을 제공해 착공을 돕는 것을 목표로 한다.
-- 기금의 첫 예정 투자는 머시 하우징 캘리포니아가 트레저 아일랜드에 노인을 위한 저렴한 주택을 짓는 사업에 3,000만 달러를 지원하는 것이며, 남동부·서부·센트럴 마켓 코리도 인근 등 주택이 필요한 샌프란시스코 전역의 사업들이 포함된다.
-- 이번 최대 1억 달러 약정은 2026년 11월 유권자들이 통과시킨 샌프란시스코 프로포지션 C와 캘리포니아 프로포지션 1에 대한 OpenAI의 기존 주택 이니셔티브 지지에 이어 이뤄졌다.
-- OpenAI는 신규 자금 약정과 함께 시 기관 및 지역 파트너들과 협력해 소상공인 대상 AI 교육·자원 제공, 노인 대상 AI 교육, 지역 기관 및 교육자들과의 파트너십으로 지역 사업체와 주민들의 디지털 역량 강화를 지원하고 있다.
+- GPT-6.3 Astra는 Terminal-Bench 4.1에서 Gemini 4 Neon 및 Claude Fable 5.2보다 높은 점수를 Fable의 10분의 1 수준 작업당 비용으로 기록했으며, 중간 노력(medium effort) 설정에서도 주요 벤치마크 최고 점수와 최저 작업당 비용을 달성했다.
+- OpenAI는 ChatGPT Plus, Pro, Business 사용자의 GPT-6.3 Astra 사용량을 GPT-6.2 Astra 대비 3배 늘렸고, API의 표준 모드와 고속 모드 제공 속도를 모두 25% 높였다.
+- GPT-6.3 Astra는 처음으로 움직임과 소리를 직접 인식해 말, 오디오, 행동의 결합을 이해함으로써 대본이나 정지 화면에서는 놓칠 수 있는 세부 정보를 파악할 수 있다.
+- 855개 웹사이트 프롬프트 비교 평가에서 리뷰어들은 거의 5건 중 4건 비율로 GPT-6.2 Astra보다 GPT-6.3 Astra가 제작한 사이트를 선호했으며, 모델의 프로젝트 관례 학습 및 테스트 실행 오류 자체 해결 능력도 향상됐다.
+- GPT-6.3 Astra는 동작을 유지한 채 프로그램을 다른 언어로 재작성하는 Vals AI Code Migration 벤치마크에서 89.6%의 최고 점수를 기록했고, 한 초기 테스터는 단일 프롬프트로 DirectX 및 Vulkan 셰이더를 Apple의 Metal로 변환하는 도구를 구현했다.
 
 ## YouTube Tech
 
-[채널별 원본](/youtube/2026%EB%85%8412%EC%9B%94/2026-12-11_Claude-Code-Review-%EC%84%A4.md)
+[채널별 원본](/youtube/2026%EB%85%8412%EC%9B%94/2026-12-12_AI%EC%97%90%EA%B2%8C-%EB%A7%A5%EB%9D%BD%EC%9D%84-%EC%9D%BC%EB%B6%80%EB%9F%AC-%EC%A2%81%EA%B2%8C-%EC%A4%80-%EC%9D%B4%EC%9C%A0.md)
+
+### kakao tech
+
+#### AI에게 맥락을 일부러 좁게 준 이유 | 데이터 메시에서 분석가의 맥락 확장하기: 인사이트 리포트를 위한 LLM 워크플로우 | Model & Agent
+https://www.youtube.com/watch?v=DhpO-3V4s_M
+
+- 카카오 소속 안주영 데이터 분석가가 if(kakao)26에서 발표한 Model & Agent 분야의 세션 영상이다.
+- 빠르게 변하는 비즈니스 환경과 반복되는 데이터 요청을 처리하기 위해 LLM 기반 워크플로우를 구축한 사례를 다룬다.
+- 데이터 메시 환경에서 AI에게 맥락을 일부러 좁게 부여하고 데이터 분석가의 실제 리포팅 프로세스와 사내 도메인 지식을 결합하는 접근을 소개한다.
+- 기존 AI 환경에 연동하여 표준화된 인사이트 리포트를 자동화하는 과정을 공유한다.
+- 현업 의사결정에 활용 가능한 인사이트 도출 환경 구축을 다루며 if.kakao.com 링크를 통해 발표자료를 제공한다.
 
 ### Claude
 
 #### Claude Code Review 설명
-https://www.youtube.com/watch?v=ghg9q7ptPtg
+https://www.youtube.com/watch?v=FGnR--LaNJM
 
-- 에이전트가 사람이 한 줄씩 읽을 수 있는 양보다 많은 코드를 작성하게 되면서 Claude Code Review를 개발한 배경을 설명한다.
-- Anthropic의 Code Review 팀을 이끄는 Morgan과 Qing이 에이전트에게 좋은 리뷰의 기준을 학습시킨 방법을 다룬다.
-- 리뷰 에이전트가 지적한 결과를 신뢰할 수 있게 만든 방식과 자체 리뷰 시스템에 적용할 수 있는 교훈을 소개한다.
-- Code Review는 Claude Team 및 Enterprise 요금제에서 제공되며 AI 특성상 버그나 보안 취약점 등을 놓칠 수 있다.
-- 영상은 인트로, 개발 배경, 좋은 리뷰의 기준, 탐지 결과의 신뢰성, 시작하기 순서의 챕터로 구성되어 있다.
-
-### Unreal Engine
-
-#### Unreal Engine 5.9 주요 기능
-https://www.youtube.com/watch?v=x2YWe9HJlOw
-
-- Unreal Engine 5.9에서는 더 많은 작업 워크플로를 에디터 내부로 가져와 수행할 수 있다.
-- 확장된 Python 스크립팅 기능을 통해 더 많은 작업을 자동화할 수 있다.
-- Unreal Assistant와 Unreal MCP를 통해 사용자가 선호하는 AI 에이전트와 연동해 작업할 수 있다.
-- Unreal Canvas에서 프로젝트 콘텐츠 및 레퍼런스와 함께 에셋을 생성할 수 있다.
-- 애니메이션, 렌더링, 월드빌딩용 신규 도구와 브라우저용 프로젝트를 빌드하고 배포할 수 있는 새로운 웹 타겟 플랫폼을 지원한다.
-
-### OpenAI
-
-#### ChatGPT Space 시작하기
-https://www.youtube.com/watch?v=2JThQ9PPw7s
-
-- ChatGPT Space는 ChatGPT 안에서 작업물을 만들고 정리하며 공유할 수 있는 공간이다.
-- 사용자는 ChatGPT와 함께 인터랙티브 페이지와 프레젠테이션을 만들고 다른 사람을 초대해 공동 작업할 수 있다.
-- 이 영상에서는 처음부터 새 페이지를 만들거나 기존 대화에서 첫 페이지를 생성하는 방법을 보여준다.
-- 생성한 페이지를 ChatGPT로 편집하고 다른 사용자를 초대해 협업하는 과정을 안내한다.
-- 연결된 앱을 사용해 페이지 내용을 자동으로 최신 상태로 유지하는 방법도 함께 다룬다.
-
-### Unreal Engine
-
-#### 언리얼 엔진 5.9의 Unreal Canvas 소개
-https://www.youtube.com/watch?v=3RhNOIxbehg
-
-- Unreal Canvas는 언리얼 엔진 5.9에 포함된 기능으로, 사용자와 AI 에이전트가 콘텐츠 제작을 협업하는 공유 작업 공간 역할을 합니다.
-- 텍스트 프롬프트, 참조 이미지 또는 언리얼 엔진 3D 씬을 기반으로 콘셉트 아트, 이미지, 비디오, 오디오, 3D 메시 및 스플랫을 생성할 수 있습니다.
-- 영상에서는 Unreal Canvas 템플릿 프로젝트와 패널을 여는 방법을 다룹니다.
-- 사용자의 생성형 AI 제공자(generative providers)를 연결하는 방법을 설명합니다.
-- 에이전트를 시작하고 로컬 에이전트 모델 및 MCP를 통해 에이전트를 연결하는 방법을 안내합니다.
-
-#### 언리얼 엔진 5.9에서 Unreal Canvas로 뷰포트 스타일 변경하기
-https://www.youtube.com/watch?v=DdRJ-iI-5Pg
-
-- 언리얼 엔진 5.9의 Unreal Canvas를 사용해 뷰포트 렌더의 스타일을 변경하고 씬에 새 요소를 통합하는 방법을 시연합니다.
-- 사용자는 본인의 API 키와 선택한 서비스를 이용해 프롬프트로부터 콘셉트 아트, 이미지, 3D 메시 및 비디오를 AI 에이전트와 함께 생성할 수 있습니다.
-- 튜토리얼에서는 뷰포트 렌더 스크립트로 뷰를 가져오고 뎁스(depth) 및 엣지(edge) 패스를 에이전트 채팅에 고정하는 방법을 설명합니다.
-- 에이전트가 텍스트 카드에 프롬프트를 작성해 실행하도록 하는 과정을 다룹니다.
-- 캐릭터를 넣을 위치에 주석 박스를 그린 뒤 에이전트에게 씬의 조명에 맞는 캐릭터 생성을 요청해 추가하는 방법을 보여줍니다.
-
-#### Unreal Canvas란 무엇인가?
-https://www.youtube.com/watch?v=ct6OWEKxANQ
-
-- 언리얼 엔진 5.9의 실험적 기능인 Unreal Canvas를 통해 언리얼 에디터 내에서 직접 콘셉트 아트, 이미지, 3D 메시 및 비디오를 생성할 수 있습니다.
-- 텍스트 프롬프트, 참조 이미지 또는 기존 씬으로 작업을 시작하며 반복 작업 중에도 구도와 카메라 시점을 유지할 수 있습니다.
-- Canvas는 뷰포트, 시퀀스 및 에셋과 연결되어 생성된 이미지와 메시를 프로젝트로 바로 가져올 수 있습니다.
-- 연결된 프롬프트와 생성 그래프(generation graphs)를 통해 반복 작업 과정을 추적할 수 있습니다.
-- 사용자는 보유한 API 키를 사용해 원하는 AI 모델을 연동하여 활용할 수 있습니다.
-
-#### UE 5.9의 Unreal Canvas를 이용한 영상 생성
-https://www.youtube.com/watch?v=e5yClgzJplI
-
-- Unreal Canvas에서 이미지와 텍스트 프롬프트를 이용해 영상을 생성하는 방법을 시연하는 튜토리얼입니다.
-- AI 에이전트를 통하는 방식과 애플리케이션 툴바를 사용하는 방식 등 두 가지 영상 생성 방법을 다룹니다.
-- Unreal Canvas는 Unreal Engine 5.9에 도입된 기능으로, 사용자와 AI 에이전트가 콘텐츠 제작을 위해 협업하는 공유 작업 공간입니다.
-- 내러티브 기획, 프롬프트 분해, 다양한 영상 생성 방식, 최종 결과물 검토 및 비교 워크플로우를 살펴봅니다.
-- 설명란에서 Unreal Canvas 공식 문서(dev.epicgames.com/documentation/unreal-engine/unreal-canvas-overview-in-unreal-engine)를 안내하고 있습니다.
-
-#### UE 5.9의 Unreal Canvas를 이용한 이미지 생성
-https://www.youtube.com/watch?v=VsIk_FBVLTU
-
-- Unreal Canvas에서 텍스트 프롬프트로 이미지를 생성하는 네 가지 방법을 안내하는 튜토리얼입니다.
-- Unreal Canvas는 Unreal Engine 5.9에 도입된 기능으로, 사용자와 AI 에이전트가 콘텐츠 제작을 위해 협업하는 공유 작업 공간입니다.
-- 툴바를 사용하는 방식과 에이전트에게 직접 요청하는 방식 등 다양한 이미지 생성 방법을 살펴봅니다.
-- 생성된 이미지를 검토하고 비교하기 위한 워크플로우도 함께 다룹니다.
-- 설명란에서 Unreal Canvas 공식 문서(dev.epicgames.com/documentation/unreal-engine/unreal-canvas-overview-in-unreal-engine)를 안내하고 있습니다.
-
-### Claude
-
-#### Claude Duet: 업무의 새로운 리듬
-https://www.youtube.com/watch?v=Gydc63v6a5I
-
-- Claude Duet은 이메일과 캘린더 등 연결된 도구를 확인해 요청을 기다리지 않고 중요한 업무를 처리하며 자리를 비운 사이에도 계속 작동하는 능동적 업무 에이전트입니다.
-- 영상은 Anthropic 제품팀 소속 Karan이 집중할 일을 알려주는 모닝 브리프와 출근길 브레인 덤프, 백그라운드 업무 처리를 활용하는 하루 일과를 보여줍니다.
-- Claude Duet은 리서치 프리뷰 단계를 마치고 별도의 대기자 명단 없이 제공됩니다.
-- 현재 150개 이상의 국가에서 Pro, Max, Ultra, Team 요금제 사용자가 이용할 수 있습니다.
-- Anthropic은 다음 제공 지역으로 유럽경제지역(EEA), 영국, 스위스 확대를 추진하고 있습니다.
-
-### Unreal Engine
-
-#### 2026년 연말 결산 | Inside Unreal
-https://www.youtube.com/watch?v=l0O31HLOTM0
-
-- 언리얼 엔진과 포트나이트 생태계의 지난 1년간 주요 흐름을 되돌아보는 Inside Unreal 영상입니다.
-- 영상에서는 지난 한 해 동안의 언리얼 엔진 주요 마일스톤을 다룹니다.
-- AI 지원 개발(AI-assisted development)과 UEFN 관련 하이라이트를 함께 살펴봅니다.
-- 차기 버전인 UE6로 향하는 로드맵도 주요 주제로 소개합니다.
-- 팀 스위니, 마커스 와스머, 토마스 콩바르가 특별 게스트로 참여합니다.
-
-### kakao tech
-
-#### 신호 끊긴 에이전트는 자동 퇴출 | 하나의 AI를 넘어, 도메인 전문가를 연결하는 Workmate: A2A로 협업하고 확장하는 사내 AI 비서 | Model & Agent
-https://www.youtube.com/watch?v=qp5gY_sxJFU
-
-- 카카오는 단일 만능 AI 대신 각 사내 시스템을 잘 아는 도메인 전문가 에이전트를 연결하는 협업 플랫폼 'Workmate'의 설계 고민과 시행착오를 공유합니다.
-- 도메인 경계 설정과 A2A(Agent-to-Agent) 확장, 안전한 실행 환경, 품질 운영 등 사내 시스템과 AI 에이전트를 연결하기 위한 멀티에이전트 실전 가이드를 다룹니다.
-- 제목에 명시된 신호가 끊긴 에이전트의 자동 퇴출을 비롯해 사내 AI 비서 협업 및 확장 구조를 설명합니다.
-- 사내 통합 인증 플랫폼 'Konnect'를 구축하고 MCP와 A2A 기반 Workmate의 멀티에이전트 오케스트레이션과 품질 운영을 이끄는 카카오 김동훈이 발표에 참여합니다.
-- 전자결재 등 주요 사내 시스템을 담당하며 기존 업무 환경에 AI 접목(AX)을 설계하는 카카오 윤호세가 함께 발표하며, if.kakao.com 2026 발표자료 링크도 제공됩니다.
+- 에이전트가 사람이 한 줄씩 읽기 어려울 만큼 많은 코드를 작성하는 상황에서 Claude Code Review를 설명하는 영상이다.
+- Anthropic의 Code Review 팀을 이끄는 Morgan과 Qing이 참여해 에이전트에게 좋은 리뷰의 기준을 학습시킨 방법을 다룬다.
+- 에이전트가 도출한 리뷰 결과의 신뢰성을 높인 방식과 자체 리뷰 시스템에 적용할 수 있는 교훈을 소개한다.
+- Code Review 기능은 Claude Team 및 Enterprise 요금제에서 제공된다.
+- AI 기반 Code Review는 버그나 보안 취약점 및 기타 문제를 놓칠 수 있다는 안내가 명시되어 있다.
 
 ### Google for Developers
 
-#### Nano Banana 3로 프로젝트 만들기
-https://www.youtube.com/watch?v=FGd_XePbvM8
+#### Nano Banana 3 소개: 이미지 생성의 새로운 기능
+https://www.youtube.com/watch?v=U-h2B8L5haQ
 
-- Google for Developers 채널에서 Micah-Christian Foster가 이미지 모델 Nano Banana 3로 제작한 5가지 실제 빌드를 소개한다.
-- 챕터로 제시된 사례 중 앞선 세 가지는 스케치를 3D 프린팅 제품으로 만드는 빌드, 아이디어를 플레이 가능한 게임으로 구현하는 빌드, 건축 빌드 엔진이다.
-- 나머지 두 가지 사례로는 이미지를 종이 장난감으로 만드는 빌드와 인테리어 디자인 도구가 포함된다.
-- Nano Banana 3는 Google Antigravity, Gemini API 유료 티어, 그리고 유료 API 키나 Google AI Pro·Ultra 구독을 통한 Google AI Studio에서 사용할 수 있다.
-- 영상에 담긴 결과는 예시 목적이며 시퀀스가 단축 편집되었다고 안내되어 있고, 출시 블로그와 Google Antigravity 관련 링크가 함께 제공된다.
+- Logan Kilpatrick이 Google DeepMind의 Nicole Brichtova 및 Oliver Wang과 함께 이미지 편집 제어 기능을 강화한 Nano Banana 3의 신기능을 소개한다.
+- 평면 이미지를 편집 가능한 레이어로 변환하는 기능과 Flow에서의 세그멘테이션 및 제스처 기반 객체 이동·크기 조정, API의 마스크 기반 편집을 시연한다.
+- SVG 레이어를 활용한 편집 가능한 텍스트 생성 라이브 데모를 진행하고, SVG 편집이 잘 작동하는 경우와 한계를 보이는 경우를 설명한다.
+- 투명도 지원, Gemini 앱의 스타일 팩(style packs) 및 편집 기능, 3D 뷰 레이어 탐색, 깊이 맵(depth maps)과 컴퓨터 비전 활용을 다룬다.
+- 이미지 품질 측정 기준과 함께 Gemini 및 코드가 Nano Banana와 이미지 생성 모델의 발전을 어떻게 이끄는지 논의한다.
 
 ### Google Cloud Tech
 
-#### 루프 엔지니어링이란 무엇인가? Google 엔지니어의 설명
-https://www.youtube.com/watch?v=RsltNNz4Fzk
+#### DevFest 12시간 라이브 스트림
+https://www.youtube.com/watch?v=jqU62d1ldPs
 
-- AI 활용이 단일 라인 자동완성에서 자율 소프트웨어 엔지니어링으로 전환되면서 핵심 역량이 프롬프트 엔지니어링에서 루프 엔지니어링으로 이동하고 있음을 설명한다.
-- 매 턴 상태가 초기화되는 무상태 예측 엔진인 LLM을 보완하기 위해 Gemini나 Gemma 같은 모델을 명령줄·파일 시스템 접근·MCP 서버 도구를 갖춘 구조화된 하네스로 감싸 개발자의 수동 복사·붙여넣기 중개 역할을 대체하는 방법을 다룬다.
-- 프로덕션 하네스의 앞선 두 계층에서는 AGENTS 파일 같은 간결한 컨텍스트 맵, 디스크 기반 마크다운 계획·작업 목록, 온디맨드 모듈식 스킬로 컨텍스트 부패를 막고, 샌드박스·린터·타입 체커·구조 테스트·테스트 주도 개발 같은 결정론적 가드레일로 첫 빌드 통과 시 멈추는 작성자 편향에 대응한다.
-- 세 번째와 네 번째 계층에서는 헤드리스 브라우저 스크린샷이나 영상 점검을 포함한 독립적인 의미적·멀티모달 리뷰로 단위 테스트가 놓치는 문제를 찾아내고, Terminal-Bench와 DeepSWE 같은 종단간 벤치마크 및 세션 트레이스 행동 점검으로 변경 사항을 평가한다.
-- 이 영상은 소프트웨어 엔지니어와 AI·ML 실무자에게 루프 실패 모드를 진단하고, 오류와 테스트 실패에 대한 피드백 루프를 좁히며, 조용한 회귀 없이 하네스 업데이트의 성능 개선을 입증하는 체계를 제시한다.
+- Google Cloud Tech가 에이전트 시대의 구축·보안·확장을 주제로 전 세계 콘텐츠와 라이브 인터뷰 및 워크숍을 진행하는 12시간 온라인 DevFest 라이브 스트림이다.
+- Yonatan Levin의 에이전트 작성 코드 프로덕션 운영 발표, Ivan Lapa의 AI 코드 리뷰 도구 비교 및 직접 구축 발표, Dominika Zajac의 에이전트 대응 리포지토리 체크리스트 발표가 포함된다.
+- Karl Weinmeister의 Build Hour 라이브 워크숍과 Holt Skinner·Luke Schlangen의 즉흥 에이전트 구축(Agent improv) 라이브 워크숍이 진행된다.
+- Calgan Aygun이 Eventarc에서 LLM까지 연결하는 GCP 이벤트 드리븐 AI 파이프라인을 발표하고, Annie Wang이 멀티모달 에이전트용 그래프 엔지니어링 및 하네스 설계 워크숍을 진행한다.
+- Abdel Sghiouar가 AI 에이전트를 활용한 레거시 모놀리스 개선을 발표하며, Mikaeri Ohana와 Estevam Candido가 Gemini에서 일상 작업을 재사용 가능한 스킬과 거버넌스 에이전트로 전환하는 워크숍을 진행한다.
+
+### Cole Medin
+
+#### 주 25시간 이상을 절약해 주는 나만의 Claude Code 세컨드 브레인
+https://www.youtube.com/watch?v=TNUPV_hMCo0
+
+- Anthropic의 후원을 받아 제작된 영상으로, Claude Code 기반으로 구축한 세컨드 브레인 시스템의 메모리·연결·스킬·루틴 구성을 실제 복제본과 함께 소개한다.
+- 메모리 시스템은 karpathy의 LLM Wiki gist 구조를 기반으로 하며, LLM Wiki·핵심 메모리 파일·일일 로그(Daily Logs)·현재 상태 및 로그를 통해 컨텍스트를 유지한다.
+- 전체 시스템 아키텍처는 Context, Connections, Capabilities(Skills), Cadence로 구성된 Four Cs 구조를 중심으로 설명된다.
+- 라이브 빌드 구간에서는 Opus 5.5의 Plan Mode와 병렬 세션을 사용해 주간 리뷰(Weekly Review) 스킬을 제작하고, 컴퓨터가 꺼져 있어도 실행되는 루틴으로 전환하는 과정을 다룬다.
+- 영상에 등장한 세컨드 브레인 스킬과 데모 및 기타 Claude Code 스킬은 GitHub 저장소(coleam00/claude-code-second-brain, coleam00/skills)를 통해 제공된다.
+
+### Google for Developers
+
+#### Gemini Decisions API로 빠른 멀티모달 의사결정 구현하기
+https://www.youtube.com/watch?v=E02Hngge0zI
+
+- Google DeepMind의 Thor Schaeff와 Jack Wotherspoon이 텍스트, 이미지, 오디오, 비디오, PDF를 대상으로 빠르고 보정된 결정을 내리는 전용 엔드포인트인 Gemini Decisions API를 소개한다.
+- 이 API는 예/아니오, 선택, 점수의 세 가지 질문 유형과 애플리케이션에서 바로 활용할 수 있는 구조화된 응답을 제공한다.
+- 판단이 불명확한 사례를 폴백 경로나 사람 검토자에게 라우팅할 수 있도록 보정된 신뢰도 점수를 지원한다.
+- Google AI Studio에서 발급한 API 키와 Google GenAI SDK를 이용해 코드로 연동을 시작할 수 있다.
+- 배송 사진의 시각적 품질 검사, 실시간 오디오 이해, 실시간 그림 맞히기 게임 데모와 함께 관련 문서 및 샘플 앱을 안내한다.
+
+### Google Cloud Tech
+
+#### 단일 Python 프로세스로 수천 개의 TPU에서 Google이 학습을 수행하는 방법
+https://www.youtube.com/watch?v=8moLZjbSxOI
+
+- Google Cloud AI Advocate Ivan Nardini와 Cloud Pathways 소프트웨어 엔지니어 Sujeeth가 대규모 분산 AI 학습에서 발생하는 문제와 해결 방식을 설명한다.
+- 현재 대부분의 분산 AI 학습은 모든 호스트가 동일한 스크립트를 동기화 상태로 실행하는 SPMD(Single Program, Multiple Data) 방식에 의존한다.
+- SPMD 방식을 수천 개의 칩으로 확장하면 다중 노드 디버깅의 어려움과 느린 슬라이스 간 네트워크로 인한 연산 유휴 문제가 발생한다.
+- 또한 SPMD 구조에서는 호스트 하나에만 장애가 발생해도 전체 학습 작업을 재시작해야 하는 병목이 생긴다.
+- Google Cloud에 정식 출시(GA)된 Cloud Pathways는 Cloud TPU에서 JAX를 위한 단일 컨트롤러 오케스트레이션을 지원한다.
+
+### OpenAI
+
+#### GPT-6.3 Astra: Ramp의 Anton Biryukov가 전하는 첫인상
+https://www.youtube.com/watch?v=w8gtRpm40QA
+
+- OpenAI가 공개한 영상으로, Ramp 소속 Anton Biryukov의 GPT-6.3 Astra 첫인상을 다룬다.
+- Anton Biryukov는 AI 모델의 문제 해결 방식과 실수로부터의 학습 과정을 테스트하기 위해 GPT-6.3 Astra로 물리 퍼즐 게임을 제작했다.
+- 그는 게임의 일부에 대한 설명을 요청했을 때 텍스트 형태의 답변을 받을 것으로 예상했다.
+- 그러나 GPT-6.3 Astra는 텍스트 대신 상세한 영상 워크스루를 생성해 응답했다.
+- 영상 설명란에는 GPT-6.3 Astra 소개 페이지로 연결되는 공식 링크가 포함되어 있다.
+
+#### 업무에 활용되는 GPT-6.3 Astra
+https://www.youtube.com/watch?v=jgPRijtENYI
+
+- OpenAI가 GPT-6.3 Astra 모델의 업무 활용 사례와 벤치마크 결과를 소개하는 영상이다.
+- 3D 모델을 기술 도면으로 변환하는 작업에 Astra가 활용되는 사례를 언급한다.
+- 글로벌 배송을 추적하는 인터랙티브 대시보드 구축에도 Astra가 사용될 수 있다고 설명한다.
+- Terminal-Bench 4.1에서 경쟁 모델보다 높은 성능을 보이면서 작업당 비용은 최대 91% 더 적게 든다고 밝힌다.
+- 설명란에는 GPT-6.3 Astra에 대한 자세한 내용을 확인할 수 있는 공식 안내 링크가 제공된다.
+
+### kakao tech
+
+#### 1년 만에 뒤집힌 GPU와 API 가격 | 야, 너두 GPU에 LLM 배포할 수 있어: 온프레미스 GPU 기반 k8s 환경의 LLMOps 최적화 여정 | Model & Agent
+https://www.youtube.com/watch?v=g6mmekI6SUg
+
+- 카카오페이 AI플랫폼팀 이용희 개발자와 MLOps 담당 최일지가 ifkakao26에서 발표한 세션 영상이다.
+- 온프레미스 GPU 기반 k8s 환경에 LLM을 배포하면서 직면한 현실적인 문제들을 다룬다.
+- 필요한 GPU 수량 산정, 양자화 적용 가능 범위, 응답 지연 원인 등의 주제를 살펴본다.
+- 리소스 관리, 병렬화, KV 캐시, 오토스케일링 등 안정적인 서비스 운영을 위한 LLMOps 최적화 노하우를 공유한다.
+- 설명란을 통해 이프카카오 2026 2일차 세션의 발표자료 링크를 안내한다.
