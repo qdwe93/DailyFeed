@@ -1,247 +1,315 @@
-# DailyFeed — 2026-12-14 (KST)
+# DailyFeed — 2026-12-15 (KST)
 
 <!-- dailyfeed-digest held= -->
 
-- 수집일: 2026-12-14
-- 통합 생성: 2026-12-14 12:02 KST
+- 수집일: 2026-12-15
+- 통합 생성: 2026-12-15 12:04 KST
 - 구분: 수집일(실행일) 기준. 기사 게시일과 다를 수 있음
-- 실행 로그: [log/2026-12-14.md](/log/2026-12-14.md)
+- 실행 로그: [log/2026-12-15.md](/log/2026-12-15.md)
 
 ## 빠른 이동
 
-- [GeekNews](#geeknews) — 50건
-- [Tech Feeds](#tech-feeds) — 6건
-- [YouTube Tech](#youtube-tech) — 1건
-- [GitHub Trending Weekly](#github-trending-weekly) — 10건
+- [GeekNews](#geeknews) — 49건
+- [Tech Feeds](#tech-feeds) — 12건
+- [YouTube Tech](#youtube-tech) — 11건
 
 ## GeekNews
 
-[채널별 원본](/geeknews/2026%EB%85%8412%EC%9B%94/2026-12-14_QEMU%EA%B0%80-%EB%8B%B9%EC%8B%A0%EC%9D%98-%EC%8B%9C%EA%B0%84%EC%9D%84-%EB%82%AD%EB%B9%84%ED%95%98%EA%B3%A0-%EC%9E%88.md)
+[채널별 원본](/geeknews/2026%EB%85%8412%EC%9B%94/2026-12-15_Show-GN-WithHuman-%EC%BD%94%EB%94%A9.md)
 
-- [QEMU가 당신의 시간을 낭비하고 있다](https://news.hada.io/topic?id=38890)
-- [Show GN: a'log(에이로그) - 정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그 서비스](https://news.hada.io/topic?id=38893)
-- [Show GN: OAK Desk - Figma, Linear, Orca, Dots/Duet 모두 내장된 Native-memory 기반 ADE (MacOS)](https://news.hada.io/topic?id=38894)
-- [Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬](https://news.hada.io/topic?id=38895)
-- [Show GN: roundtable-agent - 폰 속 AI 비서 앱들을 한 테이블에 앉히는 멀티 에이전트 도구](https://news.hada.io/topic?id=38896)
-- [Chrome과 Edge, HTML `<install>` 태그로 PWA 설치 지원](https://news.hada.io/topic?id=38900)
-- [Show GN: Hacking News - 국내외 보안 사고를 날짜별·기업별로 보는 사이트 (간단 사이드 프로젝트)](https://news.hada.io/topic?id=38901)
-- [OpenAI, 11월 매출 성장률 3%로 둔화… 주요 고객 3사의 신규 모델 지출은 전작 대비 95% 감소](https://news.hada.io/topic?id=38902)
-- [컴파일 시점에 메모리 안전성을 검사하는 C와 C++](https://news.hada.io/topic?id=38906)
-- [Show GN: NetWatch - 내 폰을 누가 보고 있는지 걱정될 때 확인하는 앱별 통신 모니터](https://news.hada.io/topic?id=38908)
-- [텍사스주에서 건설이 제안된 데이터센터 중 과반은 고객 없어](https://news.hada.io/topic?id=38909)
-- [Show GN: BitChord - 아이폰·아이패드용 오픈소스 YouTube Music 클라이언트](https://news.hada.io/topic?id=38910)
-- [Apple 계정 비밀번호 재설정 서비스, 503 오류로 이용 불가](https://news.hada.io/topic?id=38914)
-- [새 리눅스 서버에서 가장 먼저 할 일 - 초기 설정 체크리스트](https://news.hada.io/topic?id=38916)
-- [RSCode - AI 에이전트가 Rust로 재구현한 VS Code](https://news.hada.io/topic?id=38917)
-- [Zinc: FPGA에 구현한 OCaml 바이트코드 CPU](https://news.hada.io/topic?id=38918)
-- [게임 개발 경험 없이 AI로 3주 만에 고향을 144km² 오픈 월드로 만들었다](https://news.hada.io/topic?id=38919)
-- [극심한 더위 속에서 모의 피부 온도를 면 원단보다 최대 12°C 낮춘 기능성 원단](https://news.hada.io/topic?id=38920)
-- [J. R. R. 톨킨의 작품이 세월이 흘러도 빛바래지 않는 이유](https://news.hada.io/topic?id=38921)
-- [A12Z SoC를 탑재한 2020년형 iPad Pro에서 Debian Linux 구동](https://news.hada.io/topic?id=38922)
-- [오픈 웨이트 모델을 위한 결정론적 BitTorrent 인포해시](https://news.hada.io/topic?id=38923)
-- [옛 인터넷은 어떤 모습이었고 왜 더 나았을까?](https://news.hada.io/topic?id=38925)
-- [샤누엘 추측을 증명했다는 OpenAI의 주장 [PDF]](https://news.hada.io/topic?id=38926)
-- [AI는 15일마다 공개 인터넷 전체 분량의 텍스트를 쓰고 있다](https://news.hada.io/topic?id=38930)
-- [AI 에이전트, 모니터 303개 모델의 펌웨어에서 추출한 키로 HDMI의 HDCP 2.x 암호화 해제](https://news.hada.io/topic?id=38931)
-- [Vulkan 1.4를 지원하는 M4 Mac용 Gravity Linux 출시, M5용 알파도 출시 임박](https://news.hada.io/topic?id=38932&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: Valton - 패턴마다 다른 금고가 열리는 iPhone 사진·파일 금고](https://news.hada.io/topic?id=38933)
-- [Ask HN: 2026년 최고의 팟캐스트는 무엇인가요?](https://news.hada.io/topic?id=38934&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Rust에는 탈중앙화가 필요하다](https://news.hada.io/topic?id=38935&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: CodeVibe 2.0 - 여러 AI 코딩 에이전트가 함께 개발하고 서로의 코드를 리뷰하는 도구](https://news.hada.io/topic?id=38936&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: Nearpass - 앨범 속 기프티콘을 모아 매장 앞에서 알려주는 앱](https://news.hada.io/topic?id=38937&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Google Fi, 두 번째 5G망으로 Verizon 추가](https://news.hada.io/topic?id=38938&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [전 세계 여러 지역에서 Azure 장애 발생](https://news.hada.io/topic?id=38939&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: Crossdesk - Claude Cowork에서 ChatGPT Work에 작업을 맡기고 답 받기](https://news.hada.io/topic?id=38940)
-- [Show GN: diff-api-agent – git diff 기반으로 OpenAPI 동기화·계약 퍼징·테스트 생성을 CI에서 자동화하는 오픈...](https://news.hada.io/topic?id=38941)
-- [bcachefs - 이제 파일시스템 전체가 Rust로](https://news.hada.io/topic?id=38942&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [토마스 툰구즈의 2027년 AI 시장 전망 12가지](https://news.hada.io/topic?id=38943&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [PhoneBox - 안 쓰는 안드로이드폰을 PC용 모니터링 대시보드와 터치 컨트롤러로](https://news.hada.io/topic?id=38944&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [숏드라마의 진화 - 웹소설 광고에서 AI 제작까지, 결국 돈은 플랫폼이 번다](https://news.hada.io/topic?id=38945&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Google Magenta RealTime 3 - 사람의 연주를 들으며 실시간으로 반주하는 AI](https://news.hada.io/topic?id=38946&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [스콧 갤러웨이의 10년간 예측을 돌아보며 - 132개 예측 중 얼마나 맞혔을까?](https://news.hada.io/topic?id=38948&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: AI 에이전트가 고객 성향을 '추측'하지 않게 만든 API — 결정론적 프로파일 JSON](https://news.hada.io/topic?id=38950)
-- [모든 에이전트 하네스에 빠져 있는 것 - 모든 것을 플러그인으로](https://news.hada.io/topic?id=38952&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [CSS Wrapped 2026 - 올해 Chrome에 추가된 CSS, HTML, UI 기능 33가지](https://news.hada.io/topic?id=38954&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법](https://news.hada.io/topic?id=38955&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [BMDS(Bare Metal Do Stuff) - ESP32-P4 보드를 개인용 컴퓨터로 만드는 운영체제](https://news.hada.io/topic?id=38957&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [좋은 개발 도구에는 만든 사람의 개성이 묻어난다](https://news.hada.io/topic?id=38958&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: Oulim Player - 서버나 계정 없이 NAS · PC 영상을 휴대폰과 TV에서 재생](https://news.hada.io/topic?id=38959)
-- [Show GN: EIMIBOOK – 글이 쓰이던 과정을 기록하고 재생하는 3D 서고](https://news.hada.io/topic?id=38960&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [랍스터에 대한 고찰(2004) [PDF]](https://news.hada.io/topic?id=38961)
+- [Show GN: WithHuman - 코딩 에이전트의 Tool Call을 실행 전에 검증하는 오픈소스 보안 엔진](https://news.hada.io/topic?id=38964)
+- [Show GN: ARKN Index - 써 본 사람이 '계속 쓰는지'로 매기는 MCP·스킬·AI 도구 순위](https://news.hada.io/topic?id=38965)
+- [OnePlus Pad 2 Pro에서 네이티브로 구동하는 macOS](https://news.hada.io/topic?id=38967)
+- [Show GN: ocr-rs – Rust로 만든 로컬 AI OCR, 수식·표·차트 인식 및 MCP 지원](https://news.hada.io/topic?id=38968)
+- [젊은 시청자들, AI가 만든 콘텐츠에 빠르게 흥미를 잃고 있다](https://news.hada.io/topic?id=38969)
+- [Opus와 Sonnet, 스킬에 명시된 규칙을 반복해서 위반](https://news.hada.io/topic?id=38970)
+- [Show GN: personal-harness-kit - AI 코딩 에이전트가 내 규칙을 제때 기억하게 하는 개인 하네스 공개합니다.](https://news.hada.io/topic?id=38972)
+- [변호사 없이 혼자 민사소송에 나서는 사람들을 위한 안내서](https://news.hada.io/topic?id=38973)
+- [Show GN: GridNib - SQL 조회 결과에서 셀을 고치고 커밋 전에 변경을 검토하는 에디터](https://news.hada.io/topic?id=38975)
+- [Show GN: 편하게 두줄로 확대하면서 볼 수 있는 캘린더를 만들었습니다.](https://news.hada.io/topic?id=38977)
+- [Show GN: peers-bridge - 이종 AI 에이전트를 셀프호스트 메신저 허브로 연결](https://news.hada.io/topic?id=38978)
+- [Show GN: Precedent – 팀이 기각한 결정을 코딩 에이전트가 다시 꺼내기 전에 막는 Forge 앱](https://news.hada.io/topic?id=38979)
+- [GitHub Sponsors, 오픈소스 개발자들에게 여전히 수천 달러 미지급](https://news.hada.io/topic?id=38981)
+- [체크섬의 승리: 2026년 하반기 Btrfs, bcachefs, OpenZFS, XFS, NTFS, ReFS 비교](https://news.hada.io/topic?id=38982)
+- [Show GN: showpiece - 만들기 전에 고르는, AI 프로덕션급 디자인 스킬](https://news.hada.io/topic?id=38983)
+- [DeepSeek V4.1 Flash 업데이트 - 컴퓨터 조작 능력 강화와 병렬 도구 호출로 작업 시간 단축](https://news.hada.io/topic?id=38984)
+- [Google Antigravity CLI, 25MB짜리 백그라운드 작업 로그에 약 3시간 30분 동안 287GB 기록](https://news.hada.io/topic?id=38985)
+- [호스팅 업체를 옮길 때는 SPF 레코드를 꼭 정리하세요](https://news.hada.io/topic?id=38987)
+- [Show GN: 신중 - 커뮤니티 핫딜 모음과 중고 통합검색](https://news.hada.io/topic?id=38988)
+- [HashiCorp HCP Terraform, 보안 사고로 5일간 서비스 중단](https://news.hada.io/topic?id=38990)
+- [Ask HN: AI로 인한 불안에 어떻게 대처하시나요?](https://news.hada.io/topic?id=38991)
+- [Microsoft 365 서비스 품질 저하](https://news.hada.io/topic?id=38993)
+- [알고리듬 기반 임금 실험이 간호직을 불안정하게 만든다](https://news.hada.io/topic?id=38995)
+- [Arm, Jon의 명령어 집합 아키텍처 참조 사이트 계속 운영 허가](https://news.hada.io/topic?id=38996)
+- [미 의회에 전하세요: 개방형 AI 모델 이용자 신원 확인에 반대합니다](https://news.hada.io/topic?id=38997)
+- [Gemini Agent 출시 - 하나의 대화에서 여러 작업을 처리하는 AI 비서, 한국 포함 4개국 무료 제공](https://news.hada.io/topic?id=38998&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: Fricle - 웹페이지, 문서, 터미널, 다른 컴퓨터까지 탭으로 여는 브라우저](https://news.hada.io/topic?id=39000)
+- [Skydive - 음성이나 텍스트로 Mac을 조작하는 ChatGPT 인터페이스](https://news.hada.io/topic?id=39001&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [GPUI Kit 1.0 - Rust 데스크톱 UI 툴킷의 첫 안정 버전, 공식 GPUI를 기본 백엔드로 채택](https://news.hada.io/topic?id=39002&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [미국 보안 기업 Kryptos Logic, 스파이웨어 Predator의 핵심 코드 공급](https://news.hada.io/topic?id=39003&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [집이 없다 - 내 컴퓨터조차 안심하고 쓰기 어려운 이유](https://news.hada.io/topic?id=39004&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [GTA Online 로딩 시간을 70% 줄였다 (2021)](https://news.hada.io/topic?id=39005&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [DeepSeek V4.1 Flash 1214 - 도구 병렬 호출을 지원하는 모델을 한 시간 써본 소감](https://news.hada.io/topic?id=39006&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show HN: Grad - 개발자를 위한 오픈소스 모델 사후 학습 스택](https://news.hada.io/topic?id=39008&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Peach - iOS와 Android 프레임워크를 재구현해 브라우저에서 모바일 앱 실행하기](https://news.hada.io/topic?id=39009&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [1995년처럼 코딩해 보자](https://news.hada.io/topic?id=39010&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [그 누구를 위한 것도 아닌 프로그래밍 언어](https://news.hada.io/topic?id=39011&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Tear - 재현하기 어려운 동시성 버그를 찾아내고 다시 실행하는 테스트 도구](https://news.hada.io/topic?id=39012&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [해킹을 당한 뒤 로컬 보안에 더 신경 쓰게 됐다](https://news.hada.io/topic?id=39013&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [all-uncensored-ai - 내 컴퓨터에 맞는 무검열 AI 모델을 찾아 설치하고 최적화하는 도구](https://news.hada.io/topic?id=39014&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Baidu Unlimited-SVG - 이미지를 편집 가능한 SVG 코드로 변환하는 AI 모델](https://news.hada.io/topic?id=39015&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: DATI – AI를 쓰는 습관으로 보는 16가지 성격 테스트](https://news.hada.io/topic?id=39016)
+- [Show GN: SNAP-STT - GPU 없이 PC·스마트폰·소형 기기에서 동작하는 경량 한국어 음성인식 엔진](https://news.hada.io/topic?id=39017&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [AI 시대, 스타트업이 채용하는 두 유형의 인재와 사라지는 중간층](https://news.hada.io/topic?id=39018&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [MacBook은 타이핑을 감지할 수 있다: 내장 모션 센서로 키 입력 읽어내기](https://news.hada.io/topic?id=39020&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Oxide의 기술 리뷰 방식](https://news.hada.io/topic?id=39021&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: 설치 없이 브라우저에서 바로 해보는 단일 HTML5 미니게임 12개 (Orbital Slingshot 포함)](https://news.hada.io/topic?id=39022)
+- [GPT-6.3 Astra, 영상 제작과 3D 모델링에서 괴물 같은 실력 발휘](https://news.hada.io/topic?id=39024)
+- [Show GN: Dotchi Pet - 바탕화면을 돌아다니는 픽셀 펫, localhost 접근성 힌트와 GitHub 프로필 카드](https://news.hada.io/topic?id=39025)
 
 ## Tech Feeds
 
-[채널별 원본](/tech/2026%EB%85%8412%EC%9B%94/2026-12-14_%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C-%ED%8C%80%EC%9D%B4-%EC%9E%85%EC%82%AC%EC%9E%90-%EC%97%85%EB%AC%B4-%EA%B3%84%EC%A0%95-%EB%B0%9C.md)
+[채널별 원본](/tech/2026%EB%85%8412%EC%9B%94/2026-12-15_%EC%8B%A4%EC%82%AC-%EB%8A%90%EB%82%8C-%EA%B4%91%EA%B3%A0-%EC%98%81%EC%83%81-%EC%A0%9C%EC%9E%91%EC%9D%84-%EC%9C%84%ED%95%9C-h.md)
 
-### LayerX Engineering Blog
+### NAVER D2
 
-#### 정보시스템 팀이 입사자 업무 계정 발급 등 입사 지원 앱을 자체 개발한 이야기
-원문: https://tech.layerx.co.jp/entry/2026/12/14/095401
+#### 실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅
+원문: https://d2.naver.com/helloworld/3951194
 
-- 기존 입사 대응을 일부 자동화했음에도 동시 입사자가 늘어나자 로마자 성명 표기 확인과 Entra ID 그룹 추가 같은 수작업, 그리고 AWS Step Functions 오류 시 중단 지점부터 복구하기 어려운 점이 과제로 남았다.
-- 인사 정보 수신부터 확인, 입사자 안내까지 전 과정을 일괄 처리하는 기성 SaaS를 찾지 못했고 계정 발급·정지 API 권한 인증 정보를 외부에 맡기는 위험을 피하기 위해 입사 지원 앱을 자체 개발했다.
-- 앱은 1시간마다 인사 데이터를 일괄로 가져와 고용 형태와 배속처 형식 등을 규칙으로 검증하고, Amazon Bedrock으로 한자 이름 대비 로마자 읽기와 성명 순서의 타당성을 점검한다.
-- 검증을 마치면 입사일 수일 전에 Entra ID 계정 생성·활성화와 동적 그룹 할당, SCIM 연동 SaaS 온디맨드 프로비저닝, Slack 채널 생성·초대, Amazon SES 안내 메일 발송 워크플로를 실행한다.
-- 입사일 기준으로 기한이 자동 설정되어 Slack으로 알림을 주는 수동 태스크 관리, 직종별 대여 PC 판별 및 키팅 업체용 구글 시트 출력, 에이전트가 조회·완료할 수 있는 MCP 서버 기능을 구현했고 워크플로에는 AWS Lambda Durable Functions를 사용했다.
+- 네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th에서 발표되었던 세션을 공개하는 글이다.
+- 광고 프로덕트 소속 신대용이 작성했으며, 실사에 가까운 AI 인물을 만들고 이를 이용해 긴 영상을 제작하는 데 필요한 프롬프트 작성 방법을 공유한다.
+- AI로 이미지·영상을 만드는 데 관심이 있거나 MCP와 시각적 프롬프팅 활용법이 궁금한 사람을 발표 대상으로 한다.
+- 목차는 서문, 실사 같은 AI 사진, MCP Registry, 시각적인 프롬프팅, 광고 이미지, 영상 만들기, kpop 댄스 쇼츠로 구성되어 있다.
+- NAVER Engineering Day는 2016년부터 시작해 매회 평균 100개 이상의 발표가 이루어지며 실무 개발 경험과 신기술 도입 팁을 공유하는 네이버 사내 행사다.
 
-### MUSINSA Tech
+### SmartHR Tech Blog
 
-#### ML 서빙, 모델만 완성하면 될까요?: 모델을 서비스하기 위해 DeciML이 풀어 온 문제들
-원문: https://techblog.musinsa.com/ml-%EC%84%9C%EB%B9%99-%EB%AA%A8%EB%8D%B8%EB%A7%8C-%EC%99%84%EC%84%B1%ED%95%98%EB%A9%B4-%EB%90%A0%EA%B9%8C%EC%9A%94-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EC%84%9C%EB%B9%84%EC%8A%A4%ED%95%98%EA%B8%B0-%EC%9C%84%ED%95%B4-deciml%EC%9D%B4-%ED%92%80%EC%96%B4-%EC%98%A8-%EB%AC%B8%EC%A0%9C%EB%93%A4-506638f94e6f?source=rss----f107b03c406e---4
+#### ‘Kaigi on Rails 2026 사후 스터디’를 개최했습니다
+원문: https://tech.smarthr.jp/entry/2026/12/14/175026
 
-- 무신사 Core-E Personalization 팀은 모델이 바뀔 때마다 서빙 판단과 구현을 처음부터 반복하지 않도록 실제 서빙 제약을 반영한 실행 방식과 운영 기준을 DeciML에 구축했다.
-- ML 서비스는 피처 데이터 조회·대기 지연, 메모리 사용량과 조회 지연 간의 상충, 데이터 갱신 시 모델 입력 데이터 호환성 확인 문제 때문에 응답 시한과 실행 비용을 함께 고려해야 한다.
-- DeciML은 결과가 필요한 시점에 따라 즉시 응답하는 실시간 API, 사전에 계산해 두는 배치 잡, 요청을 접수한 뒤 기한 내 콜백으로 결과를 전달하는 비동기 워커의 세 가지 실행 방식을 구분해 사용한다.
-- 세 가지 실행 방식 각각의 end-to-end 파이프라인을 하나의 유닛으로 정의하고, 각 유닛이 독립적으로 실행될 수 있도록 유닛 간 의존성을 최소화하는 전략을 채택했다.
-- 배치 엔진으로는 기존 Spark 외에 단일 노드에서 처리 가능한 짧은 작업을 추려 클러스터 준비 시간과 비용을 줄이고자 했으며, 단일 노드의 메모리와 조인·정렬 시 중간 결과 크기를 고려해 DuckDB와 Polars를 검토했다.
-
-### RIDI Tech
-
-#### “올해 나의 콘텐츠 취향은?” 리디, 콘텐츠 연말 결산 서비스 ‘리디 리캡’ 오픈
-원문: https://ridicorp.com/2026/12/ridi_2026_recap/
-
-- 리디 주식회사는 14일 한 해의 콘텐츠 감상 기록을 돌아보는 연말 결산 서비스 ‘리디 리캡’을 오픈한다고 밝혔다.
-- ‘리디 리캡’은 2026년 콘텐츠 감상 이력을 바탕으로 개인별 감상 습관과 취향을 보여주기 위해 기획됐다.
-- 이 서비스는 올해 읽은 작품 수와 가장 많이 펼쳐본 작품, 시간대별 독서 패턴, 시기별 선호 장르, 취향 키워드, 독서노트와 리뷰 등의 감상 기록을 제공한다.
-- 개인별 감상 스타일을 유형화해 담은 ‘2026년의 나’ 카드와 친구와 서로의 취향을 비교해 보는 ‘궁합보기’ 기능도 마련됐다.
-- ‘리디 리캡’에 대한 자세한 내용은 리디 홈페이지 및 모바일 앱에서 확인할 수 있다.
+- SmartHR은 2026년 10월 16일부터 17일까지 열린 Kaigi on Rails 2026에 골드 스폰서로 협찬한 뒤 3주 후인 11월 6일에 사후 스터디를 개최했다.
+- 행사 오프닝은 SmartHR의 itojum이 사회를 맡았으며, 현장 참가자들에게 이벤트 한정 아크릴 키링을 배포했다.
+- 발표는 초회 참가자, 2회 이상 참가자, Rails 커미터 및 연사, 오거나이저 등 4개 트랙으로 나뉘어 사내 직원과 공모 연사 11명이 각 5분씩 라이트닝 토크를 진행했다.
+- 참가자들은 첫 컨퍼런스 참관기, 패스키 구현과 도입 이후 과제, 자작 AI 활용 가능 관측 가능성 도구, 프로젝트 간 Dev Container를 지원하는 super_projects 등을 발표했다.
+- 본편 연사 후속 세션에서는 안전한 기능 삭제 의사결정과 600억 건 대량 데이터 영속화 발표 이후 심화된 데이터 설계 등이 다뤄졌다.
 
 ### Tabelog Tech Blog
 
-#### 타베로그 Android 앱의 Android 17(API 레벨 37) 대응에 대하여
-원문: https://tech-blog.tabelog.com/entry/advent-calendar-20261214
+#### 테스트는 어디까지 작성해야 충분한가? 분기 커버리지 × 뮤테이션 테스트로 정의한 '조건부 100%' 완료 기준
+원문: https://tech-blog.tabelog.com/entry/advent-calendar-20261215
 
-- 타베로그 Android 앱의 Android 17(API 레벨 37) 대응은 대화면·어댑티브 레이아웃 대응(70개 파일), SDK·AGP 9·Gradle 9 업그레이드 및 R8 keep 규칙 쇄신(38개 파일), Android 13 Parcelable 오류 수정을 위한 IntentCompat·BundleCompat 전환(2개 파일) 등 3개 PR로 나누어 진행됐다.
-- Android 16(API 36)부터 최소 너비 600dp 이상 대화면에서 앱의 화면 방향·크기·비율 제한이 무시되기 시작했고, Android 17을 타겟으로 하면 기존 PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY 매니페스트 옵트아웃도 사용할 수 없게 된다.
-- 세로 화면 고정 단일 페인 구조였던 앱을 대화면에서 표시하자 사진 그리드가 늘어지고, 사진 세로 길이 증가로 주요 기능이 첫 화면 밖으로 밀려나며, 탭 정렬 어긋남과 BottomSheet 선택 항목 잘림 등의 레이아웃 붕괴가 발생했다.
-- Android 공식 Adaptive app quality guidelines는 대화면 대응 수준을 Tier 1부터 Tier 3까지 정의하며, 기본 수준인 Tier 3에서는 레터박스 없는 전체 화면 사용, 회전·폴딩·리사이즈 시 상태 유지, 멀티 윈도우 대응이 요구된다.
-- Android 17 대응 PR에서는 오래된 ProGuard 설정과 불필요한 워크어라운드를 정리해 추가된 코드보다 삭제된 코드 줄이 더 많았으며, 2026년 11월에는 Google Play에서 적응형 앱의 새로운 품질 기준도 발표됐다.
+- 타베로그의 인터넷 예약 기능을 담당하는 저자는 Claude Code와 Devin을 활용해 200개 이상의 액션에 Request Spec을 빠르게 추가했으나, 테스트 충분성을 판단할 정량적 지표가 필요해졌다.
+- 테스트 충분성을 정량적으로 측정하기 위해 분기 커버리지(Branch Coverage)와 뮤테이션 테스트의 생존 뮤턴트(Survived Mutants) 수를 도입했다.
+- Ruby 표준 Coverage 라이브러리 기반의 분기 커버리지는 한 줄 조건문에서도 참·거짓 양쪽 분기 통과 여부를 모두 기록해, 행 커버리지로 놓치기 쉬운 미검증 케이스를 드러낸다.
+- SimpleCov의 기본 집계는 파일 단위로만 계산되므로, 요청 전후 커버리지 차이를 수집해 라우팅의 controller#action 단위로 집계하는 커스텀 훅을 구현했다.
+- 뮤테이션 테스트는 프로덕션 코드를 의도적으로 변형한 뮤턴트를 만들어 기존 테스트가 실패로 감지(Killed)하는지 또는 통과(Survived)하는지를 검증해 테스트의 버그 검출력을 측정한다.
 
-### 당근 Tech
+### Toss Tech
 
-#### 당근의 Inbound Traffic 안정성 향상기: HAProxy → NLB → Istio Ingress Gateway 구간의 타임아웃 트러블슈팅
-원문: https://medium.com/daangn/%EB%8B%B9%EA%B7%BC%EC%9D%98-inbound-traffic-%EC%95%88%EC%A0%95%EC%84%B1-%ED%96%A5%EC%83%81%EA%B8%B0-haproxy-nlb-istio-ingress-gateway-%EA%B5%AC%EA%B0%84%EC%9D%98-%ED%83%80%EC%9E%84%EC%95%84%EC%9B%83-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-ca60c01af1f1?source=rss----4505f82a2dbd---4
+#### 같은 파일을 몇 ms 차이로 열고 닫았을 뿐인데: 2년 묵은 NFS 타임아웃 추적기
+원문: https://toss.tech/article/nfs-open-close-timeout
 
-- 당근 앱 요청은 CloudFront를, 당근페이 요청은 PrivateLink를 거쳐 각각 별도의 HAProxy 클러스터로 들어온 뒤 NLB와 Istio Ingress Gateway를 통과해 Service Mesh로 전달된다.
-- HTTP용과 gRPC용으로 분리된 두 NLB는 각각 80(TCP)과 443(TLS) 리스너를 두며, 이 리스너 4개의 target group은 모두 같은 Istio Ingress Gateway pod의 8080 포트를 가리킨다.
-- 첫 번째 이슈는 당근페이 인증 서비스가 당근마켓 인증 서비스를 gRPC로 호출할 때 호출 측 pod 중 매번 다른 한 개에서만 타임아웃이 발생한 문제로, 이후 재발 시에는 15분 넘게 이어져 해당 pod를 종료해야 해소됐다.
-- 호출 측 당근페이 pod의 Istio sidecar에는 UNAVAILABLE: upstream request timeout이 기록됐고 HAProxy에서는 응답 없는 커넥션 하나가 계속 재사용됐으나, 수신 측 당근마켓 서비스와 Istio Ingress Gateway에는 기록이 남지 않았다.
-- HAProxy에서 tcp-ut, idle-ping, tcp_retries2 옵션을 차례로 검토했으나 해당 상황에서 효과가 없어 해결책이 되지 못했고, 결국 max-reuse 옵션으로 증상을 완화했다.
+- 토스뱅크의 자체 파일 서버는 하루 100만 건 이상의 문서를 NAS에서 NFS로 마운트해 제공하며, 2024년 봄부터 NAS 지표가 정상인 상태에서도 간헐적인 9초 타임아웃과 HTTP 500 오류가 2년 넘게 발생했다.
+- 볼륨 분리, 파드 증설, NFS 마운트 옵션 조정 등 드러난 원인을 제거한 뒤에도 별다른 이슈가 없는 날 간헐적 타임아웃이 계속 발생해 원인 파악이 어려웠다.
+- 기존 APM으로 병목 구간이 보이지 않아 파일 읽기 코드 단계마다 로그를 추가한 결과, 지연은 FileInputStream 생성자가 호출하는 OS의 open 시스템 콜에서 발생하고 있음을 확인했다.
+- 근본 원인은 NAS 성능 문제가 아니라 같은 파드에서 같은 파일을 몇 ms 차이로 열고 닫을 때 커널의 열림 횟수와 NAS의 열림 상태가 어긋나는 경쟁 조건(Race Condition)이었다.
+- 여기에 이미 지난 순번의 닫기 요청을 받아들인 NAS와 깨어날 때마다 5초씩 새로 대기하는 커널의 동작이 겹치며 수십 초 멈춤이 발생했고, 이를 async-profiler로 Java와 커널 nfs4_ 호출 스택까지 함께 추적했다.
 
-#### 당근 인바운드 트래픽의 안정성 향상기: HAProxy → NLB → Istio Ingress Gateway 구간의 타임아웃 트러블슈팅
-원문: https://medium.com/daangn/improving-the-reliability-of-karrots-inbound-traffic-troubleshooting-timeouts-across-haproxy-31b360e38489?source=rss----4505f82a2dbd---4
+### ZOZO TECH BLOG
 
-- 당근 앱 요청은 CloudFront를, 당근페이 요청은 PrivateLink를 통해 각각 별도의 HAProxy 클러스터로 유입된 뒤 NLB와 Istio Ingress Gateway를 거쳐 서비스 메시로 들어간다.
-- HTTP용과 gRPC용 NLB를 따로 운영하며, 각 NLB의 80(TCP)과 443(TLS) 리스너 4개가 연결된 target group은 모두 동일한 Istio Ingress Gateway pod의 8080 포트를 가리킨다.
-- 첫 번째 이슈는 당근페이 인증 서비스가 당근 인증 서비스를 gRPC로 호출하는 구간에서 발생했으며, 호출 측 pod 중 매번 다른 단 하나의 pod에서만 타임아웃이 이어졌다.
-- 5월 첫 발생 시에는 약 5분 만에 자연히 해소됐으나, 이후 재발했을 때는 타임아웃이 15분 이상 지속되어 문제가 발생한 pod를 종료해야 멈췄다.
-- 각 당근페이 pod에서 앱을 대신해 요청을 주고받는 Istio sidecar 프록시에는 UNAVAILABLE: upstream request timeout 로그가 기록됐다.
+#### AI 에이전트를 통한 모델 후보 탐색: 맡긴 것과 맡기지 않은 것
+원문: https://techblog.zozo.com/entry/ai-agent-model-exploration
+
+- ZOZO 팀은 ZOZOTOWN의 회원×상품 쌍 구매 효과를 추정하는 업리프트 모델 개선을 위해 다음 모델 후보 탐색을 AI 에이전트에게 맡겼다.
+- Claude Agent SDK로 구현된 에이전트는 시도할 모델 안을 정해 설명·설정·학습 및 예측 코드 3개 파일을 작성하고, 검사를 통과한 안은 Google Cloud의 Gemini Enterprise Agent Platform 평가 파이프라인에서 자동 실행 및 평가된다.
+- 모든 평가 결과는 지표가 개선되지 않았거나 조건을 충족하지 못한 안까지 포함해 BigQuery 테이블에 1건당 1행으로 기록되어 다음 에이전트가 참조하며, 데이터셋 확장과 프로덕션 적용 결정은 사람이 맡는다.
+- 에이전트가 작성하는 설명 파일에는 가설·차분·리스크·기대 결과의 4개 항목이 필수로 포함되어야 하며, 사용 가능한 라이브러리도 실행 이미지에 미리 포함된 도구로 제한된다.
+- 2026년 5월 말부터 약 1개월간 약 150개 안을 평가한 결과, 사람이 수행한 데이터셋 확장을 포함해 프로덕션에 채택된 모델의 오프라인 평가 지표가 도입 전 모델보다 약 37% 높아졌다.
+
+### Google Official Blog
+
+#### 한발 앞서 일상을 돕는 새로운 Gemini 에이전트
+원문: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+
+- Google은 미국, 캐나다, 호주, 한국을 시작으로 새로운 Gemini 에이전트를 출시했으며, Gemini Live의 새로운 에이전트 기능은 전 세계에 무료로 제공한다.
+- 새로운 Gemini 에이전트는 모바일, 웹, macOS, Windows 환경에서 텍스트 입력과 음성 대화 모두를 지원한다.
+- 신규 'Agent' 탭에서는 매번 대화를 새로 시작하거나 모드를 전환하지 않고도 간단한 질문, 진행 중인 계획, 백그라운드 작업을 하나의 연속된 스레드에서 이어서 처리한다.
+- 에이전트는 매일 아침 받은편지함과 캘린더를 바탕으로 주요 우선순위와 일정 충돌을 정리해 주며, 낮에는 미납 청구서나 중복 예약, 답장이 필요한 긴급 이메일 등 필요한 순간에만 알림을 보낸다.
+- 사용자가 자연어로 원하는 업데이트 기준을 지시하면 에이전트가 이를 조정하며, 듣기·생각·작업 등 현재 상태에 따라 Gemini 로고가 실시간 시각 신호로 반응한다.
+
+#### 역대 최대 규모의 Gemini Live 업그레이드
+원문: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/
+
+- 지난 6개월간 Gemini Live의 일일 사용자 수는 2배로 증가했으며 음성 응답 속도는 30% 이상 빨라졌다.
+- Google은 무료로 제공되는 Gemini Live를 단순 질의응답 어시스턴트에서 여러 작업을 동시에 처리하고 적시에 정보를 안내하는 에이전트로 업그레이드했다.
+- 사용자는 응답을 기다리며 대화를 멈출 필요 없이 말하면서 여러 요청을 병렬로 맡길 수 있으며, 대화 도중 끼어들어 세부 사항을 바꾸거나 다른 작업을 추가할 수도 있다.
+- Gemini Live에 내장된 카메라와 화면 공유를 활용하면 실물 물품이나 화면 속 비교 대상을 보여주며 Google Sheets 목록이나 Google Docs 문서로 정리하도록 시킬 수 있다.
+- 작업을 지시한 뒤 통화를 종료하거나 휴대폰을 잠가도 Gemini가 Gmail, Calendar, Drive, Docs, Sheets 등 연결된 Google 앱과 웹에서 작업을 마친 뒤 알림을 보낸다.
+
+#### 2026년 영국의 오프라인 만남 및 연애 검색 트렌드
+원문: https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/year-in-search-2026-uk-irl-dating-trends/
+
+- 2026년 영국 Google Trends 데이터에서 'dating' 검색 관심도는 사상 최저치를 기록한 반면, 'irl' 검색은 역대 최고 수준에 달했고 'irl dating' 검색도 8월에 사상 최고치를 기록했다.
+- 대면 만남 형식 중 'singles night' 검색 관심도는 리즈와 맨체스터 지역의 검색 상승에 힘입어 팬데믹 이후 최고치를 기록했다.
+- 직접적인 데이트 대신 공통 관심사를 통해 만나려는 흐름 속에 'run club'과 'paint and sip' 검색이 2026년 사상 최고치를 기록했으며 'singles run club london'이 급상승 검색어로 떠올랐다.
+- 'class near me' 급상승 검색에는 핫 스컬프트, 매트 필라테스, 킥복싱 같은 운동부터 칵테일 마스터클래스, 비누 만들기, 바차타, 시 강좌 등 체험 수업이 두루 포함되었다.
+- 'singles' 검색량이 전년 대비 50% 증가해 20년 만에 최고치를 기록한 가운데, 'for singles' 급상승 검색 상위권에는 싱글용 스키·세일링·사이클링 여행과 성인 싱글 크루즈(+120%), 50세 이상 싱글 여행(+90%) 등 여행 관련 검색어가 올랐다.
+
+### OpenAI
+
+#### 초지능 시대에 인간의 이해력을 보존하기
+원문: https://openai.com/index/preserving-human-understanding
+
+- 모델의 역량이 높아질수록 중요한 결정을 위임하는 것이 경쟁 우위와 더 나은 결과를 가져올 수 있지만, 시간이 지나면 이러한 위임이 의존으로 이어져 통제력을 유지하는 데 필요한 인간의 독립적 판단 능력을 약화시킬 수 있다.
+- 글은 물질적 혜택을 추구하는 과정에서도 인류의 지적·도덕적 발전을 명시적 목표로 삼아야 하며, 세상을 이해하고 형성할 역량을 지키기 위해 다소 느린 발전과 덜 효율적인 시스템을 감수할 수 있어야 한다고 강조한다.
+- 오용, 경제적 혼란, 정렬되지 않은 모델 행동 같은 위험을 다루는 일과 별개로, 이 글은 초지능이 존재하는 세계에서 인간의 주체성을 보존하는 근본적 과제를 중심으로 논의를 전개한다.
+- 모델의 작업을 이해하고 방향을 지시할 능력을 지키지 못한 채 역량만 계속 확장하면, 인간은 자신이 더 이상 참여하지 않는 진보의 정체된 수혜자로 전락할 위험이 있다.
+- 임상시험이나 초기 증기기관 사례처럼 활용에 앞서 항상 완전한 이해가 선행되어야 하는 것은 아니지만, 검증으로 충분한 경우에도 모델이 출력을 설명하고 인간이 해법의 원리를 추론할 수 있는 추상화를 구축하도록 도와야 한다.
+
+#### Skydive 소개
+원문: https://openai.com/index/meet-skydive
+
+- Skydive는 macOS용 ChatGPT 데스크톱 앱에서 제공되는 새로운 컴퓨터 인터페이스로, 음성이나 텍스트 지시를 기존 ChatGPT 컴퓨터 사용 기능보다 10배 이상 빠른 실시간 동작으로 전환한다.
+- GPT-6 모델 계열의 컴퓨터 사용 속도, 정확성, 정렬 발전을 기반으로 화면을 인식해 데스크톱 앱에서 클릭, 입력, 탐색을 수행하며 사용자는 진행 중에도 피드백을 주거나 방향을 바꿀 수 있다.
+- ChatGPT 데스크톱 앱 왼쪽 하단 프로필 오른쪽의 새 아이콘, 독(Dock) 아이콘, 또는 단축키로 세션을 시작할 수 있으며 한 세션 안에서 텍스트와 음성을 자유롭게 전환할 수 있다.
+- 사용자가 전체 요청을 설명하는 도중에도 작업의 첫 단계를 시작하는 경우가 많으며, 화면 위에 텍스트, 그림, 주석을 오버레이로 띄워 동작을 설명하거나 소프트웨어 사용법을 안내할 수 있다.
+- 출시 시점 기준으로 유럽경제지역, 영국, 스위스를 제외한 모든 Pro 사용자와 전 세계 Business Premium 사용자에게 macOS용 ChatGPT 데스크톱 앱을 통해 제공되며, 해당 지역 Pro 사용자와 Windows 지원은 추후 제공될 예정이다.
+
+#### 보험이 해답일까?
+원문: https://openai.com/index/is-insurance-the-answer
+
+- 저자 주에 따르면 이 글은 OpenAI나 다른 직원의 공식 입장이 아니라 저자 개인의 견해를 담고 있다.
+- 지난 1년간 프런티어 AI 개발의 중대성이 커지면서 독립적인 제3자 기술 평가가 프런티어 AI 거버넌스의 핵심 기반이 되어야 한다는 공감대가 확산되었다.
+- 글은 평가 기관이 산업계와 정치적 압력으로부터 독립성을 유지하는 방법, 신뢰를 구축하는 방안, 그리고 평가가 모델 출시 전 정부 승인 요건이 되어야 하는지 아니면 투명성 제고 수단에 그쳐야 하는지 등의 과제를 제기한다.
+- FDA와 유사한 정부 주도의 사전 승인 절차를 도입하면 감독은 강화되지만, 국가 안보에 중요한 산업을 과도하게 위축시키고 신규 진입자에게 감당하기 어려운 규제 부담을 주어 혁신을 저해할 위험이 있다.
+- 하향식 규제 구조에서는 규제 기관이 승인 성공에 따른 보상은 없이 실패 시 큰 비난을 받는 비대칭적 유인 문제가 발생하며, 이로 인해 정보가 부족한 규제자가 기존 대기업에 유리하고 스타트업에 불리한 규칙을 만드는 규제 포획으로 이어지기 쉽다.
+
+#### OpenAI와 NORAD, ‘NORAD Tracks Santa’에 새로운 연말 체험 추가
+원문: https://openai.com/index/norad-tracks-santa-2026
+
+- OpenAI는 북미항공우주방위사령부(NORAD)와의 기존 협력을 이어가며 ‘NORAD Tracks Santa’ 프로그램에 맞춰 ChatGPT 기반의 세 가지 연말 활동을 새롭게 선보였다.
+- 이 체험은 www.NORADSanta.org 내 ‘NORAD Holiday Workshop’을 통해 이용할 수 있으며, 부모와 가족이 함께 창의적인 활동을 즐길 수 있도록 구성되었다.
+- ‘Dress Your Elf’에서는 가족이 북극 요정의 의상, 헤어스타일, 연말 색상, 액세서리를 직접 고르고 ChatGPT를 이용해 이를 인쇄 가능한 색칠 공부 도안으로 바꿀 수 있다.
+- ‘Toy Workshop’에서는 날개나 반짝이는 효과 등을 더해 장난감을 맞춤 제작하고 포장 방식을 선택한 뒤, ChatGPT로 해당 장난감이 실제 모습으로 어떻게 보일지 확인할 수 있다.
+- ‘Story Creator’에서는 《호두까기 인형》과 《크리스마스 캐럴》 같은 고전 이야기의 빈칸을 상상력으로 채운 다음 ChatGPT로 이야기를 이어 붙여 함께 소리 내어 읽을 수 있다.
 
 ## YouTube Tech
 
-[채널별 원본](/youtube/2026%EB%85%8412%EC%9B%94/2026-12-14_%EA%B8%88%EC%9C%B5-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%9D%98-%EB%8B%B5%EB%B3%80-%EA%B7%BC%EA%B1%B0%EC%84%B1%EA%B3%BC-%EC%B6%A9%EB%B6%84%EC%84%B1.md)
+[채널별 원본](/youtube/2026%EB%85%8412%EC%9B%94/2026-12-15_%EC%8B%A4%EC%82%AC-%EB%8A%90%EB%82%8C-%EA%B4%91%EA%B3%A0-%EC%98%81%EC%83%81-%EC%A0%9C%EC%9E%91%EC%9D%84-%EC%9C%84%ED%95%9C-h.md)
 
-### kakao tech
+### NAVER D2
 
-#### 금융 에이전트의 답변 근거성과 충분성 평가 | "이 사건, 어디까지 영향을 미칠까?" 지식그래프로 만드는 eXplainable 금융 에이전트 | Model & Agent
-https://www.youtube.com/watch?v=xvsKBzb9b20
+#### 실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅
+https://www.youtube.com/watch?v=hxZtPjbH-MM
 
-- 카카오테크(kakao tech)가 공개한 ifkakao26 영상으로, 금융 에이전트의 답변 근거성과 충분성 평가 및 지식그래프 기반 금융 에이전트를 다룬다.
-- 수만 건의 뉴스와 실적 자료를 사건 중심의 지식그래프로 연결해 환각 없이 출처와 경로를 제시하는 금융 에이전트 구축기를 소개한다.
-- 추측과 단순 요약 대신 명확한 근거와 인과 관계를 보여주는 설명 가능한 AI의 설계 과정과 실전 노하우를 공유한다.
-- 휴머노이드 로봇 양산이 시장에 미칠 영향처럼 특정 사건의 영향 범위를 데이터 간 연결로 풀어내는 접근을 설명한다.
-- 카카오페이증권에서 금융 지식그래프와 투자 정보 에이전트를 개발하는 민재홍과 정의정이 발표자로 참여하며, 설명란에 발표자료 링크가 함께 안내된다.
+- 네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th에서 발표된 세션을 공개한 영상이다.
+- harness MCP 기반 프롬프팅을 주제로 실사에 가까운 AI 인물을 만들고 이를 이용해 긴 영상을 제작하는 프롬프트 작성 방법을 공유한다.
+- AI로 이미지와 영상을 만드는 데 관심이 있거나 MCP와 시각적 프롬프팅 활용법이 궁금한 사람을 발표 대상으로 한다.
+- 목차는 서문, 실사 같은 AI 사진, MCP Registry, 시각적인 프롬프팅, 광고 이미지, 영상 만들기로 구성된다.
+- 영상 만들기 순서의 하위 항목으로 kpop 댄스 쇼츠가 포함되어 있다.
 
-## GitHub Trending Weekly
+### Microsoft Developer
 
-[채널별 원본](/github/2026%EB%85%8412%EC%9B%94/2026-12-14_Magnitude-GPU-RAM-SS.md)
+#### Microsoft IQ를 만난 GitHub Copilot
+https://www.youtube.com/watch?v=rDB-XvSfcGE
 
-### 1. magnitudedev/magnitude
+- Patrick Chanezon과 Paolo Pialorsi가 Microsoft IQ, 특히 Work IQ를 통해 Microsoft 365 컨텍스트를 GitHub Copilot으로 가져오는 방법을 소개한다.
+- 개발자 컨텍스트가 여러 앱과 문서, 도구에 분산된 이유를 짚고 Work IQ, Foundry IQ, Fabric IQ, Web IQ로 구성된 Microsoft IQ의 역할을 설명한다.
+- Work IQ의 MCP 서버와 전용 workiq 스킬을 통해 요구사항, Teams 대화, 문서, 회의, 결정 사항을 GitHub Copilot에서 활용하는 방식을 다룬다.
+- GitHub Copilot이 Teams 채팅과 요구사항, 목업을 분석해 My Wine Cellar 앱을 구축하고 Copilot Fusion이 단계별 모델을 선택하는 라이브 데모를 시연한다.
+- Microsoft Entra ID 로그인, 사용자 본인 권한, 테넌트 정책을 기반으로 동작하는 보안 방식을 설명한다.
 
-https://github.com/magnitudedev/magnitude
+### AWS Developers
 
-- 언어: Rust
-- 이번 주 증가: 8,800 stars this week
-- 모델을 GPU, RAM, SSD에 분산 배치해 Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만 있는 일반 Mac과 PC에서 실행할 수 있는 Rust 기반 오픈소스 추론 엔진이다.
-- Pi, OpenCode, Hermes, Codex 등 기존 에이전트와 원클릭으로 연결되며 macOS, Windows, Linux용 설치 파일과 서버용 CLI 설치 스크립트를 제공한다.
+#### 달라지고 개선된 V2 - Strands Decider V2 출시 스탠드업 팟캐스트
+https://www.youtube.com/watch?v=hYcMh0dx4P0
 
-### 2. RinDig/icm-architect
+- AWS의 Mike Chambers, Fabio Nonato de Paula, Sungyeon Kim이 참여해 2026년 11월 23일 출시된 Strands Decider V2를 다루는 팟캐스트다.
+- Strands Decider는 오픈소스 Strands Agents 프로젝트의 실험 조직인 Strands Labs가 개발한 소형 오픈 의사결정 모델로, 코드에서 직접 사용할 수 있는 빠르고 타입이 지정된 결정을 위해 설계되었다.
+- 이번 출시가 단순 v1.2가 아닌 V2에 해당하는 이유와 함께 아키텍처의 근본적인 변화를 논의한다.
+- 모델 서빙 옵션의 확장과 이를 뒷받침하기 위해 구축된 대규모 훈련 데이터셋을 함께 다룬다.
+- Strands Discord에서 모은 커뮤니티 질문에 답변하고 공개적으로 진행 중인 작업 내용을 공유한다.
 
-https://github.com/RinDig/icm-architect
+### Cole Medin
 
-- 언어: Python
-- 이번 주 증가: 5,251 stars this week
-- 번호가 매겨진 폴더로 실행 순서를, 계층 구조로 컨텍스트 범위를, 마크다운 파일로 상태를 표현하는 ICM 워크스페이스를 새로 구축하거나 기존 폴더를 재구성하는 Python 기반 에이전트 스킬이다.
-- 새 워크스페이스를 생성하는 Build 모드와 기존 파일을 분류·검증해 이전하는 Restructure 모드를 지원하며 Codex, Gemini CLI, Claude Code, Cursor 등 SKILL.md를 읽는 에이전트에서 동작한다.
+#### 팀 전체에서 코딩 에이전트를 운영하는 방법
+https://www.youtube.com/watch?v=X0dchaShHMQ
 
-### 3. langbot-app/LangBot
+- Cole Medin은 과거 생방송 중에 API 키를 유출한 적이 있다고 밝혔다.
+- Databricks Unity Gateway를 통해 팀 전체가 하나의 거버넌스 경로로 코딩 에이전트를 실행할 수 있다.
+- 대상 도구로 Claude Code, Codex, GitHub Copilot, ChatGPT, Cursor, Gemini가 언급되었다.
+- 개별 팀원의 노트북에 제공업체의 API 키를 저장하지 않고도 에이전트를 운용할 수 있다.
+- 이 영상은 Databricks의 후원을 받아 제작된 유료 광고(#ad)다.
 
-https://github.com/langbot-app/LangBot
+### Google for Developers
 
-- 언어: Python
-- 이번 주 증가: 4,981 stars this week
-- Discord, Slack, LINE, Telegram, WeChat, 飞书 등 다양한 채팅 플랫폼에 ChatGPT, DeepSeek, Claude, Gemini, Ollama와 Dify·n8n·Langflow 등을 연동하는 Python 기반 오픈소스 봇 플랫폼이다.
-- 커뮤니티 질의응답, 팀 내부 문서 검색 및 대화 요약, 예약 알림이나 이벤트 기반 워크플로우 자동화를 지원하며 자체 호스팅 또는 온라인 서비스로 사용할 수 있다.
+#### Gemini 4로 일상의 소리를 음악으로 바꾸기
+https://www.youtube.com/watch?v=-TdPrW_yVek
 
-### 4. mksglu/context-mode
+- 발표자 Alexander Chen은 고무줄, 와인잔, 새소리 등 일상적인 소리를 담은 영상 클립들을 직접 녹화했다.
+- Google Antigravity의 Gemini 4가 수백 개의 소리를 자르고 각 사물에 라벨을 붙이는 코드를 작성했다.
+- Gemini 4가 작성한 코드는 잘라낸 소리들을 피아노 건반에 매핑하도록 구성되었다.
+- MIDI 키보드를 연결하면 각 건반이 해당하는 실제 영상 클립과 소리를 실시간으로 재생한다.
+- 이 영상의 편집 작업 역시 Google Antigravity에서 진행되었다.
 
-https://github.com/mksglu/context-mode
+### Google Cloud Tech
 
-- 언어: JavaScript
-- 이번 주 증가: 3,596 stars this week
-- 파일 읽기나 명령 실행 등의 도구 출력을 로컬 샌드박스에서 처리해 SQLite FTS5 인덱스에 저장하고 에이전트가 요청한 부분만 전달해 컨텍스트 바이트를 99% 줄여주는 JavaScript 기반 무료 로컬 플러그인이다.
-- Claude Code, Codex, OpenCode, Gemini CLI, Copilot CLI 등 11개 코딩 에이전트에서 원격 측정 없이 동작하며, 별도 유료 호스팅 서비스인 Context Mode Gateway도 함께 안내하고 있다.
+#### Gemini에게 업무 방식 가르치기: 스킬, 메모리 및 워크플로 데모
+https://www.youtube.com/watch?v=8NE6HdDcyVU
 
-### 5. jesdga95/basalt
+- Google Cloud Live의 Advent of Agents 에피소드로, Mollie Pettit과 Luke Schlangen의 진행 아래 6명의 게스트가 Gemini for Business에 업무 방식을 학습시키는 7가지 라이브 데모를 시연한다.
+- 자연어 기반 스킬, 영구 메모리, Google Workspace 커넥터를 활용해 반복적인 업무 습관을 재사용 가능한 워크플로로 전환하는 방법을 다룬다.
+- Dale Markowitz는 Google Docs 기반 개인 위키와 야간 종합 기능 및 실시간 댓글 감시기를, Holt Skinner는 법률 계약 검토·수정 스킬과 멀티모달 소매 안전 비디오 감사를 시연한다.
+- Pedro Melendez는 성과 평가 보조 스킬과 그라운딩 가드레일·HTML 대시보드를, Debanshu Das는 메모리 인용·주간 예약 보고·편집 이력을 포함한 영구 메모리 활용을 보여준다.
+- Smitha Kolan은 YouTube 콘텐츠 파이프라인용 오케스트레이터 스킬과 실시간 스킬 수정을, Annie Wang은 소규모 비즈니스 분석 및 Workspace 자동화 데모를 진행한다.
 
-https://github.com/jesdga95/basalt
+### Claude
 
-- 언어: C++
-- 이번 주 증가: 3,397 stars this week
-- Linux·Windows x64의 NVIDIA Blackwell GPU(sm_120)와 DGX Spark·RTX Spark(Arm64, sm_121) 환경에 최적화되어 Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Gemma 4 등 모델을 실행하는 C++ 로컬 추론 엔진이다.
-- VRAM에 수용되지 않는 MoE(Mixture-of-Experts) 전문가 가중치를 시스템 RAM에 배치하고 선택적으로 다중 GPU 실행을 지원하며 OpenAI 및 Anthropic API 호환 서버를 제공한다.
+#### Claude iOS용 위젯 기능 소개
+https://www.youtube.com/watch?v=Vyf_xvsn4Os
 
-### 6. BitterSecurity/Decepticon
+- Claude를 이용해 사용자가 직접 iOS 홈 화면용 위젯을 만들 수 있는 기능이 소개되었다.
+- 다음 회의 메모나 피클볼 점수판 등 원하는 내용을 설명하면 Claude가 해당 위젯을 생성한다.
+- 생성된 위젯은 사용자가 연결한 앱에서 데이터를 가져오는 기능을 지원한다.
+- 위젯은 연결된 앱의 정보를 반영해 내용이 최신 상태로 유지된다.
+- 이 위젯 기능은 현재 iOS와 Android에서 베타 버전으로 제공되고 있다.
 
-https://github.com/BitterSecurity/Decepticon
+#### Claude Android용 위젯 기능 소개
+https://www.youtube.com/watch?v=_T-8fcJO9K8
 
-- 언어: Python
-- 이번 주 증가: 3,924 stars this week
-- Docker Compose로 LiteLLM, PostgreSQL, Neo4j, LangGraph 등 핵심 서비스와 샌드박스를 로컬에 구성해 터미널 CLI로 실행하는 오픈소스 레드팀 에이전트입니다.
-- macOS, Linux, Windows 환경을 지원하며 BloodHound CE, Sliver C2, REA/Ghidra 같은 전문 워크로드를 필요 시 구동하고 셀프호스팅 웹 워크스페이스도 예고했습니다.
+- Claude를 이용해 사용자가 직접 Android 홈 화면용 위젯을 만들 수 있는 기능이 소개되었다.
+- 다음 회의 메모나 피클볼 점수판처럼 보고 싶은 구성을 설명하면 Claude가 위젯을 생성한다.
+- 위젯은 사용자가 연결한 앱으로부터 데이터를 불러올 수 있다.
+- 연결한 앱의 데이터를 바탕으로 위젯 내용이 최신 상태로 유지된다.
+- 이 위젯 기능은 현재 iOS와 Android에서 베타 버전으로 제공되고 있다.
 
-### 7. thesysdev/openui
+### OpenAI
 
-https://github.com/thesysdev/openui
+#### ChatGPT의 컴퓨터 제어 기능 Skydive 소개
+https://www.youtube.com/watch?v=PTuBIC_1tmc
 
-- 언어: TypeScript
-- 이번 주 증가: 4,643 stars this week
-- JSON보다 최대 67% 적은 토큰을 사용하는 스트리밍 중심 언어 OpenUI Lang을 통해 모델 출력이 도착하는 대로 구조화된 UI를 점진적으로 렌더링합니다.
-- React, Vue, Svelte, Angular, SwiftUI, Jetpack Compose용 런타임과 함께 Slack, Microsoft Teams, Discord, Telegram, WhatsApp용 대화형 메시지 출력을 지원합니다.
+- ChatGPT에서 음성이나 텍스트 지시로 컴퓨터를 조작하는 Skydive 기능이 소개되었다.
+- 이 기능은 GPT-6 모델군의 컴퓨터 사용 속도, 정확도 및 정렬 성능 향상을 바탕으로 구현되었다.
+- 사용자가 말을 끝내기 전에도 작업을 시작할 수 있으며, 텍스트와 음성 입력을 언제든 전환할 수 있다.
+- 사용자는 Skydive의 작업 현황을 확인하고 방향을 안내하거나 언제든지 동작을 중단시킬 수 있다.
+- macOS용 ChatGPT 데스크톱 앱에서 EEA·영국·스위스 외 지역 Pro 사용자와 전체 지역 Business Premium 사용자에게 먼저 배포되며, 해당 지역 Pro 사용자와 Windows 버전은 추후 지원될 예정이다.
 
-### 8. Niko1221/Strata
+#### 라흐마니노프 – 첼로 소나타 Op. 19 안단테 | Jonah Kim & Christine McLeavey
+https://www.youtube.com/watch?v=kqCv05HrLrU
 
-https://github.com/Niko1221/Strata
+- GPT-6.3 Astra 데모에서 공개되었던 전체 연주 영상이다.
+- 첼로 연주자 Jonah Kim과 피아노 연주자 Christine McLeavey가 세르게이 라흐마니노프의 첼로와 피아노를 위한 소나타 사단조 Op. 19의 3악장 안단테를 연주한다.
+- 피아노가 멜로디를 먼저 제시하고 몇 마디 뒤에 첼로가 이를 이어받는 구성으로 연주가 진행된다.
+- Codex 내의 GPT-6.3 Astra가 두 연주자 사이를 오가는 멜로디를 따라가며 카메라 앵글을 전환할 시점과 두 연주자를 함께 비출 시점을 선택하도록 요청했다.
+- Codex를 활용해 해당 뮤직비디오를 제작한 과정을 담은 별도 영상 링크도 함께 안내한다.
 
-- 언어: C++
-- 이번 주 증가: 9,653 stars this week
-- Windows, Linux, Mac에서 원클릭으로 설치해 계정 없이 채팅, 코딩, 이미지 작업을 로컬에서 수행할 수 있는 오픈소스 AI 추론 엔진입니다.
-- Intel, AMD, Nvidia, Apple 하드웨어를 모두 지원하며 6GiB 그래픽카드 또는 16GiB Mac 환경부터 Qwen4-35B-A3B, Qwen3.8-Flash-Next, Tencent Hy4-Flash 등의 모델을 실행할 수 있습니다.
+### Unity Korea
 
-### 9. koala73/worldmonitor
+#### Unity로 완성한 손그림 카툰 1인칭 슈터, FPS로 되살아난 1930년대 카툰: ‘MOUSE: P.I. For Hire’
+https://www.youtube.com/watch?v=39jn6G6MA58
 
-https://github.com/koala73/worldmonitor
-
-- 언어: TypeScript
-- 이번 주 증가: 2,340 stars this week
-- AI 기반 뉴스 집계와 지정학적 상황, 분쟁, 해상 요충지, 시장, 국가 리스크 및 인프라 추적 기능을 하나의 상황 인식 인터페이스로 제공합니다.
-- 웹 앱과 Tauri 데스크톱 앱, 터미널 대시보드, CLI, SDK뿐만 아니라 REST API와 MCP 서버 형태로도 이용할 수 있습니다.
-
-### 10. stablyai/orca
-
-https://github.com/stablyai/orca
-
-- 언어: TypeScript
-- 이번 주 증가: 19,830 stars this week
-- Claude Code, Grok, Agy, Codex 등 개인이 보유한 구독과 로컬·SSH·클라우드 VM 환경을 연결해 채팅 UI와 터미널 CLI를 오가며 작업을 분배하고 에이전트를 오케스트레이션합니다.
-- Slack, Linear, GitHub에서 봇에게 버그 수정을 요청해 테스트된 PR을 생성하거나 iOS·Android 모바일 앱과 연동해 원격으로 에이전트 알림을 받고 작업을 이어갈 수 있습니다.
+- G-STAR 2026 Unity 인디 쇼케이스에서 만난 ‘MOUSE: P.I. For Hire’ 개발팀의 개발 인터뷰 영상이다.
+- ‘MOUSE: P.I. For Hire’는 Fumi Games가 개발하고 PlaySide Studios가 퍼블리싱한 흑백 러버호스 스타일의 1인칭 슈터 게임이다.
+- 캐릭터와 적, 무기, UI까지 게임의 모든 요소를 프레임 하나하나 손으로 직접 그려 완성했다.
+- 개발팀이 Unity의 URP를 직접 수정해 옛날 카툰의 질감과 분위기를 구현한 과정을 다룬다.
+- 5만 4천 장이 넘는 손그림 스프라이트의 메모리를 최대 90%까지 줄인 자체 압축 기술 ‘Packed Sprites’에 대한 이야기도 담았다.
