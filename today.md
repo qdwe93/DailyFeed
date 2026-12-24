@@ -1,309 +1,178 @@
-# DailyFeed — 2026-12-23 (KST)
+# DailyFeed — 2026-12-24 (KST)
 
 <!-- dailyfeed-digest held= -->
 
-- 수집일: 2026-12-23
-- 통합 생성: 2026-12-23 21:04 KST
+- 수집일: 2026-12-24
+- 통합 생성: 2026-12-24 12:02 KST
 - 구분: 수집일(실행일) 기준. 기사 게시일과 다를 수 있음
-- 실행 로그: [log/2026-12-23.md](/log/2026-12-23.md)
+- 실행 로그: [log/2026-12-24.md](/log/2026-12-24.md)
 
 ## 빠른 이동
 
-- [GeekNews](#geeknews) — 43건
-- [Tech Feeds](#tech-feeds) — 14건
-- [YouTube Tech](#youtube-tech) — 9건
+- [GeekNews](#geeknews) — 34건
+- [Tech Feeds](#tech-feeds) — 7건
+- [YouTube Tech](#youtube-tech) — 4건
 
 ## GeekNews
 
-[채널별 원본](/geeknews/2026%EB%85%8412%EC%9B%94/2026-12-23_Flash%EB%A5%BC-%EC%A3%BD%EC%9D%B8-%EA%B3%B5%EC%9D%80-%EC%99%9C-Steve.md)
+[채널별 원본](/geeknews/2026%EB%85%8412%EC%9B%94/2026-12-24_Show-GN-JPyRust-Java.md)
 
-- [Flash를 죽인 공은 왜 Steve Jobs가 다 가져갔나?](https://news.hada.io/topic?id=39507)
-- [Show HN: EU의 MiFID II 규정 덕분에 개별 체결 내역까지 무료로 제공하는 주가 API, Sparcero](https://news.hada.io/topic?id=39508)
-- [Show GN: 아고다 할인코드와 결제 수단별 할인 혜택을 비교할 수 있는 사이트를 만들었습니다](https://news.hada.io/topic?id=39510)
-- [Apple Container - Apple Silicon Mac에서 리눅스 컨테이너를 경량 가상 머신으로 실행 (2025)](https://news.hada.io/topic?id=39511)
-- [Aurora 베타 공개, M1부터 M6까지 애플 실리콘 맥에 리눅스 설치 지원](https://news.hada.io/topic?id=39512)
-- [Bosch, 히트펌프 로컬 조회와 원격 제어용 공식 API 공개](https://news.hada.io/topic?id=39513)
-- [Mistral Discovery 출범 - 과학자가 직접 실행하고 검증할 수 있는 AI를 만든다](https://news.hada.io/topic?id=39514)
-- [Astra, SAT 솔버 MARK에 실험 코드 통합 요청 거절](https://news.hada.io/topic?id=39516)
-- [Claude Opus 5.6 API, 데이터 미보관 계약을 맺은 기업도 적용 자격 확인해야](https://news.hada.io/topic?id=39517)
-- [Ask HN: 업무에서 Claude 사용을 중단할 계획인가요?](https://news.hada.io/topic?id=39520)
-- [OpenRouter, AI 추론 제공사의 데이터 미보관 약속을 검증하는 Verified ZDR 도입](https://news.hada.io/topic?id=39522)
-- [나는 AI 기업의 통치에 동의하지 않는다](https://news.hada.io/topic?id=39523)
-- [Google이 밝힌 Gemini의 선두권 복귀 비결 - 오늘의 실패를 내일의 학습 과제로](https://news.hada.io/topic?id=39524)
-- [Claude의 안전장치가 오히려 Anthropic에 대한 신뢰를 해칠까?](https://news.hada.io/topic?id=39527)
-- [LLM으로 쓴 제보가 몰리며 치솟는 hyper의 보안 유지 비용](https://news.hada.io/topic?id=39530)
-- [프로그래밍 언어 이론 연구에서 생성형 AI를 어디까지 쓸 것인가](https://news.hada.io/topic?id=39531)
-- [작은 웹사이트를 찾기 어렵다면, 각자의 북마크를 공개하자 (2021)](https://news.hada.io/topic?id=39532&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [놓치는 즐거움: 기술 피드는 덜 읽고 내 데이터로 직접 검증하기](https://news.hada.io/topic?id=39533&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Vercel tui - TypeScript 터미널 앱을 Node.js 없이 실행할 수 있는 단일 파일로 빌드](https://news.hada.io/topic?id=39534&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Blood - 네이티브 코드와 WebAssembly로 컴파일되는 시스템 프로그래밍 언어](https://news.hada.io/topic?id=39535&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [LangBot - 여러 메신저의 AI 봇과 자동화 작업을 한곳에서 관리하는 플랫폼](https://news.hada.io/topic?id=39536&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [WeMM-Embedding-Omni - 문서와 이미지, 소리, 영상을 함께 검색하는 9억 파라미터 임베딩 모델](https://news.hada.io/topic?id=39537&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: PareKit - 파일을 서버로 보내지 않는 이미지·PDF 도구 모음](https://news.hada.io/topic?id=39538&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [연차를 이기는 건 의욕이다 - AI 시대의 주니어 엔지니어를 위한 조언](https://news.hada.io/topic?id=39539&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [대부분의 조언은 그 말을 한 사람에게는 맞다](https://news.hada.io/topic?id=39540&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [성과는 그대로인데 보람이 사라졌다면, 번아웃이 아니라 러스트아웃일 수도](https://news.hada.io/topic?id=39541&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [뉴욕 주지사, 웹 크롤러 운영자의 신원 공개를 의무화하는 법안에 거부권 행사](https://news.hada.io/topic?id=39542&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: KKC CODE - Claude Code가 한도에 걸리면 다른 계정으로 같은 대화 이어 가기](https://news.hada.io/topic?id=39543)
-- [Show GN: SIHo-K200 - 알리에서 9만 원에 파는 AI 가속기로 CPU 모델 연산 없이 27B LLM 구동하기](https://news.hada.io/topic?id=39545&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: Ferry - ChatGPT·Claude·Codex가 같은 기억과 스킬을 쓰고 내 PC·폰을 조작하게 해 주는 MCP 서비스](https://news.hada.io/topic?id=39546)
-- [JetBrains, “기존 IDE는 사라지고 있다” — 차세대 통합 개발 환경 Focus와 IDE CLI 발표](https://news.hada.io/topic?id=39547&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Cloudflare, Responsible AI 페이지에서 고객 데이터를 LLM 학습에 쓰지 않는다는 문구 삭제](https://news.hada.io/topic?id=39548&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: 서버 없이 스마트폰에서 도는 KataGo 바둑 앱 ‘포켓 바둑 코치’ (iOS/Android)](https://news.hada.io/topic?id=39549)
-- [Show GN: graffitius - 특정 장소 반경 500m 안에서만 열리는 비밀 편지/타임캡슐 앱](https://news.hada.io/topic?id=39550)
-- [Show GN: Rotoscoper - 웹사이트의 모션까지 측정해서 재현하는 에이전트 스킬 (오픈소스)](https://news.hada.io/topic?id=39551&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: BASAPAL - 개인이 만든 게임, 앱, 서비스 커뮤니티](https://news.hada.io/topic?id=39552)
-- [Show GN: UI 이름 헷갈릴 때 생김새로 찾는 무료 한·영·일 UI/UX 사전 (306종 프리뷰 & 비교 체험)](https://news.hada.io/topic?id=39553)
-- [Mistral, 월 74.99달러에 Vibe 사용량을 Pro의 5배로 늘린 Max 요금제 출시](https://news.hada.io/topic?id=39554&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: ops-harness - 여러 프로젝트를 한곳에서 관리하고, AI 에이전트가 맞는 프로젝트를 찾아 작업을 이어 ...](https://news.hada.io/topic?id=39555&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: SETO - 내가 쓰는 버전이 어떤 취약점에 걸리는지 보여주는 표](https://news.hada.io/topic?id=39556&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: SliTaz 5.1 - RAM에 올려 쓰는 가벼운 리눅스 (ISO 기본 89 MB, 한국어+Firefox 200 MB)](https://news.hada.io/topic?id=39557)
-- [Show GN: 포토제니(PhotoJeni) - 각자의 휴대폰에서 함께 찍는 네컷 사진](https://news.hada.io/topic?id=39558&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Tell HN: Claude가 내가 하는 일을 모조리 가로막는다](https://news.hada.io/topic?id=39559&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: JPyRust - Java ↔ Python 브릿지를 같이 고민하며 만들어 갈 개발자를 찾습니다!](https://news.hada.io/topic?id=39561)
+- [AI 탐지기는 글을 누가 썼는지보다 언제 썼는지를 구분하는 걸까?](https://news.hada.io/topic?id=39562)
+- [Microsoft의 건물 윤곽선 데이터 14억 건을 분석해 보니](https://news.hada.io/topic?id=39564)
+- [UTM 5, macOS 27의 Apple Virtualization에서 스냅샷과 일회용 VM 지원](https://news.hada.io/topic?id=39565)
+- [Ask HN: ‘AI 안전과 가드레일’은 결국 우리를 디스토피아로 이끌까?](https://news.hada.io/topic?id=39566)
+- [‘쓰라린 교훈’은 지금도 계속된다](https://news.hada.io/topic?id=39567)
+- [Claude 5.6, JSON 스키마 준수 보장 없애고 스키마를 지키지 못한 응답에도 과금](https://news.hada.io/topic?id=39572)
+- [Z.ai, 7,500억 파라미터 모델 GLM-5.4 가중치 공개](https://news.hada.io/topic?id=39573)
+- [Shellvetica, 폰트 안에서 실행되는 운영체제](https://news.hada.io/topic?id=39574)
+- [Show HN: Inferrax - 통합 메모리 약 23 GiB로 95B MoE를 실행하는 Rust와 Metal 4.1 기반 LLM 엔진](https://news.hada.io/topic?id=39576)
+- [AI가 기후에 미치는 악영향, 기존에 알려진 것보다 크다는 연구 결과](https://news.hada.io/topic?id=39577&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show HN: MesmerTools 무료 TTS 생성기 - 내 기기에서 10가지 목소리로 텍스트 읽기](https://news.hada.io/topic?id=39579&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [핀란드, 영공 침범이 의심되는 드론 추정 비행체 격추](https://news.hada.io/topic?id=39580&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Anthropic의 새 언어 Rattle, 코드 출처를 추적해 보니 70%가 오픈소스에서 왔다](https://news.hada.io/topic?id=39581&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show HN: AI 연구소에 대한 해커뉴스 여론](https://news.hada.io/topic?id=39582&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [일반 Rust 코드로 최적화된 CUDA보다 18% 더 빠르게](https://news.hada.io/topic?id=39583&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Tell HN: OpenAI도 모델 성능을 제한하고 있음, Daybreak를 켜도 마찬가지](https://news.hada.io/topic?id=39584&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Tell HN: Anthropic이 개발자를 영원히 필요로 하진 않는다](https://news.hada.io/topic?id=39585&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [보안 제보는 제발 그냥 이메일로 보내 주세요](https://news.hada.io/topic?id=39588&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: ACENT Project – GitHub Issues와 Projects를 Linear처럼 쓰는 macOS 네이티브 앱](https://news.hada.io/topic?id=39589&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [우리는 소프트웨어 특이점에 진입하고 있다](https://news.hada.io/topic?id=39591&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Dexter-1 - AI 에이전트의 마우스 조작을 전담하는 8억 파라미터 모델](https://news.hada.io/topic?id=39592&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: zcar-statusline : 토큰 사용 속도를 키트의 스캐너로 보여주는 Claude Code Statusline 플러그인](https://news.hada.io/topic?id=39594)
+- [잠든 사이에 만든 기계들](https://news.hada.io/topic?id=39595&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: VibeLicense - AI로 만든 앱, 유료로 팔아도 되는지 10초 만에 확인하는 무료 라이선스 스캐너](https://news.hada.io/topic?id=39596)
+- [AI 에이전트 시대, 머신러닝을 공부하는 학생들은 무엇을 배워야 할까?](https://news.hada.io/topic?id=39597&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Anthropic의 암호학 연구 노트 - MIT 또는 CC0 1.0으로 공개](https://news.hada.io/topic?id=39598&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Zotero 11 - 여러 창과 라이브러리 탭 지원, 복합 검색과 인용 쪽수 자동 제안](https://news.hada.io/topic?id=39599&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [자전거로 뉴욕 둘러보기](https://news.hada.io/topic?id=39600&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: python-hwpx - 한컴오피스 없이 HWPX 문서를 안 깨지게 읽고 고치는 파이썬 엔진](https://news.hada.io/topic?id=39601)
+- [Argus - 지난 30일간의 프로세스별 자원 사용량까지 확인할 수 있는 Windows 작업 관리자](https://news.hada.io/topic?id=39602&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Opus 5.6, Opus 5.5를 제치고 ‘가르치려 드는 말투’ 1위](https://news.hada.io/topic?id=39604)
+- [Anthropic의 에이전트 통제 및 모니터링 시스템에 대한 독립 평가 - METR](https://news.hada.io/topic?id=39605)
+- [Show GN: HypePaper – 논문을 읽고 쓰는 사람을 위한 에이전틱 리서치 도구](https://news.hada.io/topic?id=39606)
 
 ## Tech Feeds
 
-[채널별 원본](/tech/2026%EB%85%8412%EC%9B%94/2026-12-23_%EC%82%AC%EC%9A%A9%EC%9E%90%EA%B0%80-%EC%95%84%EB%AC%B4%EA%B2%83%EB%8F%84-%ED%95%98%EC%A7%80-%EC%95%8A%EC%95%84%EB%8F%84-AI.md)
-
-### DeNA Engineering
-
-#### 사용자가 아무것도 하지 않아도 AI 에이전트가 MCP 서버의 개선점을 알려주는 구조
-원문: https://engineering.dena.com/blog/2026/12/mcp-tool-feedback-cycle/
-
-- DeNA의 사내 신청 에이전트는 kintone 등 업무 시스템을 자체 개발한 3개의 MCP 서버를 통해 조작하며, 이 서버들은 Claude나 Codex 같은 개인 에이전트에서도 직접 연결할 수 있도록 전 직원에게 공개되어 있다.
-- 기존에는 에이전트가 검색 결과 부재나 불명확한 에러, 기능 부족으로 멈췄을 때 사용자가 대화를 중단해 버려 개발 팀이 툴 측 문제를 파악하기 어려웠다.
-- 이를 해결하기 위해 3개의 MCP 서버에 업무 데이터에 접근하지 않고 구조화 로그만 기록하는 `report_tool_feedback` 툴을 추가했다.
-- 피드백 기능을 에이전트 본체가 아닌 MCP 서버의 툴 설명문과 instructions에 구현함으로써, 신청 에이전트나 Claude·Codex를 수정하지 않고도 백그라운드에서 피드백을 수집할 수 있게 했다.
-- 피드백은 대상 툴명, 5가지 카테고리, 자유 기술, 중요도로 구성되며 개인정보·인증 정보 기록 금지 지시와 서버 측 마스킹·길이 제한을 거쳐 저장된 뒤 매일 아침 GitHub Actions의 cron으로 기동한 Devin이 이슈로 등록한다.
+[채널별 원본](/tech/2026%EB%85%8412%EC%9B%94/2026-12-24_AI-Coding-Meetup-4-O.md)
 
 ### LayerX Engineering Blog
 
-#### 도그푸딩으로 다듬는 AI 에이전트 개선 루프와 정보 보안 접근 방식
-원문: https://tech.layerx.co.jp/entry/dogfooding-shaping-agent
+#### AI Coding Meetup #4 — OSS 메인테이너와 이야기하는 2026년의 변화와 앞으로를 개최했습니다
+원문: https://tech.layerx.co.jp/entry/ai-coding-meetup-4-oss-maintainers
 
-- 엔터프라이즈 AI 에이전트 플랫폼 Ai Workforce를 개발하는 LayerX는 개발자와 실사용자 간 거리로 피드백 주기가 길어지는 문제를 줄이기 위해 사내에서 먼저 쓰는 도그푸딩을 강화하고 있다.
-- 2026년 12월 발표된 Shaping Agent는 정해진 절차가 없는 탐색·기획 단계 업무에서 대화를 통해 사용자에 맞춰 성장하며 안건의 형태가 잡힐 때까지 함께하는 AI 에이전트다.
-- 사내 DS와 CS의 컨설팅성 문서 업무가 고객사의 제안 업무와 유사해 도그푸딩 대상으로 적합하며, 고객 정보를 다루므로 권한과 정보 보안 설계가 병행된다.
-- Shaping Agent는 Ai Workforce 위에서 프롬프트, 컨텍스트, Skill 등을 조합한 Agent Harness로 구현되었으며, 컨텍스트는 리소스 그룹 내 파일 형태로 회사 공통 규칙, 직종별 규칙, 개인 프로필·메모, 안건별 상황·자료의 4개 계층에 저장된다.
-- Slack, Gmail, Google Drive, Notion 등 외부 서비스 연동 시 인증 정보는 Ai Workforce 측에서 관리해 에이전트가 직접 취급하지 않도록 했다.
+- LayerX는 12월 21일 AI 시대의 OSS 개발·이용·보수를 주제로 'AI Coding Meetup #4' 이벤트를 개최했다.
+- AI가 생성한 저품질 코드인 AI Slop 증가로 PR 접수를 중단하거나 기여 수용 방식을 재검토하는 2026년 OSS 커뮤니티의 변화가 개최 배경으로 소개되었다.
+- 인용된 Go 팀의 블로그에 따르면 최근 3개월간 변경 제안 총수는 전년 동기 대비 2배 이상, 캐주얼한 기여는 3배 늘었으나 채택률은 30%로 하락해 기여자의 자체 리뷰와 1줄 단위 설명 등을 요구하고 있다.
+- 행사에서는 Hono 작성자 Yusuke Wada, CLI 개발자 Shunsuke Suzuki, LayerX 소속 Masaaki Goshima가 등단하고 Takuma Shibuya의 진행으로 패널 토크를 실시했다.
+- 등단자를 제외한 31명이 참가해 설문 평균 만족도 5점 만점에 4.6을 넘겼으며, 지난해 5월부터 운영해 현재 4명의 OSS 메인테이너를 지원하는 LayerX의 스폰서십 제도도 안내되었다.
 
 ### SmartHR Tech Blog
 
-#### YAPC::Tokyo 2026을 돌아보며 — SmartHR 구성원 3명이 뽑은 인상 깊은 발표와 추억
-원문: https://tech.smarthr.jp/entry/2026/12/23/142108
+#### 물론 파서 생성에도 3초 룰이 있으니까
+원문: https://tech.smarthr.jp/entry/2026/12/24/100000
 
-- SmartHR의 ydah, naitoh, inao 3명은 2026년 11월 27일부터 29일까지 도쿄 빅사이트에서 열린 기술 컨퍼런스 'YAPC::Tokyo 2026'에 참가해 현장 분위기와 인상 깊은 발표를 정리했다.
-- 일반사단법인 Japan Perl Association이 주최한 이번 행사는 '패치워크'를 주제로 3일간 진행되었으며, YAPC::Japan으로는 마지막 개최다.
-- 전야제에서는 Perl의 역사를 다룬 LT·토크 세션과 퀴즈 기획이 진행되었고, 본편 이틀간은 3개 트랙의 발표와 핸즈온, 주제별 자유 토론장인 '오도리바(踊り場)'가 열렸다.
-- tokuhirom의 발표에서는 기존 Rakudo의 느린 구동 속도를 계기로 AI를 활용해 Rust로 JIT 탑재 Raku 인터프리터 'mutsu'를 구현하고, 개발 지표를 Roast 테스트 통과 수에서 실행 시간 및 공개 Raku 모듈 테스트 통과율로 전환한 과정이 소개되었다.
-- fujiwara는 AWS ECS 배포 툴 ecspresso의 역할 분리 설계가 batcha와 clrnd로 이어진 사례를 발표했고, Songmu는 LT에서 Minilla를 개선해 GitHub Actions에서 CPAN으로 릴리스하는 방법을 공유했다.
+- SmartHR 소속이자 Ruby·Lrama 커미터인 저자가 12월 25일 Ruby 4.1 릴리스 기념 연재 4일 차 글로 Lrama의 파서 생성 고속화 과정을 정리했다.
+- Lrama는 Ruby로 작성된 LR 파서 제너레이터로, Ruby 본체의 parse.y 문법 파일을 받아 C로 작성된 파서를 출력한다.
+- 저자는 파서 생성 시간도 3초 이내여야 한다는 농담을 출발점으로 삼아 2026년 11월부터 12월에 걸쳐 IELR(1) 파서 생성 고속화를 진행했다.
+- 개선 전후 각 12회 측정 평균을 비교하면 IELR(1) 파서 생성 시간은 3.317초에서 0.175초로 94.7% 줄었고, LALR(1) 파서도 0.685초에서 0.166초로 75.8% 단축되었다.
+- 본문에서는 어휘 분석 상태를 파서 생성 시점에 결정하기 위해 IELR(1)의 상태 병합 조건을 확장한 배경과, LR(0) 항목 및 선독 기호를 활용한 canonical LR(1)의 상태 병합 원리를 설명했다.
 
-#### Ruby에도 입출력에 타입이 붙고 비동기 I/O를 전제로 한 API 프레임워크가 있으면 좋을까
-원문: https://tech.smarthr.jp/entry/2026/12/23/144000
+#### 알려줘요 선배! 람다노트 시카노·타카오 씨 인터뷰 — 테크 블로그 편집 파트너로 람다노트가 합류했습니다
+원문: https://tech.smarthr.jp/entry/2026/12/24/110932
 
-- SmartHR Developer Productivity Engineering 유닛의 @osyoyu는 Ruby 4.1 릴리스 기념 글에서 JSON 입출력에 특화된 PoC API 프레임워크 'nzhttp'를 소개했다.
-- AI로 생성된 대량의 코드를 전부 리뷰하기 어려워지면서 인터페이스 정의에 리뷰를 집중하고 느린 LLM API와 SSE 처리를 지원하고자 Hono나 FastAPI와 유사한 경험을 Ruby에서 구현하려 했다.
-- `NZHTTP::Schema`로 정의한 스키마는 실행 시 미정의 키 거부를 포함한 입출력 검증을 수행하며, 정적 타입 검사기 Steep을 위한 RBS 생성과 `openapi.json` 자동 생성을 담당한다.
-- nzhttp는 처음부터 Falcon 기반의 비동기 I/O를 전제로 설계되어 핸들러 내 장시간 I/O나 긴 응답 반환 시에도 확장성을 유지한다.
-- 작성자의 유닛은 미션 크리티컬하지 않은 시스템을 주로 다루기 때문에 인터페이스 정의만 엄격히 리뷰하고 내부 구현은 기반 모델과 Steep 등의 정적 검증을 결합해 품질을 확보하는 개발 프로세스를 실험하고 있다.
+- SmartHR DevRel 유닛이 3주년 기념 기획 제2탄으로 2026년 4월부터 테크 블로그 일부 기사의 편집을 지원하고 있는 람다노트의 시카노 케이이치로와 타카오 토모에를 인터뷰했다.
+- 2026년 2월 Bookathon 행사에서 SmartHR의 inao가 테크 블로그 편집자를 찾고 있다는 이야기를 시카노에게 전한 것이 계기가 되어 같은 해 4월부터 협력이 시작되었다.
+- 세 사람은 과거 출판 관련 행사나 'WEB+DB PRESS' 등을 통해 교류가 있었으나, 편집 업무를 함께 수행하는 것은 이번 테크 블로그가 처음이다.
+- 람다노트에서 타카오는 저자 계약·인쇄소 및 디자이너 조율·출판 영업·직판 독자 발송 등 책 제작 외 업무 전반을, 시카노는 기획·원고 편집과 직판 사이트 및 제작 시스템 개발을 담당한다.
+- SmartHR Tech Blog의 기사 수 증가로 inao 혼자 감당하기 어려워져 협력을 요청하게 되었으며, 이 인터뷰의 녹취 작성과 정리도 시카노가 맡았다.
 
 ### Tabelog Tech Blog
 
-#### QA의 판단을 모든 안건에 전달하기 위해: 의뢰 기반에서 벗어나 루프 엔지니어링으로 자동 테스트 루프를 AI에 맡긴 반년간
-원문: https://tech-blog.tabelog.com/entry/advent-calendar-20261223
+#### 코드를 작성하는 AI에서 정확성을 검증할 수 있는 AI로 — 레거시 시스템 쇄신에서의 하네스 엔지니어링 실천
+원문: https://tech-blog.tabelog.com/entry/advent-calendar-20261224
 
-- 타베로그 QA팀은 기존에 대규모 전략 안건 중심으로 대응했으나, QA가 관여하지 않은 중소규모 안건에서도 프로덕션 장애가 발생해 규모가 아닌 리스크 기준으로 대응 대상을 선정할 필요가 있었다.
-- 중소규모 안건에 대응하지 못한 원인은 의뢰 기반 운영으로 인해 리스크 판단 기준을 개발팀과 공유하지 못한 점과, 자동 테스트의 실행·트리아지·수정·재실행 루프를 사람이 돌려 1건당 QA 개입 공수만 약 1일이 걸렸던 점이다.
-- 기존에는 제품 버그인지 오래된 테스트 코드인지 구분하는 데 담당자의 암묵지가 필요하고 실패 건수만큼 확인을 반복해야 했으며, 공통 검증 환경의 기존 실패 테스트 처리에도 매일 1~2시간이 소요됐다.
-- 이를 해결하기 위해 QA팀은 4월부터 11월까지 개발팀과 리스크 판단 기준을 맞추는 작업과 반복 루프 자체를 설계하는 루프 엔지니어링을 도입해 자동 테스트 루프를 AI에 맡기는 작업을 진행했다.
-- 그 결과 동일한 인원을 유지한 채 QA가 테스트에 대응한 안건 비율이 1분기 6.7%에서 3분기 44.7%로 증가했고 릴리스 전에 프로덕션 장애로 이어질 결함을 막은 안건도 늘었다.
+- 타베로그 마이크로서비스 팀이 리뷰 등록·수정·삭제 시 함께 실행되는 47개 부수 처리와 약 38개 테이블 조작을 단일 동기 트랜잭션에서 이벤트 기반 아키텍처로 전환한 사례를 소개했다.
+- 서비스 중단을 피하기 위해 리뷰 저장과 Outbox 테이블 기록만 동일 트랜잭션에 남기고 Debezium CDC와 Kafka로 부수 처리를 분리하는 Transactional Outbox 패턴을 통해 단계적 이행을 추진했다.
+- AI 에이전트에게 구현을 맡기자 정상계 테스트만으로 비동기 예외를 거르지 못하거나, ADR·Skills 규칙을 어기고, 데이터 정합성 검증 SQL·비교 조건마저 틀려 인간이 수정을 반복해야 하는 4가지 문제가 드러났다.
+- 저자는 이러한 문제가 비결정론적인 AI 에이전트에게 변경의 정확성 판단까지 맡긴 데서 비롯되었다고 분석했다.
+- 따라서 탐색·생성·수정은 AI에 맡기되 정확성의 정의·제약·판정은 동일 입력에 항상 같은 답을 내놓는 프로그램(하네스)으로 구현해 AI가 스스로 오류를 검증하고 수정하는 환경을 구축했다.
 
-### Yogiyo Tech
+### Toss Tech
 
-#### 요기요의 SRE 알림이, 요알이 개발기
-원문: https://techblog.yogiyo.co.kr/%EC%9A%94%EA%B8%B0%EC%9A%94%EC%9D%98-sre-%EC%95%8C%EB%A6%BC%EC%9D%B4-%EC%9A%94%EC%95%8C%EC%9D%B4-%EA%B0%9C%EB%B0%9C%EA%B8%B0-e313b5156c34?source=rss----c1b33ccbbc42---4
+#### 페이퍼 제로 #5: 메일로 온 서류를 업무 시스템까지 안전하게 옮기는 방법
+원문: https://toss.tech/article/paper-zero-5
 
-- 요기요 SRE팀은 서버 사양 축소, 이벤트 파드 증설 적정성, 배포와 오류 연관성 등 반복 질문에 대해 여러 콘솔에서 20분 이상 걸리던 확인 작업을 1분 이내로 답하는 AIOps 도구 요알이를 개발했다.
-- 요알이는 AWS와의 AIOps 프로젝트에서 출발해 Amazon Bedrock AgentCore를 중심으로 설계되었으며, EC2에서 실행되는 Next.js 앱에 웹 화면, 수집기, 스케줄러, Slack 알림봇을 함께 두었다.
-- 조사 데이터 정비를 위해 담당자 대응이 필요한 Slack 알림만 전용 채널에 모으고, Istio 인입 게이트웨이 로그 수집을 재개했으며, 모니터링 지표 보관 기간을 한 달 남짓에서 1년 이상으로 늘렸다.
-- 수집기는 AWS SDK로 자원 목록과 설정을 주기적으로 읽어 Amazon Aurora에 저장하고, 특정 시점의 지표 등 Aurora에 없는 데이터는 AI 에이전트가 Datadog과 VictoriaMetrics 같은 모니터링 도구에서 직접 조회한다.
-- 초기에는 영역별로 에이전트를 나누었으나 시각 대조가 어려워 현재는 AgentCore의 단일 에이전트가 Gateway에 연결된 AWS Lambda 기반 읽기 전용 조회 도구들을 호출해 원본 지표를 대조한다.
+- 토스뱅크는 메일로 받은 첨부 서류를 담당자가 내려받아 업무 시스템에 다시 올리던 건당 약 2분의 수작업을 줄이기 위해 사내 자료반출 시스템에 원클릭 내보내기 버튼을 도입했다.
+- 내보내기 요청 시 받은편지함의 첨부와 PDF 변환 가능 형식만 허용하고, 확장자와 실제 내용이 다른 파일·암호화된 PDF·크기 및 픽셀 수 상한 초과 파일은 반려하며 타 계정의 첨부는 없는 파일로 응답한다.
+- 사내 라이브러리를 통해 동시 처리 건수 상한 내에서 매크로 등 실행 내용을 없애는 무해화를 수행하며, PDF는 형식 유지 무해화, 이미지는 이미지 기반 PDF, 워드 문서는 텍스트가 유지되는 새 PDF로 변환한다.
+- 무해화 후에는 내보내기 기록을 문서 저장소 업로드와 별도 트랜잭션으로 먼저 커밋하고, 문서 저장소에는 무해화된 PDF와 파일 이름만 넘겨 메일 제목·본문·보낸 사람은 자료반출 목록에서 가린다.
+- 내보내기 기록에 처리 상태와 만료일을 두어 미등록 서류는 만료 시 삭제 요청 후 파기 상태로 바꾸며, 메일 원본과 첨부는 매번 새 무작위 값을 함께 써서 암호화한 뒤 저장소에서도 한 번 더 암호화한다.
 
 ### 당근 Tech
 
-#### DNS 응답부터 도메인 만료까지, 당근의 도메인 모니터링 구축
-원문: https://medium.com/daangn/dns-%EC%9D%91%EB%8B%B5%EB%B6%80%ED%84%B0-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%A7%8C%EB%A3%8C%EA%B9%8C%EC%A7%80-%EB%8B%B9%EA%B7%BC%EC%9D%98-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EA%B5%AC%EC%B6%95%EA%B8%B0-cb4d2d5d89dd?source=rss----4505f82a2dbd---4
+#### 하루 160억 건의 이벤트를 필요한 팀에 실시간으로: Event Bus
+원문: https://medium.com/daangn/%ED%95%98%EB%A3%A8-160%EC%96%B5-%EA%B1%B4%EC%9D%98-%EC%9D%B4%EB%B2%A4%ED%8A%B8%EB%A5%BC-%ED%95%84%EC%9A%94%ED%95%9C-%ED%8C%80%EC%97%90-%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%9C%BC%EB%A1%9C-event-bus-56851bab985a?source=rss----4505f82a2dbd---4
 
-- 당근 SRE팀은 과거 여름 karrotmarket.com이 간헐적으로 조회되지 않던 장애에서 DNS 위임 중단 상태인 clientHold가 원인임을 파악하기까지 약 두 시간이 걸린 일을 계기로 도메인 응답과 등록 상태 모니터링을 구축했다.
-- 당근은 AWS Route 53으로 도메인을 관리하고 있으나 CloudWatch의 Hosted Zone 지표는 개별 레코드 조회 결과를 알 수 없고, Resolver 지표는 도메인 이름별로 집계되지 않아 특정 도메인의 조회 실패 여부를 알기 어려웠다.
-- CloudWatch Health Check 지표 역시 리졸버마다 도메인을 어떻게 해석했는지 비교할 수 없고 대상마다 개별 생성과 과금이 필요해 약 1,100개 레코드 전체에 적용하기 어려웠다.
-- 이에 SRE팀은 클라우드 리소스 상태를 Prometheus 지표로 내보내는 sre-cloud-exporter에 리졸버에 직접 질의하는 DNS 응답 수집기와 RDAP로 도메인 등록 정보를 조회하는 수집기 두 가지를 추가했다.
-- 또한 Route 53의 Public Hosted Zone과 Private Hosted Zone은 조회 경로가 다르며, 인터넷 환경의 Public 도메인 질의 시 리졸버는 캐시가 없으면 루트 네임서버 등 세 종류의 네임서버에 차례로 질의한다.
+- 당근의 Event Bus는 한국에서 하루 약 160억 건 생성되는 사용자 행동 이벤트 스트림을 한 번만 읽어 구독 이벤트만 팀별 토픽으로 실시간 전달하며, 현재 10개 이상의 팀에 하루 약 84억 건을 전달한다.
+- 기존에는 KarrotAnalytics 로그가 리전별 Amazon MSK 토픽을 거쳐 30분마다 BigQuery에 적재되었고, 팀별로 원본 토픽을 직접 읽으면 소비자 필터링 부담, 팀 수에 비례한 브로커 부하, 공용 파티션 키 변경 불가 문제가 발생했다.
+- Event Bus는 Flink 잡이 raw_event 토픽을 한 번 읽어 구독한 이벤트만 팀별 토픽으로 fan-out하는 Data Plane과, 승인된 구독 설정을 검증해 config 토픽에 발행하는 Control Plane으로 나뉜다.
+- 모든 팀의 스트림을 멈추는 잡 재시작 없이 구독 설정을 바꾸기 위해 변경분이 아닌 전체 설정 스냅샷을 매번 발행해 잡이 마지막 메시지 하나만 보고 상태를 반영할 수 있게 했다.
+- Flink의 Broadcast State 패턴으로 config 스트림을 모든 병렬 인스턴스(subtask)에 전달해 로그를 처리하는 모든 subtask가 동일한 라우팅 테이블을 유지하도록 했다.
 
-#### 도메인이 왜 해석되지 않을까? 당근의 DNS 및 RDAP 모니터링 구축기
-원문: https://medium.com/daangn/why-isnt-our-domain-resolving-building-dns-and-rdap-monitoring-at-karrot-65cbe4e46db2?source=rss----4505f82a2dbd---4
+#### 하루 160억 건의 이벤트를 필요한 팀에 실시간으로 전달하기: Event Bus
+원문: https://medium.com/daangn/16-billion-events-a-day-delivered-in-real-time-to-the-teams-that-need-them-event-bus-e83cc2f9a32e?source=rss----4505f82a2dbd---4
 
-- 당근과 당근페이의 AWS 및 GCP 인프라를 운영하는 SRE팀 클라우드 파트는 지난 여름 주요 퍼블릭 도메인 karrotmarket.com이 간헐적으로 조회되지 않는 장애를 겪은 뒤 도메인 응답과 등록 상태 모니터링을 시작했다.
-- 당시 DNS 조회 실패 사실은 알고 있었으나 여러 사유로 DNS 위임이 중단된 상태인 clientHold가 근본 원인임을 파악하기까지 장애 제보 후 약 2시간이 소요됐다.
-- SRE팀은 도메인 관련 장애 탐지 시간을 줄이고 DNS 트러블슈팅을 빠르게 하기 위해 비정상 리졸버 응답을 감지할 라벨링된 데이터와 도메인 등록 상태 및 만료일을 확인하는 방안을 찾았다.
-- AWS Route 53의 CloudWatch 지표 중 Hosted Zone 지표는 개별 레코드 조회 결과를 보여 주지 않고, Resolver 지표는 도메인명별로 집계되지 않으며, Health Check는 대상별 개별 과금으로 약 1,100개 레코드에 붙이기 비현실적이었다.
-- 이에 팀은 도메인에 직접 질의해 결과를 메트릭으로 수집하고자 클라우드 리소스 상태를 수집해 내보내는 기존 sre-cloud-exporter를 활용했다.
-
-### Google Official Blog
-
-#### AI 에이전트에 실시간 보안 감독 기능 도입
-원문: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/
-
-- 구글 딥마인드는 AI 에이전트의 작업이 실행되기 전에 이를 검사하는 내장형 능동 방어 체계인 보안 감독 에이전트의 초기 평가 결과를 공개했다.
-- 이 시스템은 규칙 기반 코드와 오픈 소스 인사이츠(Open Source Insights) 같은 구글 도구를 선택적 AI 추론과 결합해 작동한다.
-- 그레이 스완 AI(Gray Swan AI)가 Gemini 3.8 Flash를 대상으로 진행한 테스트에서 기존 보호 장치와 함께 적용됐을 때 성공적인 프롬프트 인젝션 공격을 거의 3배 줄였다.
-- 구글의 실제 내부 워크플로우 전반에서는 전체 작업의 거의 99%가 중단 없이 통과했다.
-- 상세 내용은 전체 블로그 게시물과 함께 공개된 백서를 통해 제공된다.
-
-#### GM, 구글 클라우드 및 제미나이와 새로운 차량용 온스타 어시스턴트 구축
-원문: https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/
-
-- 제너럴 모터스(GM)와 구글 클라우드는 차량 내 새로운 대화형 어시스턴트인 온스타(OnStar) AI 어시스턴트를 도입하기 위해 협력했다.
-- 이 어시스턴트는 고객 경험용 제미나이(GCX)의 구글 클라우드 오토모티브 에이전트를 기반으로 구축되었으며, 제미나이 프런티어 모델을 통해 차량 상황과 일반 지식을 연결한다.
-- GM의 차량 엔지니어링 및 소프트웨어 팀이 이를 차량 시스템과 통합해 운전자가 공조 및 차량 설정 제어, 목적지 탐색, 엔터테인먼트 관리를 수행할 수 있다.
-- 하이브리드 AI 아키텍처로 구축되어 온라인 상태뿐만 아니라 통신 음영 지역에서도 대화를 이어갈 수 있으며, GCX의 사전 구축·통합 에이전트로 새 기능을 빠르게 출시할 수 있다.
-- 제미나이가 적용된 온스타 AI 어시스턴트는 2027년형 캐딜락 리릭(Cadillac LYRIQ)에 처음 탑재되며 2027년 중 GM의 다른 차량으로 확대될 예정이다.
-
-#### 제미나이를 다시 최전선으로 이끈 방법
-원문: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/
-
-- 구글 딥마인드의 제미나이 사후 학습 총괄 부사장 멜빈 존슨은 10월 이후 아르곤, 카본, 하이드로젠, 네온을 연이어 출시하며 유료 구글 AI 울트라 구독자가 2배 이상 늘고 제미나이 앱 사용량이 사상 최고치를 기록했다고 밝혔다.
-- 최근에는 페어윈드 비콘(Fairwind Beacon)을 통해 승인된 파트너에게 제공되는 사이버보안 모델 제미나이 티타늄과 대용량 워크로드용으로 지능·속도·효율성을 결합한 제미나이 헬륨을 출시했다.
-- 1년 전 제미나이 3가 에이전트 코딩 분야에서 한계를 보이자 연구팀은 코딩·에이전트 데이터, 사후 학습 레시피, 평가 파이프라인을 기초부터 새로 구축했다.
-- 반복 속도가 빠른 소형 모델 Flash 3.5부터 3.8까지로 긴밀한 피드백 루프를 운영하는 동시에 대규모 사전 학습을 병행하고, 그 결과를 새 기반 모델에 적용했다.
-- 여기에 강화 학습 성과, 10년간 축적된 맞춤형 TPU와 서빙 기술, 칩·모델 팀의 공동 설계, 10만 명의 구글 엔지니어 테스트 및 일일 피드백이 결합되어 최신 모델들이 완성되었다.
-
-#### 일본 창작 커뮤니티와 협력해 AI를 책임감 있게 구축하는 방법
-원문: https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/
-
-- 구글은 2026년 한 해 동안 일본 내 파트너들과 협력해 예술, 영상, 게임 분야에서 책임감 있는 생성형 AI 활용을 추진했다.
-- 도쿄방송(TBS)은 드라마·영화 시리즈 〈VIVANT〉 제작에 Veo를 포함한 구글의 생성형 미디어 AI를 활용해 새로운 제작 워크플로우와 시각적 접근을 시도했다.
-- 도쿄예술대학과는 아이디어 구상부터 창작까지 전 단계에서 제미나이, Veo, 음악 생성 모델 리리아(Lyria)를 파트너로 활용하는 ‘Create with AI’ 프로그램을 진행했다.
-- 게임 분야에서는 스퀘어 에닉스(Square Enix)와 ‘Gemini Quest’ 같은 생성형 AI 경험을 구현했고, 교토 후쿠다 미술관과는 Veo로 고전 명화에 움직임을 더하는 ‘Moving Paintings’ 프로젝트를 선보였다.
-- 창작자 권리 보호와 투명성 강화를 위해 디지털 워터마킹 기술 SynthID의 검증 기능을 확장하여, 사용자가 제미나이 앱에서 이미지·영상·오디오의 AI 생성 또는 편집 여부를 확인할 수 있도록 했다.
-
-### Google DeepMind
-
-#### AI 에이전트에 실시간 보안 감독 기능 도입
-원문: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
-
-- 자율형 AI 에이전트는 명령 실행, 외부 콘텐츠 읽기, 파일 접근 등 실제 작업을 수행하기 때문에 웹페이지·문서·코드 저장소에 숨겨진 악성 지시로 권한이 오용될 수 있다.
-- Google DeepMind는 규칙 기반 코드·보안 도구와 선택적 AI 추론을 결합해 다단계 워크플로에서 에이전트가 행동하기 전에 실제 작업을 검사하는 보안 감독 에이전트를 공개했다.
-- 이 감독 에이전트는 일상 작업은 조용히 통과시키고 탐지된 위협은 자동 차단하며, 낯선 사이트로의 데이터 전송이나 저장되지 않은 작업 삭제 같은 고위험 행동은 승인 대기를 위해 일시 중지하거나 중단하도록 설계되었다.
-- 현재 구글 내부에서 수천만 건의 실시간 개발자 작업을 보호하고 있으며, Google Antigravity의 Auto 모드(명령 실행 및 웹 링크 접근)와 Gemini 앱의 코드 실행 기능에도 초기 배포가 시작되었다.
-- 적대적 테스트에서 순수 AI 기반 모니터 대비 공격 통과 빈도가 4배 낮았고, Gemini 3.8 Flash 기반 에이전트에 대한 Gray Swan AI 평가에서는 기존 보호 장치만 사용할 때보다 프롬프트 인젝션 공격 성공이 약 3배 감소했다.
-
-### OpenAI
-
-#### GPT-6.3 Astra로 한층 스마트해진 금융 서비스용 ChatGPT
-원문: https://openai.com/index/chatgpt-financial-services-updates
-
-- OpenAI는 이달 초 금융 추론 및 판단 능력과 금융 검색 도구 활용 능력이 향상된 GPT-6.3 Astra를 출시했다.
-- OpenAI는 이 발전을 바탕으로 ChatGPT for Financial Services를 업데이트해 기업 스크리너(Company Screeners)와 더 정밀한 금융 검색 기능을 제공한다.
-- 이번 업데이트에는 LSEG의 컨센서스 추정치와 Grata Intelligence의 비상장 기업 데이터도 새롭게 포함되었다.
-- OpenAI는 BBVA, Evercore, Millennium, Cantor Fitzgerald, a16z 등 주요 금융·투자 기관 및 금융 전문가들과 협력해 모델 학습, 성능 평가, 실무 도구 개발을 진행하고 있다.
-- 모든 필요 정보를 제공한 56개의 내부 투자은행 과제 평가에서 GPT-6.3 Astra는 평균 50.9%를 기록해 Claude Fable 5.2의 46.8%를 앞섰으며 작업당 비용은 약 70% 더 낮았다.
+- 당근은 한국에서만 하루 약 160억 건의 사용자 행동 이벤트를 생성하며, Event Bus는 이 스트림을 한 번만 읽어 구독 이벤트만 팀별 토픽으로 실시간 전달해 현재 10개 이상의 팀에 하루 약 84억 건을 전달한다.
+- 클라이언트와 서버에서 발생하는 KarrotAnalytics 로그는 국가별 AWS 리전의 단일 Kafka(Amazon MSK) 토픽에 모인 뒤 BigQuery에 적재되며, 별도 파이프라인이 없는 팀은 30분마다 중복 제거해 적재되는 테이블만 확인할 수 있었다.
+- Event Bus 이전에는 복귀 사용자 즉시 보상(마케팅팀), 행동 직후 넛지·알림 발송(푸시 알림팀), 동일 사용자 이벤트의 동일 파티션 수신(ML 피처 플랫폼팀) 같은 실시간 요청마다 새 파이프라인을 구축하기 어려웠다.
+- 모든 팀이 원본 토픽을 직접 읽을 경우 브로커가 이벤트를 걸러주지 않아 소비자가 하루 160억 건을 모두 읽어야 하고, 팀 수에 비례해 브로커 부하가 늘며, 공유 파티션 키를 한 팀을 위해 변경할 수 없는 문제가 있었다.
+- 이에 따라 Event Bus는 원본 스트림을 한 번만 읽어 팀별 토픽으로 보내는 중간 라우터 역할을 수행하며, Data Plane을 포함한 두 부분으로 구성된다.
 
 ## YouTube Tech
 
-[채널별 원본](/youtube/2026%EB%85%8412%EC%9B%94/2026-12-23_Jared-Kaplan%EA%B3%BC-Dianne.md)
-
-### Claude
-
-#### Jared Kaplan과 Dianne Penn: 차세대 모델 구축
-https://www.youtube.com/watch?v=pApih-JI1hE
-
-- Anthropic의 Jared Kaplan과 Dianne Penn이 출연해 대담을 진행한다.
-- Claude 모델 패밀리와 다음 단계의 역량 도약(capability jump)을 위한 구축 과정을 주제로 다룬다.
-- ICONIQ 소속 Anu Bharadwaj가 대담의 진행자(모더레이터)를 맡았다.
-- 2026년 10월 샌프란시스코에서 열린 'Claude Founder House San Francisco' 행사에서 녹화되었다.
-- 설명란에 Claude for Startups 프로그램 링크와 전체 강연 재생목록 링크가 함께 제공된다.
+[채널별 원본](/youtube/2026%EB%85%8412%EC%9B%94/2026-12-24_SAP-Datasphere-%EB%B0%8F-BDC.md)
 
 ### SAP
 
-#### 제품 개발의 미래를 바꾸는 3가지 혁신
-https://www.youtube.com/watch?v=RILQNMolVlc
+#### SAP Datasphere 및 BDC 2026년 12월 주요 신규 기능
+https://www.youtube.com/watch?v=v5bwHca3ut4
 
-- Montanna Owens가 진행을 맡고 SAP Integrated Product Development 엔지니어링 부사장 Stephan Toebben이 출연해 대담을 나눈다.
-- 이산 제조업체(discrete manufacturers)를 위해 AI, 연결성, 협업이 제품 개발을 어떻게 재편하는지 다룬다.
-- 엔지니어링과 제조를 하나로 결합하는 요소로 CAD 통합, 연결된 변경 관리, AI 에이전트를 소개한다.
-- 이러한 통합을 통해 제품 개발 전 과정에서 보다 정보에 기반한 의사결정을 지원하는 방안을 설명한다.
-- SAP Integrated Product Development의 연결된 제품 개발 비전과 관련 안내 링크를 제공한다.
+- 클라우스-페터 자우어(KP)가 SAP Datasphere 2026.23 및 2026.24 릴리스와 SAP Business Data Cloud의 2026년 12월 주요 업데이트를 소개한다.
+- SAP Business Data Cloud에서는 데이터 프로덕트 상태 및 최신성 추적, 대사 불일치 식별, 파이프라인 이력 확인, 이상 자동 탐지 및 SAP Cloud ALM 연동 중앙 알림을 지원한다.
+- SAP HANA와 로컬 테이블에 데이터를 쓸 때 초기 적재 없이 변경분만 캡처하는 Delta Only 로드 유형을 제공하며, 데이터 통합 모니터에서 실패 작업 식별과 로컬 테이블 컴퓨팅 메트릭 확인이 가능해졌다.
+- 태스크 체인에서 사전 정의된 기본값이 없는 입력 매개변수 뷰를 저장하고 SAP Analytics Cloud 데이터 가져오기를 직접 트리거할 수 있으며, CSV 파일 업로드 한도가 25MB에서 250MB 비동기 처리로 확대되었다.
+- 피크 메모리 사용량 상위 5개 스페이스·그룹 식별 및 IP 허용 목록 한도 확장(240개에서 886개)과 함께 변환 플로우에서 Apache Spark 기반 분산 모드로 Python 연산자를 실행할 수 있다.
 
-#### 공정 산업에서의 가장 큰 제품 개발 실수
-https://www.youtube.com/watch?v=HtcGc73KVTI
+### Microsoft Developer
 
-- 공정 제조업체(process manufacturers)가 배합(formulation), 사양(specification), 변경 관리를 분리된 사일로 상태로 관리하는 점을 가장 큰 실수로 지적한다.
-- Montanna Owens와의 대담에서 SAP Integrated Product Development 엔지니어링 부사장 Stephan Toebben이 공정 산업에서 제품 개발과 제조 공정의 연결이 필수적인 이유를 설명한다.
-- 연결된 변경 관리(connected change management)에 대한 SAP의 비전을 다룬다.
-- 배합(formulation) 작업을 지원하기 위해 계획 중인 AI 에이전트를 소개한다.
-- 포장 지속가능성과 규정 준수 요건을 제품 개발에 반영하기 위해 SAP Responsible Design and Production과 통합하는 방안을 설명한다.
+#### Copilot Extensibility Summit Winter 2026 - Work IQ 신규 기능
+https://www.youtube.com/watch?v=iVfbOgAnMXI
 
-### Google Cloud Tech
-
-#### Gemini 에이전트로 코드 없이 맞춤형 스마트 받은편지함 만들기
-https://www.youtube.com/watch?v=TmPGepej5Cw
-
-- Gemini 에이전트 내부의 캔버스를 이용해 코드를 작성하지 않고 Gmail 받은편지함을 실행 가능한 워크플로로 전환하는 맞춤형 스마트 받은편지함 웹 앱 제작 방법을 다룬다.
-- 사용자 스타일에 맞게 레이아웃을 반복 수정하고 답장 초안 작성이나 불필요한 메일 일괄 정리를 위한 추천 작업 버튼 및 일괄 프롬프트를 추가하는 과정을 보여준다.
-- 지속적 메모리를 통해 Gemini에게 상시 분류 규칙을 학습시키고 정리 뷰(Cleanup View)를 구성하는 내용을 포함한다.
-- 완성한 앱을 Google Drive에 저장하고 매일 아침 자동으로 새로고침되도록 일일 예약 루틴을 설정하는 방법을 설명한다.
-- Devin Chasanoff가 진행하며 프로젝트 관리자, 운영 리드, 마케터, 경영진, 창업자 등 Google Workspace 사용자를 대상으로 한다.
+- 마이크로소프트의 파올로 피알로르시가 컨텍스트, 액션, 신뢰 세 가지 영역을 중심으로 Microsoft IQ와 Work IQ의 최신 기능을 다룬다.
+- Work IQ는 Microsoft 365, Dynamics 365 및 연결된 시스템의 데이터를 통합하고 여러 경험에 걸쳐 메모리를 유지하는 방식을 제공한다.
+- 세션에서는 에이전트 구현 시 Ask와 Retrieve 기능을 각각 언제 사용해야 하는지 구분해 설명한다.
+- 새로운 SharePoint 도구의 작동 방식과 폴링 없이 에이전트가 이벤트에 반응하도록 하는 Listen 기능을 소개한다.
+- Work IQ를 활용해 에이전트의 컨텍스트를 확장하는 라이브 데모와 관련 스타터 팩 리소스가 함께 제공된다.
 
 ### Google for Developers
 
-#### Nano Banana 3의 새로운 기능
-https://www.youtube.com/watch?v=tEteIRs6ma8
+#### Google Antigravity와 Gemini Neon을 활용한 하드웨어 해킹
+https://www.youtube.com/watch?v=2wvRG12xP1c
 
-- 이미지 모델 Nano Banana 3의 신규 기능과 개선 사항을 소개하는 영상이다.
-- 이미지 내 대상을 분리하는 기능(Isolate anything)과 이미지를 여러 레이어로 분할하는 기능을 챕터로 다룬다.
-- 색상 및 글꼴 제어와 투명 배경(Transparent backgrounds) 기능을 포함한다.
-- 실시간 편집 가능한 텍스트(Live editable text)와 장면 인식 효과(scene-aware effects) 기능을 소개한다.
-- Meaghan Sullivan이 발표하며 Nano Banana 3, Gemini API, Google Flow, Gemini 모델 등이 언급되고 Google Antigravity 연동 안내 링크를 제공한다.
-
-### Claude
-
-#### AI는 왜 이렇게 빠르게 발전하는가?
-https://www.youtube.com/watch?v=a3H2yuIFMCg
-
-- Anthropic의 Hilary가 AI 발전이 갑작스럽게 느껴지고 매 단계의 진전이 이전보다 커지는 이유를 설명한다.
-- 유용한 작업은 대부분 작은 단계들의 연쇄로 구성되며 모든 단계가 유지되어야만 작업이 성공한다고 설명한다.
-- 이러한 구조 때문에 신뢰성이 조금만 향상되어도 기존에 AI가 처리하지 못하던 작업을 새롭게 수행할 수 있게 된다고 언급한다.
-- 2024년 초 Claude가 처리할 수 있는 한계는 숙련된 사람이 약 4분 걸리는 소프트웨어 작업 수준이었다고 밝힌다.
-- 2025년 말에는 그 수준이 거의 5시간 걸리는 작업으로 늘어났으며, 세부 내용은 'AI capabilities and limitations' 강좌에서 안내한다.
-
-### OpenAI
-
-#### 금융 서비스용 ChatGPT의 새로운 기능
-https://www.youtube.com/watch?v=3Zat8CbqKqw
-
-- OpenAI가 GPT-6.3 Astra를 기반으로 구동되는 차세대 금융 서비스용 ChatGPT(ChatGPT for Financial Services)를 소개한다.
-- 주요 변화로 금융 추론 기능, 정밀한 검색, 확장된 금융 데이터 지원을 제시한다.
-- 투자 팀이 이를 활용해 투자 기회를 발굴하고 성과 요인을 파악할 수 있다고 설명한다.
-- 분석 결과를 Excel과 PowerPoint로 가져올 수 있는 기능을 제공한다.
-- 자세한 업데이트 내용은 본문에 안내된 OpenAI 공식 페이지를 통해 확인할 수 있다.
-
-#### GPT-6.3 Astra로 40% 적은 단계 만에 동일 답변을 얻은 Hebbia
-https://www.youtube.com/watch?v=LTjFyjJPhA0
-
-- Hebbia의 GTM 전략 총괄 Andoni Tsougarakis가 자사 팀의 AI 에이전트 테스트 과정을 공유한다.
-- 테스트된 AI 에이전트는 딜(deal) 팀이 재무 공시 서류, 신용 계약서, 데이터 룸 전반에서 작업할 수 있도록 지원한다.
-- Hebbia가 테스트한 재무 분석 작업에서 GPT-6.3 Astra는 약 5단계 만에 동일한 답변에 도달했다.
-- 이는 9단계가 소요된 이전 OpenAI 모델들과 비교해 단계 수를 40% 줄인 수치다.
-- 전체 사례는 본문에 링크된 OpenAI 비즈니스 고객 사례 페이지에서 확인할 수 있다.
+- Google DeepMind의 Thor Schaeff가 Google Antigravity에서 Gemini Neon을 사용해 소형 ESP32 전자잉크(e-paper) 보드를 휴대용 AI 기기로 구현하는 과정을 시연합니다.
+- 사용자가 음성 프롬프트를 입력하면 기기가 전자잉크 화면에 실시간 전사를 표시하고 이미지, 음성 답변 또는 노래로 응답합니다.
+- 터미널에서 직접 핀 배열(pin outs), 오디오 코덱, 빌드 및 런타임 오류를 해결하는 하드웨어 인 더 루프(hardware-in-the-loop) 개발 과정을 다룹니다.
+- 하드웨어 프로젝트를 위한 세 가지 팁으로 에이전트에 정확한 보드 설정 전달하기, 마이크로컨트롤러를 단순하게 유지하기, 주변장치를 한 번에 하나씩 반복 개발하기를 제시합니다.
+- 관련 펌웨어, 빌드 지침, 설정 문서는 GitHub 링크로 제공되며 Google AI Studio 및 Gemini Interactions API 활용 리소스도 함께 안내됩니다.
 
 ### Google Cloud Tech
 
-#### BigQuery로 Apache Iceberg 데이터 활성화하기
-https://www.youtube.com/watch?v=ta0lotqOYyM
+#### 동일한 모델로 3배 향상된 성능: Google Antigravity의 첫 1년
+https://www.youtube.com/watch?v=dQ6nggaS1fc
 
-- 발표자 Brad Miro가 서버리스 Lakehouse 런타임 카탈로그를 통해 외부 메타스토어 부담 없이 다중 엔진 상호운용성으로 Apache Iceberg 테이블을 네이티브하게 관리하는 방법을 소개한다.
-- DDL과 Project-Catalog-Namespace-Table(PCNT) 구문을 사용해 복잡한 메타스토어와 데이터 사일로를 제거하는 방식을 설명한다.
-- BigQuery가 Iceberg 메타데이터를 파티션 프루닝과 컬럼 프로젝션에 활용해 쿼리 실행 시간과 컴퓨팅 비용을 줄이는 과정을 다룬다.
-- Gemini Conversational Analytics Agent로 자연어를 사용해 Iceberg 테이블과 상호작용하고 정형 데이터와 비정형 자산을 결합하는 에이전트 지원 분석을 보여준다.
-- Knowledge Catalog를 이용한 종단간 거버넌스 자동화 내용과 Lakehouse 관련 공식 리소스 링크를 제공한다.
+- Alex Astrum과 Smitha Kolan이 동일한 Gemini 4 Neon 모델의 작업 해결률이 최소 SWE-sweep 래퍼의 12.8%에서 Google Antigravity 환경의 39%로 3배 상승한 원인을 설명합니다.
+- 성능 향상의 요인으로 컨텍스트 관리, 도구 설계, 그리고 에이전트가 작업을 반환하기 전에 직접 실행·테스트하는 검증 루프를 중심으로 한 하네스 엔지니어링을 다룹니다.
+- 계획용 Gemini 4 Neon과 기존 Flash 모델보다 2.5배 빠르게 실행하는 Hydrogen 간의 동적 모델 라우팅, 병렬 /swarm 팀, 설계 문서를 파악해 자율 조직되는 /teamwork 플릿을 소개합니다.
+- 지원 환경이 데스크톱 앱, ACP(Agent Client Protocol) 기반 CLI, 6개 에디터(Eclipse, JetBrains, Visual Studio, VS Code, Xcode, Zed), LiteRT 기반 로컬 Gemma 4를 지원하는 Python SDK 및 Google Workspace 플러그인으로 확장되었습니다.
+- 엔터프라이즈 보안을 위해 Gemini Enterprise, VPC Service Controls, Private Service Connect, Workforce Identity Federation, Cloud Audit Logs, IAM 등의 Google Cloud 가드레일이 적용됩니다.
