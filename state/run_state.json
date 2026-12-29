@@ -1,14 +1,10 @@
 {
   "last_run": {
-    "geeknews": "2026-12-28T12:00:26+09:00",
-    "tech": "2026-12-28T12:00:26+09:00",
-    "youtube": "2026-12-28T12:00:26+09:00"
+    "geeknews": "2026-12-29T12:00:26+09:00",
+    "tech": "2026-12-29T12:00:26+09:00",
+    "youtube": "2026-12-29T12:00:26+09:00"
   },
   "last_weekly_at": "2026-12-28T12:00:26+09:00",
   "last_model": "agy/gemini-4-hydrogen-high",
-  "failed_since": {
-    "YouTube:AWS Developers": "2026-12-27T12:00:23+09:00",
-    "YouTube:SAP TechEd": "2026-12-27T12:00:23+09:00",
-    "YouTube:Unreal Engine": "2026-12-27T12:00:23+09:00"
-  }
+  "failed_since": {}
 }
