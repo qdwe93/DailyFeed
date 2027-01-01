@@ -1,127 +1,82 @@
-# DailyFeed — 2026-12-31 (KST)
+# DailyFeed — 2027-01-01 (KST)
 
 <!-- dailyfeed-digest held= -->
 
-- 수집일: 2026-12-31
-- 통합 생성: 2026-12-31 12:02 KST
+- 수집일: 2027-01-01
+- 통합 생성: 2027-01-01 12:00 KST
 - 구분: 수집일(실행일) 기준. 기사 게시일과 다를 수 있음
-- 실행 로그: [log/2026-12-31.md](/log/2026-12-31.md)
+- 실행 로그: [log/2027-01-01.md](/log/2027-01-01.md)
 
 ## 빠른 이동
 
-- [GeekNews](#geeknews) — 47건
-- [Tech Feeds](#tech-feeds) — 2건
-- [YouTube Tech](#youtube-tech) — 3건
+- [GeekNews](#geeknews) — 51건
+- [Tech Feeds](#tech-feeds) — 0건
+- [YouTube Tech](#youtube-tech) — 0건
 
 ## GeekNews
 
-[채널별 원본](/geeknews/2026%EB%85%8412%EC%9B%94/2026-12-31_Show-GN-%ED%9C%98%EC%8A%A4%ED%8A%B8-Go%EC%99%80-WebA.md)
+[채널별 원본](/geeknews/2027%EB%85%841%EC%9B%94/2027-01-01_Anthropic%EC%9D%B4-%EC%8A%A4%ED%8C%8C%EC%9D%B4%EC%9B%A8%EC%96%B4%EB%A5%BC-Um.md)
 
-- [Show GN: 휘스트 - Go와 WebAssembly로 만든 싱글 플레이 웹 카드게임](https://news.hada.io/topic?id=39983)
-- [QR 코드 개발자는 아버지와 두던 바둑에서 영감을 얻었다](https://news.hada.io/topic?id=39984)
-- [Show GN: 비저스 - 외주 개발자와 디자이너를 위한 견적·계약·입금 관리 서비스](https://news.hada.io/topic?id=39986)
-- [KrebsOnSecurity의 열일곱 번째 생일](https://news.hada.io/topic?id=39987)
-- [Show GN: 강화학습으로 배운 로봇이 옆에서 지켜보는 타자기 일기장](https://news.hada.io/topic?id=39989)
-- [소프트웨어의 다음 혁신은 추상화 계층을 걷어내는 데서 온다](https://news.hada.io/topic?id=39991)
-- [ConfusedTCP, 리눅스 듀얼 스택 서버는 기본 설정에서도 원격 커널 메모리 손상에 취약](https://news.hada.io/topic?id=39992)
-- [Show GN: TokenCats - Claude Code와 Codex 토큰으로 고양이를 키우는 macOS 앱](https://news.hada.io/topic?id=39996)
-- [Claude Opus 5.6이 내게 묻지도 않고 ‘비윤리적’으로 본 기능을 지웠다](https://news.hada.io/topic?id=39997)
-- [우리는 프라이버시가 목적이 아니라 수단임을 잊었다](https://news.hada.io/topic?id=39998)
-- [Show GN: Reify - 사람 말고 AI 에이전트가 쓰라고 만든 C++ 게임 엔진](https://news.hada.io/topic?id=39999)
-- [Show GN: ko-pii-guard - 한국어 개인정보를 한 줄로 찾아 가리는 Python 패키지](https://news.hada.io/topic?id=40000)
-- [Ask HN: 요즘은 코딩 테스트에서 전체 디스크 접근 권한을 요구하는 게 일반적인가요?](https://news.hada.io/topic?id=40001)
-- [ChatGPT는 당신의 친구가 아니다](https://news.hada.io/topic?id=40002)
-- [Show GN: DI - 알아서 방어하고, 스스로 진화하는 에이전틱 AI 보안 오픈소스](https://news.hada.io/topic?id=40005)
-- [‘Glistening Summit’은 Claude의 또 다른 핑거프린팅 증거일까?](https://news.hada.io/topic?id=40006)
-- [Show GN: OPNX SDK - C#/.NET 기반 영상 처리·스트리밍·관제 UI·AI 분석 SDK](https://news.hada.io/topic?id=40008)
-- [Show GN: PC 로컬 폴더 전체를 링크로 실시간 공유하는 웹서비스](https://news.hada.io/topic?id=40011)
-- [Show HN: Windows 3.1을 WebAssembly로 이식해 에뮬레이터 없이 실행](https://news.hada.io/topic?id=40012)
-- [문자열 연산은 악이다](https://news.hada.io/topic?id=40013)
-- [프로그래밍 언어 HolyC와 운영체제 TempleOS를 혼자 만든 테리 데이비스](https://news.hada.io/topic?id=40014)
-- [신경망 없이 ImageNet에서 AlexNet을 이긴 코드](https://news.hada.io/topic?id=40015)
-- [AI 업계 리더들의 예측은 더 많은 언론이 보도할수록 덜 맞았다](https://news.hada.io/topic?id=40016)
-- [AI가 한 일이 아니다 - 책임도 공도 사람에게 있다](https://news.hada.io/topic?id=40018)
-- [Show HN: 보안상 이유로 연말 연휴에 문을 닫은 웹사이트 목록](https://news.hada.io/topic?id=40019)
-- [웹 브라우저 Ladybird, Windows용 알파 출시](https://news.hada.io/topic?id=40021)
-- [LLM은 어떻게 다음 토큰을 예측할까? - 인터랙티브 시각화로 이해하기](https://news.hada.io/topic?id=40022)
-- [AI에 코딩을 맡긴 개발자들의 실력이 녹슬고 있다](https://news.hada.io/topic?id=40025)
-- [SpaceX가 Claude로 Grok을 몰래 훈련하다 들킨 경위](https://news.hada.io/topic?id=40026&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Shrooms.md - AI 에이전트에게 먹이는 ‘환각 버섯’](https://news.hada.io/topic?id=40027&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [내게 RSS가 최고의 소셜 네트워크인 이유](https://news.hada.io/topic?id=40030&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Unute, 동작 보존과 메모리 격리를 형식 검증한 Wasm 컴파일러](https://news.hada.io/topic?id=40031&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show HN: Trapman - AI 공격 에이전트를 붙잡는 끝없는 허니팟 미로](https://news.hada.io/topic?id=40032&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [초지능 연구소들의 수학적 발견으로 위협받는 공개키 암호들](https://news.hada.io/topic?id=40034&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: NexDrive - NAS와 클라우드를 Finder·탐색기 드라이브로 붙이고, 내 기기끼리 파일을 보내는 앱](https://news.hada.io/topic?id=40036&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Withings가 대체 안드로이드 OS에서도 앱을 다시 쓸 수 있게 한다](https://news.hada.io/topic?id=40037&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [EWM - Wayland 앱 창을 Emacs 버퍼로 관리하기](https://news.hada.io/topic?id=40038&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: 누구차 - 비추면 바로 읽는 온디바이스 AI 번호판 인식 앱](https://news.hada.io/topic?id=40039)
-- [Motty - SSH, SFTP, 원격 데스크톱을 한 창에 통합한 오픈소스 서버 관리 앱](https://news.hada.io/topic?id=40040&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Gleam v1.20.0 - v0 패키지 배포는 차단하고 SemVer 위반은 경고](https://news.hada.io/topic?id=40041&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [GitHub을 떠납니다, 회사 일은 빼고요](https://news.hada.io/topic?id=40042&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Comfy Tatami - 표면 사진 한 장을 조명에 따라 달라지는 3D 재질로 바꾸는 ComfyUI 모델](https://news.hada.io/topic?id=40043&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Show GN: Foxl - 내 컴퓨터에서 도는 개인용 AI 에이전트](https://news.hada.io/topic?id=40044&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [GitHub SSH 키를 Ed25519에서 RSA-4096으로 교체하기](https://news.hada.io/topic?id=40046&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [NIST, 384비트 미만 타원곡선 암호 사용 중단 권고](https://news.hada.io/topic?id=40047&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [거짓말, 새빨간 거짓말, 그리고 TERM=xterm-256color - 터미널 지문 채취](https://news.hada.io/topic?id=40049&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [정부, 2조 파라미터급 프론티어 AI 개발에 4조 6450억 원 출자 추진](https://news.hada.io/topic?id=40050)
+- [Anthropic이 스파이웨어를 Umber Finch에서 Glistening Summit으로 바꿨다](https://news.hada.io/topic?id=40053)
+- [Show GN: Ludo, ergo perdo - AI 셋과 주사위 라쿤의 매주 로또 대결](https://news.hada.io/topic?id=40055)
+- [과학 계산을 하며 Julia에 반한 7가지 이유](https://news.hada.io/topic?id=40056)
+- [AI 업계가 약속한 이런 미래를 원한 사람은 없다](https://news.hada.io/topic?id=40057)
+- [미 정부, 양자내성암호로 우선 전환할 알고리즘 공개](https://news.hada.io/topic?id=40058)
+- [Show GN: AkasicDB Lite – 임베딩과 관계형 데이터를 SQL 하나로 다루는 무료 PostgreSQL 기반 DB](https://news.hada.io/topic?id=40062)
+- [Declaude로 Claude 데이터 열람과 보존 요청하기](https://news.hada.io/topic?id=40063)
+- [Show GN: 메이커인덱스(MakerIndex) - 웹사이트 보안과 AI 검색 노출 점검 도구](https://news.hada.io/topic?id=40064)
+- [Show GN: Doocom Office - AI에게 말로 고치게 하는 Mac용 hwp/hwpx 편집기](https://news.hada.io/topic?id=40065)
+- [Show GN: Agent Dog - Claude Code, Codex 사용량과 한도를 보여주는 앱](https://news.hada.io/topic?id=40066)
+- [Computer, please - SSH 키 하나로 쓰는 개인용 리눅스 컴퓨터](https://news.hada.io/topic?id=40067)
+- [WhatsApp의 메타데이터 수집이 종단간 암호화의 취지를 훼손한다](https://news.hada.io/topic?id=40068)
+- [Show GN: cargo-msrv-floor - 컴파일 없이 Rust 프로젝트의 MSRV 하한과 그 원인 찾기](https://news.hada.io/topic?id=40069)
+- [Show GN: ai-privacy-mask / RPP 0.3 - AI 에이전트에 개인정보를 로컬 마스킹해 넘기는 CLI와 프로토콜 (Apache-...](https://news.hada.io/topic?id=40070)
+- [Claude Desktop이 개인 대화 제목을 외부 사기 탐지 업체에 전송한 기록 발견](https://news.hada.io/topic?id=40071)
+- [스리랑카 학원에서 수백 명이 영국을 겨냥한 AI 혐오 영상 제작을 배운다](https://news.hada.io/topic?id=40073)
+- [Show GN: sori-mp3 – 순수 Rust로 만든 MP3 인코더/디코더, 브라우저에서 바로 써 보기](https://news.hada.io/topic?id=40074)
+- [tgk - 터미널과 코딩 에이전트에 대화형 그래픽을 띄우는 도구](https://news.hada.io/topic?id=40077)
+- [Show GN: Mendel Atlas - 유전학의 유명한 실험을 브라우저에서 직접 해 보는 사이트](https://news.hada.io/topic?id=40078)
+- [Anthropic이 Claude Desktop으로 고객 PC를 무단 검사했다며 집단소송 제기](https://news.hada.io/topic?id=40080)
+- [ChatGPT Desktop, 학습과 분석을 꺼도 로컬 코드가 전송될 수 있음](https://news.hada.io/topic?id=40081)
+- [F-Droid가 안드로이드용 Chromium을 직접 빌드해 배포](https://news.hada.io/topic?id=40083)
+- [AI 스팸봇을 속여 960달러를 훔쳤다](https://news.hada.io/topic?id=40084)
+- [메타 AI 총괄, 창업자들 앞에서 “우린 저능아, AI가 인간보다 사업을 더 잘할 것”](https://news.hada.io/topic?id=40085)
+- [프롬프트 두 번으로 성능 분석부터 최적화 PR까지](https://news.hada.io/topic?id=40086)
+- [캘리포니아, 숨은 워터마크를 넣지 않는 무료 AI 도구도 배포 금지](https://news.hada.io/topic?id=40087)
+- [주요 AI 코딩 도구는 통계 수집을 꺼도 고정 식별자를 보낸다](https://news.hada.io/topic?id=40089)
+- [OpenAI의 한 분기 영업손실이 Anthropic의 누적 영업손실을 넘어섬](https://news.hada.io/topic?id=40091)
+- [M4 맥의 로컬 추론, 간단한 코딩엔 ‘이 정도면 충분’](https://news.hada.io/topic?id=40093)
+- [Show HN: Picgrep - 객체 수와 위치로 검색하는 이미지용 ripgrep](https://news.hada.io/topic?id=40094)
+- [River AI, 4명이 60일 만에 개발한 2.66조 매개변수 AI 모델 공개](https://news.hada.io/topic?id=40095)
+- [SpaceX, 코딩과 엔지니어링용 AI Grok 5 베타 출시](https://news.hada.io/topic?id=40096&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [AI 공격 도구 ARTEX가 로그에 남기는 흔적과 대응법](https://news.hada.io/topic?id=40097&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [암호학의 ‘주인공 증후군’이 보안을 해치는 이유](https://news.hada.io/topic?id=40098&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Opus 5.6이 Dario나 Anthropic에 관한 농담 저장을 거부했다는 제보](https://news.hada.io/topic?id=40099&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [정부, AI 에이전트의 대리 전화에 대한 공공기관 상담 가이드라인 마련](https://news.hada.io/topic?id=40100&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Postbird - AI SQL 비서와 실시간 모니터링을 내장한 경량 PostgreSQL GUI 클라이언트](https://news.hada.io/topic?id=40101&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [GNU 패키지에 LLM이 생성한 코드를 당분간 넣지 말아 주세요](https://news.hada.io/topic?id=40102&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [나는 HTML로 메일을 보낸다, 여러분도 그러는 게 좋겠다](https://news.hada.io/topic?id=40103&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [무스타파 술레이만이 내다본 2027년 AI의 변화 15가지](https://news.hada.io/topic?id=40104&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [다니엘 미슬러의 2027년 AI 전망 21가지 - 최초의 프롬프트 인젝션 웜부터 개인 맞춤형 게임까지](https://news.hada.io/topic?id=40105&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [2027년의 소프트웨어 엔지니어링 - PR의 종말부터 일회용 소프트웨어까지](https://news.hada.io/topic?id=40106&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [아마존 CTO의 2027년 이후 기술 예측](https://news.hada.io/topic?id=40108&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [케이시 뉴턴의 2027년 전망 - 스스로를 개발하는 AI와 엔비디아의 CEO 교체](https://news.hada.io/topic?id=40109&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [사티아 나델라 - AI 시대는 그 시대를 살아가는 사람들에게도 황금기일까?](https://news.hada.io/topic?id=40110&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [다리오 아모데이 - 우리가 이해하지 못하는 AI가 다음 AI를 만들고 있다](https://news.hada.io/topic?id=40111&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [샘 올트먼의 2027년 전망 - 한 팀이 몇 년 걸릴 일을 주말에 해내는 시대](https://news.hada.io/topic?id=40112&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [AI가 일을 자동화한 뒤, 사람은 무슨 일을 할까? - Every가 모은 102인의 전망](https://news.hada.io/topic?id=40113&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Tattle HN: Opus 5.5가 갑자기 라이선스를 깐깐하게 따지기 시작함](https://news.hada.io/topic?id=40114&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [게리 마커스의 2027년 AI 전망 9가지 - AGI는 아직, 수학은 생물학보다 앞서갈 것](https://news.hada.io/topic?id=40115&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [사람들은 하루 종일 무슨 일을 할까?](https://news.hada.io/topic?id=40117)
 
 ## Tech Feeds
 
-[채널별 원본](/tech/2026%EB%85%8412%EC%9B%94/2026-12-31_%EC%9E%98-%EB%8F%8C%EA%B3%A0-%EC%9E%88%EB%8B%A4%EB%A9%B4%EC%84%9C%EC%9A%94-%EB%8B%B9%EA%B7%BC%EC%9D%98-MySQL.md)
+[채널별 원본](/tech/2027%EB%85%841%EC%9B%94/2027-01-01_Tech-Feeds.md)
 
-### 당근 Tech
-
-#### 잘 돌고 있다면서요? 당근의 MySQL CDC 재구축기
-원문: https://medium.com/daangn/%EC%9E%98-%EB%8F%8C%EA%B3%A0-%EC%9E%88%EB%8B%A4%EB%A9%B4%EC%84%9C%EC%9A%94-%EB%8B%B9%EA%B7%BC%EC%9D%98-mysql-cdc-%EC%9E%AC%EA%B5%AC%EC%B6%95%EA%B8%B0-e16cd7abe752?source=rss----4505f82a2dbd---4
-
-- 당근 데이터 가치화 팀은 반복되는 장애를 해결하고 기술 스택과 수집 방식을 표준화하기 위해 기존 7단계 MySQL CDC를 Flink 기반 5단계 구조로 재구축했다.
-- 기존 파이프라인은 2년여간 수십 건의 인적 대응 장애가 발생했으며, 특정 컬럼 변경 시 같은 DB의 전체 테이블 갱신 중단, RUNNING 상태에서의 데이터 미수집, 과도한 컴포넌트 수 문제를 겪었다.
-- 당근은 이미 Flink로 운영 중인 MongoDB CDC와 기술 스택을 하나로 합쳐 운영 방식을 일원화하고, 사내 DT(Data Transfer) 플랫폼에 맞춰 DB 종류와 무관하게 수집·병합 방식을 표준화하고자 전면 재설계를 결정했다.
-- 새 구조는 DB별 Flink 잡이 binlog를 가공 없이 Kafka에 넣고 별도의 Flink 잡이 BigQuery의 raw 테이블에 적재한 뒤, 이를 주기적으로 머지 테이블에 합쳐 하나의 view로 조회하도록 구성했다.
-- 전환 준비 중 잡이 실패하지 않았는데도 데이터가 원본과 달라지는 사례가 세 번 발생했으며, 첫 번째 사례로 pt-osc 실행 시 세션의 binlog를 꺼 두면서 ALTER와 RENAME DDL이 함께 빠져 Debezium이 테이블 스키마를 갱신하지 못하는 문제가 확인됐다.
-
-#### “잡은 잘 돌고 있는데”: 당근(Karrot)의 MySQL CDC 재구축기
-원문: https://medium.com/daangn/but-the-job-is-running-fine-rebuilding-mysql-cdc-at-karrot-9f75b8105a8c?source=rss----4505f82a2dbd---4
-
-- 당근(Karrot)의 Data Value 팀은 반복되는 장애를 계기로 기존 7단계 MySQL CDC 파이프라인을 Flink 기반 5단계 아키텍처로 재구축했다.
-- 기존 파이프라인은 약 2년간 수십 건의 인적 대응 장애를 겪었으며, 9월 광고 DB 테이블 하나의 스키마 변경을 처리하지 못해 같은 DB 내 모든 테이블의 갱신이 멈추는 장애도 발생했다.
-- 또한 기존 구조는 잡이 RUNNING 상태로 보고되는데도 실제 데이터가 흐르지 않는 문제와, 7개 단계에 걸친 과도한 컴포넌트로 인해 배포마다 확인 사항이 많은 문제를 안고 있었다.
-- 팀은 부분 수정 대신 이미 Flink로 운영 중인 MongoDB CDC와 스택을 통합해 운영 방식을 일원화하고, 사내 DT(Data Transfer) 플랫폼으로 모든 DB 덤프 파이프라인의 수집·병합 방식을 표준화하기 위해 재설계를 선택했다.
-- 이 글은 잡이 실패하지 않은 채 Flink CDC 내부에서 데이터가 어긋나는 사례들과 수집한 변경 내역을 최소 비용으로 BigQuery에 정확히 반영하는 방법을 다룬다.
+해당 날짜에 확인된 신규 글 없음.
 
 ## YouTube Tech
 
-[채널별 원본](/youtube/2026%EB%85%8412%EC%9B%94/2026-12-31_%EC%86%A1%EC%9E%A5-%EA%B1%B0%EC%A0%88%EC%9D%80-%EB%B0%9C%EC%86%A1-%EC%A0%84%EB%B6%80%ED%84%B0-%EC%8B%9C%EC%9E%91%EB%90%A9%EB%8B%88%EB%8B%A4.md)
+[채널별 원본](/youtube/2027%EB%85%841%EC%9B%94/2027-01-01_YouTube-Tech.md)
 
-### SAP
-
-#### 송장 거절은 발송 전부터 시작됩니다 | Network Pulse
-https://www.youtube.com/watch?v=Zqpi01CJkqo
-
-- 대부분의 송장 거절은 송장 자체가 아니라 그 이전 단계인 주문 확인에서 시작됩니다.
-- Motion Industries는 15%의 송장 거절률에 대한 원인을 추적했습니다.
-- 분석 결과 거절률의 원인은 'retain order confirmation status'라는 단일 구매자 규칙으로 확인되었습니다.
-- SAP Business Network의 400개 이상 연동을 대상으로 백엔드 수정이 적용되었습니다.
-- 백엔드 수정 적용 후 송장 거절률은 15%에서 5%로 감소했습니다.
-
-### AWS Developers
-
-#### 에이전트의 컨텍스트 관리 문제 해결
-https://www.youtube.com/watch?v=KMcD_Ij622w
-
-- 100만 토큰 컨텍스트 창을 가진 모델에 시스템 프롬프트와 도구를 조정하더라도 거대한 도구 결과가 반환되는 순간 에이전트 루프가 중단될 수 있다.
-- 영상은 Strands Agents의 컨텍스트 관리자와 코딩 도구 외의 에이전트에서 컨텍스트 관리가 여전히 어려운 이유를 설명한다.
-- 실제 코딩 조사 작업 모음인 ContextBench에서 해당 구성은 비용을 50% 절감하고 정확도를 68%에서 98%로 높였다.
-- Strands는 사용자가 임계값, 요약 비율, 타이밍을 직접 조정하지 않도록 이 구성을 기본값으로 제공한다.
-- 챗봇용 Auto 모드, 컨텍스트 초과 시 재시도, 모델이 직접 컨텍스트를 관리하는 Agentic 모드, 잘라내기·요약·저장을 활용한 커스텀 전략을 다룬다.
-
-### OpenAI
-
-#### Codex Cloud에서 iOS 앱 미리보기
-https://www.youtube.com/watch?v=jL8TOX4IxLQ
-
-- 데스크톱이나 모바일의 Codex Cloud에서 iOS 앱 아이디어를 설명하면 채팅 옆의 실시간 미리보기와 상호작용하며 작업을 반복할 수 있다.
-- 사용자는 아이폰에서도 아이폰 앱을 프로토타이핑하고 미리 볼 수 있다.
-- 실행에 별도의 Xcode 설정은 필요하지 않다.
-- 미리보기 기능은 iPhone 및 iPad 앱 개발을 지원한다.
-- ChatGPT Plus, Pro 또는 Business 요금제 사용자는 Codex에서 클라우드 환경을 선택해 앱 개발을 시작할 수 있다.
+해당 날짜에 확인된 신규 기술 영상 없음.
