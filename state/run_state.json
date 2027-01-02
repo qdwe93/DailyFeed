@@ -1,10 +1,14 @@
 {
   "last_run": {
-    "geeknews": "2027-01-01T12:00:24+09:00",
-    "tech": "2027-01-01T12:00:24+09:00",
-    "youtube": "2027-01-01T12:00:24+09:00"
+    "geeknews": "2027-01-02T12:00:27+09:00",
+    "tech": "2027-01-02T12:00:27+09:00",
+    "youtube": "2027-01-02T12:00:27+09:00"
   },
   "last_weekly_at": "2026-12-28T12:00:26+09:00",
   "last_model": "agy/gemini-4-hydrogen-high",
-  "failed_since": {}
+  "failed_since": {
+    "YouTube:Meta Developers": "2027-01-01T12:00:24+09:00",
+    "YouTube:SAP TechEd": "2027-01-01T12:00:24+09:00",
+    "YouTube:LINE Developers Korea": "2027-01-01T12:00:24+09:00"
+  }
 }

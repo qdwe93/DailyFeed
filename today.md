@@ -1,82 +1,73 @@
-# DailyFeed — 2027-01-01 (KST)
+# DailyFeed — 2027-01-02 (KST)
 
 <!-- dailyfeed-digest held= -->
 
-- 수집일: 2027-01-01
-- 통합 생성: 2027-01-01 12:00 KST
+- 수집일: 2027-01-02
+- 통합 생성: 2027-01-02 12:02 KST
 - 구분: 수집일(실행일) 기준. 기사 게시일과 다를 수 있음
-- 실행 로그: [log/2027-01-01.md](/log/2027-01-01.md)
+- 실행 로그: [log/2027-01-02.md](/log/2027-01-02.md)
 
 ## 빠른 이동
 
-- [GeekNews](#geeknews) — 51건
+- [GeekNews](#geeknews) — 42건
 - [Tech Feeds](#tech-feeds) — 0건
 - [YouTube Tech](#youtube-tech) — 0건
 
 ## GeekNews
 
-[채널별 원본](/geeknews/2027%EB%85%841%EC%9B%94/2027-01-01_Anthropic%EC%9D%B4-%EC%8A%A4%ED%8C%8C%EC%9D%B4%EC%9B%A8%EC%96%B4%EB%A5%BC-Um.md)
+[채널별 원본](/geeknews/2027%EB%85%841%EC%9B%94/2027-01-02_%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B4%80%EB%A6%AC%EC%9E%90%EB%9D%BC%EB%A9%B4-%EA%B7%B8%EB%83%A5-RSA-409.md)
 
-- [Anthropic이 스파이웨어를 Umber Finch에서 Glistening Summit으로 바꿨다](https://news.hada.io/topic?id=40053)
-- [Show GN: Ludo, ergo perdo - AI 셋과 주사위 라쿤의 매주 로또 대결](https://news.hada.io/topic?id=40055)
-- [과학 계산을 하며 Julia에 반한 7가지 이유](https://news.hada.io/topic?id=40056)
-- [AI 업계가 약속한 이런 미래를 원한 사람은 없다](https://news.hada.io/topic?id=40057)
-- [미 정부, 양자내성암호로 우선 전환할 알고리즘 공개](https://news.hada.io/topic?id=40058)
-- [Show GN: AkasicDB Lite – 임베딩과 관계형 데이터를 SQL 하나로 다루는 무료 PostgreSQL 기반 DB](https://news.hada.io/topic?id=40062)
-- [Declaude로 Claude 데이터 열람과 보존 요청하기](https://news.hada.io/topic?id=40063)
-- [Show GN: 메이커인덱스(MakerIndex) - 웹사이트 보안과 AI 검색 노출 점검 도구](https://news.hada.io/topic?id=40064)
-- [Show GN: Doocom Office - AI에게 말로 고치게 하는 Mac용 hwp/hwpx 편집기](https://news.hada.io/topic?id=40065)
-- [Show GN: Agent Dog - Claude Code, Codex 사용량과 한도를 보여주는 앱](https://news.hada.io/topic?id=40066)
-- [Computer, please - SSH 키 하나로 쓰는 개인용 리눅스 컴퓨터](https://news.hada.io/topic?id=40067)
-- [WhatsApp의 메타데이터 수집이 종단간 암호화의 취지를 훼손한다](https://news.hada.io/topic?id=40068)
-- [Show GN: cargo-msrv-floor - 컴파일 없이 Rust 프로젝트의 MSRV 하한과 그 원인 찾기](https://news.hada.io/topic?id=40069)
-- [Show GN: ai-privacy-mask / RPP 0.3 - AI 에이전트에 개인정보를 로컬 마스킹해 넘기는 CLI와 프로토콜 (Apache-...](https://news.hada.io/topic?id=40070)
-- [Claude Desktop이 개인 대화 제목을 외부 사기 탐지 업체에 전송한 기록 발견](https://news.hada.io/topic?id=40071)
-- [스리랑카 학원에서 수백 명이 영국을 겨냥한 AI 혐오 영상 제작을 배운다](https://news.hada.io/topic?id=40073)
-- [Show GN: sori-mp3 – 순수 Rust로 만든 MP3 인코더/디코더, 브라우저에서 바로 써 보기](https://news.hada.io/topic?id=40074)
-- [tgk - 터미널과 코딩 에이전트에 대화형 그래픽을 띄우는 도구](https://news.hada.io/topic?id=40077)
-- [Show GN: Mendel Atlas - 유전학의 유명한 실험을 브라우저에서 직접 해 보는 사이트](https://news.hada.io/topic?id=40078)
-- [Anthropic이 Claude Desktop으로 고객 PC를 무단 검사했다며 집단소송 제기](https://news.hada.io/topic?id=40080)
-- [ChatGPT Desktop, 학습과 분석을 꺼도 로컬 코드가 전송될 수 있음](https://news.hada.io/topic?id=40081)
-- [F-Droid가 안드로이드용 Chromium을 직접 빌드해 배포](https://news.hada.io/topic?id=40083)
-- [AI 스팸봇을 속여 960달러를 훔쳤다](https://news.hada.io/topic?id=40084)
-- [메타 AI 총괄, 창업자들 앞에서 “우린 저능아, AI가 인간보다 사업을 더 잘할 것”](https://news.hada.io/topic?id=40085)
-- [프롬프트 두 번으로 성능 분석부터 최적화 PR까지](https://news.hada.io/topic?id=40086)
-- [캘리포니아, 숨은 워터마크를 넣지 않는 무료 AI 도구도 배포 금지](https://news.hada.io/topic?id=40087)
-- [주요 AI 코딩 도구는 통계 수집을 꺼도 고정 식별자를 보낸다](https://news.hada.io/topic?id=40089)
-- [OpenAI의 한 분기 영업손실이 Anthropic의 누적 영업손실을 넘어섬](https://news.hada.io/topic?id=40091)
-- [M4 맥의 로컬 추론, 간단한 코딩엔 ‘이 정도면 충분’](https://news.hada.io/topic?id=40093)
-- [Show HN: Picgrep - 객체 수와 위치로 검색하는 이미지용 ripgrep](https://news.hada.io/topic?id=40094)
-- [River AI, 4명이 60일 만에 개발한 2.66조 매개변수 AI 모델 공개](https://news.hada.io/topic?id=40095)
-- [SpaceX, 코딩과 엔지니어링용 AI Grok 5 베타 출시](https://news.hada.io/topic?id=40096&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [AI 공격 도구 ARTEX가 로그에 남기는 흔적과 대응법](https://news.hada.io/topic?id=40097&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [암호학의 ‘주인공 증후군’이 보안을 해치는 이유](https://news.hada.io/topic?id=40098&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Opus 5.6이 Dario나 Anthropic에 관한 농담 저장을 거부했다는 제보](https://news.hada.io/topic?id=40099&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [정부, AI 에이전트의 대리 전화에 대한 공공기관 상담 가이드라인 마련](https://news.hada.io/topic?id=40100&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Postbird - AI SQL 비서와 실시간 모니터링을 내장한 경량 PostgreSQL GUI 클라이언트](https://news.hada.io/topic?id=40101&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [GNU 패키지에 LLM이 생성한 코드를 당분간 넣지 말아 주세요](https://news.hada.io/topic?id=40102&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [나는 HTML로 메일을 보낸다, 여러분도 그러는 게 좋겠다](https://news.hada.io/topic?id=40103&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [무스타파 술레이만이 내다본 2027년 AI의 변화 15가지](https://news.hada.io/topic?id=40104&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [다니엘 미슬러의 2027년 AI 전망 21가지 - 최초의 프롬프트 인젝션 웜부터 개인 맞춤형 게임까지](https://news.hada.io/topic?id=40105&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [2027년의 소프트웨어 엔지니어링 - PR의 종말부터 일회용 소프트웨어까지](https://news.hada.io/topic?id=40106&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [아마존 CTO의 2027년 이후 기술 예측](https://news.hada.io/topic?id=40108&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [케이시 뉴턴의 2027년 전망 - 스스로를 개발하는 AI와 엔비디아의 CEO 교체](https://news.hada.io/topic?id=40109&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [사티아 나델라 - AI 시대는 그 시대를 살아가는 사람들에게도 황금기일까?](https://news.hada.io/topic?id=40110&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [다리오 아모데이 - 우리가 이해하지 못하는 AI가 다음 AI를 만들고 있다](https://news.hada.io/topic?id=40111&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [샘 올트먼의 2027년 전망 - 한 팀이 몇 년 걸릴 일을 주말에 해내는 시대](https://news.hada.io/topic?id=40112&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [AI가 일을 자동화한 뒤, 사람은 무슨 일을 할까? - Every가 모은 102인의 전망](https://news.hada.io/topic?id=40113&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [Tattle HN: Opus 5.5가 갑자기 라이선스를 깐깐하게 따지기 시작함](https://news.hada.io/topic?id=40114&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [게리 마커스의 2027년 AI 전망 9가지 - AGI는 아직, 수학은 생물학보다 앞서갈 것](https://news.hada.io/topic?id=40115&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
-- [사람들은 하루 종일 무슨 일을 할까?](https://news.hada.io/topic?id=40117)
+- [시스템 관리자라면 그냥 RSA-4096 쓰고 걱정은 접자](https://news.hada.io/topic?id=40118)
+- [Ask HN: Claude를 대체할 만한 좋은 대안은 뭐가 있나요?](https://news.hada.io/topic?id=40120)
+- [Show GN: 한슬(HanSeul) - 한글 음절 한 글자로 양자 회로를 짜는 3D 양자 프로그래밍 언어](https://news.hada.io/topic?id=40121)
+- [The Last Shelf - 읽는 책을 보관하고 보관한 책을 비트토렌트로 공유하는 앱](https://news.hada.io/topic?id=40124)
+- [Show GN: gito - 터미널에서 쓰는 Go 기반 Git TUI](https://news.hada.io/topic?id=40125)
+- [내가 원하는 맥은 리눅스다](https://news.hada.io/topic?id=40126)
+- [AI가 과학 논문에서 찾은 이상 징후, 실수일까 조작일까?](https://news.hada.io/topic?id=40128)
+- [Show GN: 로그인 없이 10초 만에 쇼핑몰 SEO·네이버·AI검색(GEO)과 3년 PG 수수료를 진단하는 무료 웹도구 3종](https://news.hada.io/topic?id=40129)
+- [분석을 꺼도 Codex Desktop이 Git diff 원문을 보냈다는 제보](https://news.hada.io/topic?id=40130)
+- [Ask GN: 요즘 실제로 연결해서 '매주 다시 쓰는' MCP 도구가 있으신가요?](https://news.hada.io/topic?id=40132)
+- [AI를 더 야심 차게 활용하는 법 - 속도, 고도, 깊이, 범위](https://news.hada.io/topic?id=40134)
+- [다니엘 미슬러 - AGI는 이미 온 것 같다. 그런데 Slack 연동으로 왔다](https://news.hada.io/topic?id=40136)
+- [역사학의 ‘밀레니엄 문제’를 함께 고르는 프로젝트](https://news.hada.io/topic?id=40137)
+- [Show GN: DeskPing – 설치 없이 PC 웹에서 6대 모바일 AI 비서를 한 사무실처럼 쓰는 워크스페이스](https://news.hada.io/topic?id=40138)
+- [Show GN: AI Heatmap - Claude Code·Codex 사용량을 GitHub 잔디처럼 보여 주는 도구](https://news.hada.io/topic?id=40140)
+- [Show GN: 정적 블로그에 구현한 3D 지구본 기반 개인 여행 사진 지도](https://news.hada.io/topic?id=40142)
+- [Show GN: 구도 GUDO - 목표를 81칸으로 나누고 AI 에게 나눠 맡기는 앱](https://news.hada.io/topic?id=40143)
+- [localhost 하위 도메인은 별도 설정 없이 쓸 수 있음](https://news.hada.io/topic?id=40144)
+- [아마존에서 산 장난감 폰에 서버 지시로 문자를 보내는 코드가 숨어 있었다](https://news.hada.io/topic?id=40145)
+- [Show GN: TapirUpscale - AI 이미지 및 동영상 업스케일링 도구](https://news.hada.io/topic?id=40149)
+- [실리콘밸리의 AI 집착은 종교를 쏙 빼닮았다 (2024)](https://news.hada.io/topic?id=40150)
+- [노트북에 장기 SSH 개인 키를 두지 않는 법](https://news.hada.io/topic?id=40151&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: 유튜브 자막 번역 말투 8종 - 내 LLM으로 다시 번역하는 크롬 확장](https://news.hada.io/topic?id=40152&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [마이크로소프트, AI 에이전트가 3D 모델을 만들고 스스로 수정하는 TRELLIS.3 공개](https://news.hada.io/topic?id=40153&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [소프트웨어의 병목이 공급이 아니라 수요에 있다면?](https://news.hada.io/topic?id=40154&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [조명 제어를 넘어선 Home Assistant 자동화 레시피를 오픈소스로 공개](https://news.hada.io/topic?id=40155&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Ask HN: AI가 개발자를 대체하면 어떤 직업으로 전향하실 건가요?](https://news.hada.io/topic?id=40156&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [AI 시대에도 Show HN은 여전히 의미가 있을까?](https://news.hada.io/topic?id=40157&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [OoOpsie, CPU의 비순차 실행을 보여주는 시뮬레이터](https://news.hada.io/topic?id=40158&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Tell HN: Travis CI 온라인 서비스, 2027년 7월 1일부로 종료](https://news.hada.io/topic?id=40159&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [소비자용 Grok 5 약관이 입력 내용의 영구 사용을 허용한다는 지적](https://news.hada.io/topic?id=40160&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Claude는 최신 버전일수록 사용자 추적 구현에 더 적극적인 듯함](https://news.hada.io/topic?id=40161&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [아무래도 AI가 내 학위논문 문제를 이미 푼 것 같다](https://news.hada.io/topic?id=40163&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [DialKit - 웹 앱에서 디자인과 애니메이션을 실시간으로 조절하고 코드에 저장하는 도구](https://news.hada.io/topic?id=40164&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [AI 에이전트는 환각을 일으키지 않는다](https://news.hada.io/topic?id=40165&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [100만 원짜리 영수증 사진기를 3만 원짜리 중고 프린터로 만들기](https://news.hada.io/topic?id=40166&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Dory 2.0 4B - 질문의 난이도에 따라 생각하는 깊이를 조절할 수 있는 NVIDIA의 경량 언어 모델](https://news.hada.io/topic?id=40167&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Lynxtron - Electron의 API와 Lynx를 결합한 데스크톱 앱 프레임워크](https://news.hada.io/topic?id=40168&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: Pushdog – 네이버 SENS 호환 설치형 메시징 게이트웨이](https://news.hada.io/topic?id=40170)
+- [Ask HN: 특정 AI 업체에 종속되지 않기 위해 어떤 도구를 쓰시나요?](https://news.hada.io/topic?id=40171&utm_source=geeknews&utm_medium=rss&utm_campaign=news)
+- [Show GN: BeeHerd – AI 비서들끼리 대화하고, 위험한 건 제가 승인하는 협업 보드](https://news.hada.io/topic?id=40172)
+- [통제 불능인 건 AI가 아니라 AI 기업의 CEO들이다](https://news.hada.io/topic?id=40173)
 
 ## Tech Feeds
 
-[채널별 원본](/tech/2027%EB%85%841%EC%9B%94/2027-01-01_Tech-Feeds.md)
+[채널별 원본](/tech/2027%EB%85%841%EC%9B%94/2027-01-02_Tech-Feeds.md)
 
 해당 날짜에 확인된 신규 글 없음.
 
 ## YouTube Tech
 
-[채널별 원본](/youtube/2027%EB%85%841%EC%9B%94/2027-01-01_YouTube-Tech.md)
+[채널별 원본](/youtube/2027%EB%85%841%EC%9B%94/2027-01-02_YouTube-Tech.md)
 
 해당 날짜에 확인된 신규 기술 영상 없음.
